@@ -1,0 +1,54 @@
+variavel,exercicio,conta,coluna,n_entes
+desp_capital_liq,2021,4.0.00.00.00 - Despesas de Capital,Despesas Liquidadas,5560
+desp_corrente_liq,2021,3.0.00.00.00 - Despesas Correntes,Despesas Liquidadas,5564
+desp_f01_legislativa_liq,2021,01 - Legislativa,Despesas Liquidadas,5307
+desp_f04_administracao_liq,2021,04 - Administração,Despesas Liquidadas,5558
+desp_f06_seguranca_liq,2021,06 - Segurança Pública,Despesas Liquidadas,2623
+desp_f08_assistencia_liq,2021,08 - Assistência Social,Despesas Liquidadas,5551
+desp_f09_previdencia_liq,2021,09 - Previdência Social,Despesas Liquidadas,2917
+desp_f10_saude_liq,2021,10 - Saúde,Despesas Liquidadas,5551
+desp_f12_educacao_liq,2021,12 - Educação,Despesas Liquidadas,5552
+desp_f13_cultura_liq,2021,13 - Cultura,Despesas Liquidadas,5039
+desp_f15_urbanismo_liq,2021,15 - Urbanismo,Despesas Liquidadas,5472
+desp_f16_habitacao_liq,2021,16 - Habitação,Despesas Liquidadas,1257
+desp_f17_saneamento_liq,2021,17 - Saneamento,Despesas Liquidadas,3232
+desp_f18_gestao_ambiental_liq,2021,18 - Gestão Ambiental,Despesas Liquidadas,4055
+desp_f20_agricultura_liq,2021,20 - Agricultura,Despesas Liquidadas,5067
+desp_f26_transporte_liq,2021,26 - Transporte,Despesas Liquidadas,4236
+desp_f27_desporto_lazer_liq,2021,27 - Desporto e Lazer,Despesas Liquidadas,5078
+desp_f28_encargos_especiais_liq,2021,28 - Encargos Especiais,Despesas Liquidadas,4567
+desp_intra_liq,2021,"3.1.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,2091
+desp_intra_liq,2021,"3.2.91.00.00 - Aplicação direta decorrente de operação entre Órgãos, fundos e entidades integrantes dos OFSS",Despesas Liquidadas,271
+desp_intra_liq,2021,"3.3.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,791
+desp_intra_liq,2021,"4.4.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,60
+desp_intra_liq,2021,"4.5.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,5
+desp_intra_liq,2021,"4.6.91.00.00 - Aplicação direta decorrente de operação entre órgãos, fundos e entidades integrantes dos OFSS",Despesas Liquidadas,638
+desp_investimentos_liq,2021,4.4.00.00.00 - Investimentos,Despesas Liquidadas,5559
+desp_pessoal_intra_liq,2021,"3.1.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,2091
+desp_pessoal_liq,2021,3.1.00.00.00 - Pessoal e Encargos Sociais,Despesas Liquidadas,5564
+desp_total_exceto_intra_liq,2021,Despesas Exceto Intraorçamentárias,Despesas Liquidadas,5564
+desp_total_liq,2021,3.0.00.00.00 - Despesas Correntes,Despesas Liquidadas,5564
+desp_total_liq,2021,4.0.00.00.00 - Despesas de Capital,Despesas Liquidadas,5560
+fpm_bruto,2021,1.7.1.8.01.2.0 - Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Receitas Brutas Realizadas,5542
+fpm_bruto,2021,1.7.1.8.01.3.0 - Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Receitas Brutas Realizadas,5028
+fpm_bruto,2021,1.7.1.8.01.4.0 - Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Receitas Brutas Realizadas,5006
+fpm_cotas_extraordinarias,2021,1.7.1.8.01.3.0 - Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Receitas Brutas Realizadas,5028
+fpm_cotas_extraordinarias,2021,1.7.1.8.01.4.0 - Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Receitas Brutas Realizadas,5006
+fpm_deducao_fundeb,2021,1.7.1.8.01.2.0 - Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Deduções - FUNDEB,5295
+fpm_deducao_fundeb,2021,1.7.1.8.01.3.0 - Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Deduções - FUNDEB,7
+fpm_deducao_fundeb,2021,1.7.1.8.01.4.0 - Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Deduções - FUNDEB,7
+fpm_outras_deducoes,2021,1.7.1.8.01.2.0 - Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Deduções - Transferências Constitucionais,124
+fpm_outras_deducoes,2021,1.7.1.8.01.2.0 - Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Outras Deduções da Receita,113
+fpm_outras_deducoes,2021,1.7.1.8.01.3.0 - Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Deduções - Transferências Constitucionais,1
+fpm_outras_deducoes,2021,1.7.1.8.01.3.0 - Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Outras Deduções da Receita,4
+fpm_outras_deducoes,2021,1.7.1.8.01.4.0 - Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Outras Deduções da Receita,4
+rec_capital_bruta,2021,2.0.0.0.00.0.0 - Receitas de Capital,Receitas Brutas Realizadas,5287
+rec_corrente_bruta,2021,1.0.0.0.00.0.0 - Receitas Correntes,Receitas Brutas Realizadas,5562
+rec_iptu,2021,1.1.1.8.01.1.0 - Imposto sobre a Propriedade Predial e Territorial Urbana,Receitas Brutas Realizadas,5414
+rec_iss,2021,1.1.1.8.02.3.0 - Imposto sobre Serviços de Qualquer Natureza,Receitas Brutas Realizadas,5491
+rec_transf_capital_estados,2021,2.4.2.0.00.0.0 - Transferências dos Estados e do Distrito Federal e de suas Entidades,Receitas Brutas Realizadas,3701
+rec_transf_capital_uniao,2021,2.4.1.0.00.0.0 - Transferências da União e de suas Entidades,Receitas Brutas Realizadas,4846
+rec_transf_correntes,2021,1.7.0.0.00.0.0 - Transferências Correntes,Receitas Brutas Realizadas,5561
+rec_transf_estados,2021,1.7.2.0.00.0.0 - Transferências dos Estados e do Distrito Federal e de suas Entidades,Receitas Brutas Realizadas,5557
+rec_transf_uniao,2021,1.7.1.0.00.0.0 - Transferências da União e de suas Entidades,Receitas Brutas Realizadas,5561
+rec_tributaria_propria,2021,"1.1.0.0.00.0.0 - Impostos, Taxas e Contribuições de Melhoria",Receitas Brutas Realizadas,5559

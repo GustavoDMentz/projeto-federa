@@ -1,0 +1,47 @@
+variavel,exercicio,conta,coluna,n_entes
+desp_capital_liq,2022,4.0.00.00.00 - Despesas de Capital,Despesas Liquidadas,5558
+desp_corrente_liq,2022,3.0.00.00.00 - Despesas Correntes,Despesas Liquidadas,5561
+desp_f01_legislativa_liq,2022,01 - Legislativa,Despesas Liquidadas,5317
+desp_f04_administracao_liq,2022,04 - Administração,Despesas Liquidadas,5560
+desp_f06_seguranca_liq,2022,06 - Segurança Pública,Despesas Liquidadas,2768
+desp_f08_assistencia_liq,2022,08 - Assistência Social,Despesas Liquidadas,5554
+desp_f09_previdencia_liq,2022,09 - Previdência Social,Despesas Liquidadas,2878
+desp_f10_saude_liq,2022,10 - Saúde,Despesas Liquidadas,5554
+desp_f12_educacao_liq,2022,12 - Educação,Despesas Liquidadas,5556
+desp_f13_cultura_liq,2022,13 - Cultura,Despesas Liquidadas,5192
+desp_f15_urbanismo_liq,2022,15 - Urbanismo,Despesas Liquidadas,5504
+desp_f16_habitacao_liq,2022,16 - Habitação,Despesas Liquidadas,1435
+desp_f17_saneamento_liq,2022,17 - Saneamento,Despesas Liquidadas,3373
+desp_f18_gestao_ambiental_liq,2022,18 - Gestão Ambiental,Despesas Liquidadas,4239
+desp_f20_agricultura_liq,2022,20 - Agricultura,Despesas Liquidadas,5137
+desp_f26_transporte_liq,2022,26 - Transporte,Despesas Liquidadas,4259
+desp_f27_desporto_lazer_liq,2022,27 - Desporto e Lazer,Despesas Liquidadas,5246
+desp_f28_encargos_especiais_liq,2022,28 - Encargos Especiais,Despesas Liquidadas,4637
+desp_intra_liq,2022,"3.1.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,2099
+desp_intra_liq,2022,"3.2.91.00.00 - Aplicação direta decorrente de operação entre Órgãos, fundos e entidades integrantes dos OFSS",Despesas Liquidadas,256
+desp_intra_liq,2022,"3.3.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,861
+desp_intra_liq,2022,"4.4.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,65
+desp_intra_liq,2022,"4.5.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,8
+desp_intra_liq,2022,"4.6.91.00.00 - Aplicação direta decorrente de operação entre órgãos, fundos e entidades integrantes dos OFSS",Despesas Liquidadas,687
+desp_investimentos_liq,2022,4.4.00.00.00 - Investimentos,Despesas Liquidadas,5558
+desp_pessoal_intra_liq,2022,"3.1.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,2099
+desp_pessoal_liq,2022,3.1.00.00.00 - Pessoal e Encargos Sociais,Despesas Liquidadas,5560
+desp_total_exceto_intra_liq,2022,Despesas Exceto Intraorçamentárias,Despesas Liquidadas,5561
+desp_total_liq,2022,3.0.00.00.00 - Despesas Correntes,Despesas Liquidadas,5561
+desp_total_liq,2022,4.0.00.00.00 - Despesas de Capital,Despesas Liquidadas,5558
+fpm_bruto,2022,1.7.1.1.51.0.0 -Cota-Parte do Fundo de Participação dos Municípios - FPM,Receitas Brutas Realizadas,5508
+fpm_cotas_extraordinarias,2022,1.7.1.1.51.2.0 - Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Receitas Brutas Realizadas,5086
+fpm_cotas_extraordinarias,2022,1.7.1.1.51.3.0 - Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Receitas Brutas Realizadas,4970
+fpm_deducao_fundeb,2022,1.7.1.1.51.0.0 -Cota-Parte do Fundo de Participação dos Municípios - FPM,Deduções - FUNDEB,5287
+fpm_outras_deducoes,2022,1.7.1.1.51.0.0 -Cota-Parte do Fundo de Participação dos Municípios - FPM,Deduções - Transferências Constitucionais,83
+fpm_outras_deducoes,2022,1.7.1.1.51.0.0 -Cota-Parte do Fundo de Participação dos Municípios - FPM,Outras Deduções da Receita,141
+rec_capital_bruta,2022,2.0.0.0.00.0.0 - Receitas de Capital,Receitas Brutas Realizadas,5321
+rec_corrente_bruta,2022,1.0.0.0.00.0.0 - Receitas Correntes,Receitas Brutas Realizadas,5559
+rec_iptu,2022,1.1.1.2.50.0.0 - Imposto sobre a Propriedade Predial e Territorial Urbana,Receitas Brutas Realizadas,5330
+rec_iss,2022,1.1.1.4.51.1.0 - Imposto sobre Serviços de Qualquer Natureza - ISSQN,Receitas Brutas Realizadas,5403
+rec_transf_capital_estados,2022,2.4.2.0.00.0.0 - Transferências dos Estados e do Distrito Federal e de suas Entidades,Receitas Brutas Realizadas,4536
+rec_transf_capital_uniao,2022,2.4.1.0.00.0.0 - Transferências da União e de suas Entidades,Receitas Brutas Realizadas,4693
+rec_transf_correntes,2022,1.7.0.0.00.0.0 - Transferências Correntes,Receitas Brutas Realizadas,5554
+rec_transf_estados,2022,1.7.2.0.00.0.0 - Transferências dos Estados e do Distrito Federal e de suas Entidades,Receitas Brutas Realizadas,5539
+rec_transf_uniao,2022,1.7.1.0.00.0.0 - Transferências da União e de suas Entidades,Receitas Brutas Realizadas,5551
+rec_tributaria_propria,2022,"1.1.0.0.00.0.0 - Impostos, Taxas e Contribuições de Melhoria",Receitas Brutas Realizadas,5558

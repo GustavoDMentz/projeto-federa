@@ -1,0 +1,54 @@
+variavel,exercicio,conta,coluna,n_entes
+desp_capital_liq,2020,4.0.00.00.00 - Despesas de Capital,Despesas Liquidadas,5549
+desp_corrente_liq,2020,3.0.00.00.00 - Despesas Correntes,Despesas Liquidadas,5559
+desp_f01_legislativa_liq,2020,01 - Legislativa,Despesas Liquidadas,5246
+desp_f04_administracao_liq,2020,04 - Administração,Despesas Liquidadas,5546
+desp_f06_seguranca_liq,2020,06 - Segurança Pública,Despesas Liquidadas,2586
+desp_f08_assistencia_liq,2020,08 - Assistência Social,Despesas Liquidadas,5548
+desp_f09_previdencia_liq,2020,09 - Previdência Social,Despesas Liquidadas,2918
+desp_f10_saude_liq,2020,10 - Saúde,Despesas Liquidadas,5550
+desp_f12_educacao_liq,2020,12 - Educação,Despesas Liquidadas,5551
+desp_f13_cultura_liq,2020,13 - Cultura,Despesas Liquidadas,5055
+desp_f15_urbanismo_liq,2020,15 - Urbanismo,Despesas Liquidadas,5476
+desp_f16_habitacao_liq,2020,16 - Habitação,Despesas Liquidadas,1333
+desp_f17_saneamento_liq,2020,17 - Saneamento,Despesas Liquidadas,3339
+desp_f18_gestao_ambiental_liq,2020,18 - Gestão Ambiental,Despesas Liquidadas,3939
+desp_f20_agricultura_liq,2020,20 - Agricultura,Despesas Liquidadas,5046
+desp_f26_transporte_liq,2020,26 - Transporte,Despesas Liquidadas,4281
+desp_f27_desporto_lazer_liq,2020,27 - Desporto e Lazer,Despesas Liquidadas,5082
+desp_f28_encargos_especiais_liq,2020,28 - Encargos Especiais,Despesas Liquidadas,4558
+desp_intra_liq,2020,"3.1.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,2060
+desp_intra_liq,2020,"3.2.91.00.00 - Aplicação direta decorrente de operação entre Órgãos, fundos e entidades integrantes dos OFSS",Despesas Liquidadas,248
+desp_intra_liq,2020,"3.3.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,767
+desp_intra_liq,2020,"4.4.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,57
+desp_intra_liq,2020,"4.5.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,7
+desp_intra_liq,2020,"4.6.91.00.00 - Aplicação direta decorrente de operação entre órgãos, fundos e entidades integrantes dos OFSS",Despesas Liquidadas,605
+desp_investimentos_liq,2020,4.4.00.00.00 - Investimentos,Despesas Liquidadas,5548
+desp_pessoal_intra_liq,2020,"3.1.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,2060
+desp_pessoal_liq,2020,3.1.00.00.00 - Pessoal e Encargos Sociais,Despesas Liquidadas,5550
+desp_total_exceto_intra_liq,2020,Despesas Exceto Intraorçamentárias,Despesas Liquidadas,5559
+desp_total_liq,2020,3.0.00.00.00 - Despesas Correntes,Despesas Liquidadas,5559
+desp_total_liq,2020,4.0.00.00.00 - Despesas de Capital,Despesas Liquidadas,5549
+fpm_bruto,2020,1.7.1.8.01.2.0 Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Receitas Brutas Realizadas,5514
+fpm_bruto,2020,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Receitas Brutas Realizadas,4757
+fpm_bruto,2020,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Receitas Brutas Realizadas,4785
+fpm_cotas_extraordinarias,2020,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Receitas Brutas Realizadas,4757
+fpm_cotas_extraordinarias,2020,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Receitas Brutas Realizadas,4785
+fpm_deducao_fundeb,2020,1.7.1.8.01.2.0 Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Deduções - FUNDEB,5145
+fpm_deducao_fundeb,2020,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Deduções - FUNDEB,17
+fpm_deducao_fundeb,2020,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Deduções - FUNDEB,13
+fpm_outras_deducoes,2020,1.7.1.8.01.2.0 Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Deduções - Transferências Constitucionais,172
+fpm_outras_deducoes,2020,1.7.1.8.01.2.0 Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Outras Deduções da Receita,136
+fpm_outras_deducoes,2020,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Outras Deduções da Receita,2
+fpm_outras_deducoes,2020,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Deduções - Transferências Constitucionais,2
+fpm_outras_deducoes,2020,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Outras Deduções da Receita,2
+rec_capital_bruta,2020,2.0.0.0.00.0.0 - Receitas de Capital,Receitas Brutas Realizadas,5320
+rec_corrente_bruta,2020,1.0.0.0.00.0.0 - Receitas Correntes,Receitas Brutas Realizadas,5559
+rec_iptu,2020,1.1.1.8.01.1.0 Imposto sobre a Propriedade Predial e Territorial Urbana,Receitas Brutas Realizadas,5349
+rec_iss,2020,1.1.1.8.02.3.0 Imposto sobre Serviços de Qualquer Natureza,Receitas Brutas Realizadas,5407
+rec_transf_capital_estados,2020,2.4.2.0.00.0.0 - Transferências dos Estados e do Distrito Federal e de suas Entidades,Receitas Brutas Realizadas,3498
+rec_transf_capital_uniao,2020,2.4.1.0.00.0.0 - Transferências da União e de suas Entidades,Receitas Brutas Realizadas,5023
+rec_transf_correntes,2020,1.7.0.0.00.0.0 - Transferências Correntes,Receitas Brutas Realizadas,5558
+rec_transf_estados,2020,1.7.2.0.00.0.0 - Transferências dos Estados e do Distrito Federal e de suas Entidades,Receitas Brutas Realizadas,5558
+rec_transf_uniao,2020,1.7.1.0.00.0.0 - Transferências da União e de suas Entidades,Receitas Brutas Realizadas,5557
+rec_tributaria_propria,2020,"1.1.0.0.00.0.0 - Impostos, Taxas e Contribuições de Melhoria",Receitas Brutas Realizadas,5556

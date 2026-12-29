@@ -1,0 +1,53 @@
+variavel,exercicio,conta,coluna,n_entes
+fpm_bruto,2018,1.7.1.8.01.2.0 Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Receitas Brutas Realizadas,5463
+fpm_bruto,2018,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Receitas Brutas Realizadas,4322
+fpm_bruto,2018,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Receitas Brutas Realizadas,4224
+fpm_cotas_extraordinarias,2018,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Receitas Brutas Realizadas,4322
+fpm_cotas_extraordinarias,2018,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Receitas Brutas Realizadas,4224
+fpm_deducao_fundeb,2018,1.7.1.8.01.2.0 Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Deduções - FUNDEB,5046
+fpm_deducao_fundeb,2018,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Deduções - FUNDEB,21
+fpm_deducao_fundeb,2018,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Deduções - FUNDEB,16
+fpm_outras_deducoes,2018,1.7.1.8.01.2.0 Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Deduções - Transferências Constitucionais,181
+fpm_outras_deducoes,2018,1.7.1.8.01.2.0 Cota-Parte do Fundo de Participação dos Municípios - Cota Mensal,Outras Deduções da Receita,179
+fpm_outras_deducoes,2018,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Deduções - Transferências Constitucionais,1
+fpm_outras_deducoes,2018,1.7.1.8.01.3.0 Cota-Parte do Fundo de Participação do Municípios ¿ 1% Cota entregue no mês de dezembro,Outras Deduções da Receita,4
+fpm_outras_deducoes,2018,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Deduções - Transferências Constitucionais,1
+fpm_outras_deducoes,2018,1.7.1.8.01.4.0 Cota-Parte do Fundo de Participação dos Municípios - 1% Cota entregue no mês de julho,Outras Deduções da Receita,2
+rec_capital_bruta,2018,2.0.0.0.00.0.0 - Receitas de Capital,Receitas Brutas Realizadas,5221
+rec_corrente_bruta,2018,1.0.0.0.00.0.0 - Receitas Correntes,Receitas Brutas Realizadas,5536
+rec_iptu,2018,1.1.1.8.01.1.0 Imposto sobre a Propriedade Predial e Territorial Urbana,Receitas Brutas Realizadas,5194
+rec_iss,2018,1.1.1.8.02.3.0 Imposto sobre Serviços de Qualquer Natureza,Receitas Brutas Realizadas,5108
+rec_transf_capital_estados,2018,2.4.2.0.00.0.0 - Transferências dos Estados e do Distrito Federal e de suas Entidades,Receitas Brutas Realizadas,3277
+rec_transf_capital_uniao,2018,2.4.1.0.00.0.0 - Transferências da União e de suas Entidades,Receitas Brutas Realizadas,4869
+rec_transf_correntes,2018,1.7.0.0.00.0.0 - Transferências Correntes,Receitas Brutas Realizadas,5527
+rec_transf_estados,2018,1.7.2.0.00.0.0 - Transferências dos Estados e do Distrito Federal e de suas Entidades,Receitas Brutas Realizadas,5498
+rec_transf_uniao,2018,1.7.1.0.00.0.0 - Transferências da União e de suas Entidades,Receitas Brutas Realizadas,5491
+rec_tributaria_propria,2018,"1.1.0.0.00.0.0 - Impostos, Taxas e Contribuições de Melhoria",Receitas Brutas Realizadas,5533
+desp_capital_liq,2018,4.0.00.00.00 - Despesas de Capital,Despesas Liquidadas,5529
+desp_corrente_liq,2018,3.0.00.00.00 - Despesas Correntes,Despesas Liquidadas,5537
+desp_intra_liq,2018,"3.1.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,2046
+desp_intra_liq,2018,"3.3.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,628
+desp_intra_liq,2018,"4.4.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,53
+desp_intra_liq,2018,"4.5.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,9
+desp_investimentos_liq,2018,4.4.00.00.00 - Investimentos,Despesas Liquidadas,5526
+desp_pessoal_intra_liq,2018,"3.1.91.00.00 - Aplicação Direta Decorrente de Operação entre Órgãos, Fundos e Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social",Despesas Liquidadas,2046
+desp_pessoal_liq,2018,3.1.00.00.00 - Pessoal e Encargos Sociais,Despesas Liquidadas,5534
+desp_total_liq,2018,3.0.00.00.00 - Despesas Correntes,Despesas Liquidadas,5537
+desp_total_liq,2018,4.0.00.00.00 - Despesas de Capital,Despesas Liquidadas,5529
+desp_f01_legislativa_liq,2018,01 - Legislativa,Despesas Liquidadas,5077
+desp_f04_administracao_liq,2018,04 - Administração,Despesas Liquidadas,5524
+desp_f06_seguranca_liq,2018,06 - Segurança Pública,Despesas Liquidadas,2497
+desp_f08_assistencia_liq,2018,08 - Assistência Social,Despesas Liquidadas,5520
+desp_f09_previdencia_liq,2018,09 - Previdência Social,Despesas Liquidadas,2901
+desp_f10_saude_liq,2018,10 - Saúde,Despesas Liquidadas,5523
+desp_f12_educacao_liq,2018,12 - Educação,Despesas Liquidadas,5523
+desp_f13_cultura_liq,2018,13 - Cultura,Despesas Liquidadas,5102
+desp_f15_urbanismo_liq,2018,15 - Urbanismo,Despesas Liquidadas,5418
+desp_f16_habitacao_liq,2018,16 - Habitação,Despesas Liquidadas,1267
+desp_f17_saneamento_liq,2018,17 - Saneamento,Despesas Liquidadas,3184
+desp_f18_gestao_ambiental_liq,2018,18 - Gestão Ambiental,Despesas Liquidadas,3811
+desp_f20_agricultura_liq,2018,20 - Agricultura,Despesas Liquidadas,5047
+desp_f26_transporte_liq,2018,26 - Transporte,Despesas Liquidadas,4228
+desp_f27_desporto_lazer_liq,2018,27 - Desporto e Lazer,Despesas Liquidadas,5116
+desp_f28_encargos_especiais_liq,2018,28 - Encargos Especiais,Despesas Liquidadas,4457
+desp_total_exceto_intra_liq,2018,Despesas Exceto Intraorçamentárias,Despesas Liquidadas,5537
