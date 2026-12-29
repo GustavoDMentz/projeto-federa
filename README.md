@@ -134,13 +134,13 @@ A ODbL pede que bases derivadas dela, quando publicadas, mantenham a mesma licen
 
 ## Como o trabalho foi feito
 
-O roteiro, as hipóteses e as decisões de escopo são de Gustavo Dullius Mentz. A coleta, o código, as análises e os textos foram feitos com o apoio do Claude, IA da Anthropic, creditado como coautor, em dezembro de 2026. O trabalho não passou por revisão de pares.
+O roteiro, as hipóteses e as decisões de escopo são de quem mantém o projeto. A coleta, o código, as análises e os textos foram feitos com o apoio do Claude, IA da Anthropic, em dezembro de 2026. O trabalho não passou por revisão de pares.
 
 Parte das referências dos relatórios técnicos foi lida em resumo, não no texto integral. Confira o original antes de citar uma delas. O relatório executivo diz quais foram conferidas na fonte.
 
 ## Como citar
 
-> MENTZ, Gustavo Dullius; CLAUDE (Anthropic). **Projeto Federa: dinheiro, tamanho e progresso social nos municípios brasileiros**. 2026. Disponível em: <https://github.com/GustavoDMentz/projeto-federa>.
+Se usar algo daqui, cite o **Projeto Federa**.
 
 O GitHub também gera a citação pelo botão *Cite this repository*, a partir de [`CITATION.cff`](CITATION.cff).
 
@@ -148,12 +148,12 @@ Cite também a fonte original dos dados. Use a posição de uma cidade no IPS se
 
 ## Licença
 
-Use, copie, mude e publique à vontade, inclusive para fins comerciais, **desde que cite Gustavo Dullius Mentz e o Projeto Federa**.
+Use, copie, mude e publique à vontade, inclusive para fins comerciais, **desde que cite o Projeto Federa**.
 
 | O que | Licença | O que pede |
 |:---|:---|:---|
 | Código (`code/`) | [MIT](LICENSE) | Manter o aviso de autoria |
-| Textos, gráficos e painel (`relatorios/`, `docs/`, este README) | [CC BY 4.0](LICENSE-TEXTOS.txt) | Citar o autor |
-| Tabelas (`processed/`, `interim/`) | [ODbL 1.0](LICENSE-TABELAS.txt) | Citar o autor e publicar bases derivadas com a mesma licença, como exige a licença dos dados do Tesouro |
+| Textos, gráficos e painel (`relatorios/`, `docs/`, este README) | [CC BY 4.0](LICENSE-TEXTOS.txt) | Citar o projeto |
+| Tabelas (`processed/`, `interim/`) | [ODbL 1.0](LICENSE-TABELAS.txt) | Citar o projeto e publicar bases derivadas com a mesma licença, como exige a licença dos dados do Tesouro |
 
 Os arquivos em `raw/` são das instituições de origem e seguem as condições de cada uma, na tabela de fontes acima. A fonte Manrope, usada no painel, tem licença OFL.
