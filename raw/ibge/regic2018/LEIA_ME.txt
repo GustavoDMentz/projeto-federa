@@ -1,0 +1,59 @@
+Estrutura das bases de dados – REGIC 2018 – Divulgação preliminar – Temática de saúde.
+
+A base de dados disponibilizada é dividida em arquivos tabulares, no formato XLSX, e arquivos gráficos, no formato SHP. É composta dos seguintes elementos:
+
+Bases gráficas
+a) Indice_de_atracao_baixa_media_complexidade_saude.zip: Arquivo de pontos com a localização das sedes das cidades de acordo com a definição do REGIC 2018 (municípios isolados mais arranjos populacionais), que foram citadas como destino na busca por serviços de saúde de baixa e média complexidade.  O arquivo apresenta os seguintes atributos:
+	- Geocódigo: código do IBGE de 7 dígitos para o município onde está localizada a sede do município isolado ou do município de referência do arranjo populacional. 
+	- Municipio:  Nome do município onde está localizada a sede do município isolado ou do município de referência do arranjo populacional.
+	- Nome_cidad: Nome da cidade de acordo com os critérios adotados no REGIC 2018. (nome do município isolado ou do Arranjo Populacional)
+	- Quest_3: Índice de Atração Temática para serviços de saúde de baixa e média complexidades
+
+b) Indice_de_atracao_alta_complexidade_saude.zip: Arquivo de pontos com a localização das sedes das cidades de acordo com a definição do REGIC 2018 (municípios isolados mais arranjos populacionais), que foram citadas como destino na busca por serviços de saúde de baixa e média complexidade.  O arquivo apresenta os seguintes atributos:
+	- Geocódigo: código do IBGE de 7 dígitos para o município onde está localizada a sede do município isolado ou do município de referência do arranjo populacional. 
+	- Municipio:  Nome do município onde está localizada a sede do município isolado ou do município de referência do arranjo populacional.
+	- Nome_cidad: Nome da cidade de acordo com os critérios adotados no REGIC 2018. (nome do município isolado ou do Arranjo Populacional)
+	- Quest_4: Índice de Atração Temática para serviços de saúde de alta complexidade.
+c) rede_de_baixaMedia_e_alta_complexidade.zip: arquivo linear das ligações da primeira opção de destino na busca de serviços de saúde de baixa/média complexidade ou alta complexidade. O arquivo apresenta os seguintes atributos:
+	- IDREG: identificador único da ligação. O identificador possui 14 dígitos e é formado pelo código de município do IBGE de 7 dígitos da origem do fluxo, concatenado com o código de munício do IBGE de 7 dígitos do município ou arranjo populacional de destino.
+	- ORIGEM: código do IBGE de 7 dígitos do município isolado de origem ou do município de referência do arranjo populacional de origem.
+	- NOME_ORIGE: nome do município isolado de origem ou do arranjo populacional de origem.
+	- DESTINO: código do IBGE de 7 dígitos do município isolado de destino ou do município de referência do arranjo populacional de destino, onde há a oferta do serviço de saúde.
+	- NOME_DESTI: nome do município isolado de destino ou do arranjo populacional de destino, onde há a oferta do serviço de saúde.
+	- QUEST_3: o código “1” neste campo representa que o destino é a primeira opção na busca por serviços de saúde de baixa e média complexidade, de acordo com o que foi informado na origem. O código “0” indica que o destino não é a primeira opção.
+- QUEST_4: o código “1” neste campo representa que o destino é a primeira opção na busca por serviços de saúde de alta complexidade, de acordo com o que foi informado na origem. O código “0” indica que o destino não é a primeira opção.
+d) REGIC2018_Regioes_Alta_complexidade_saude_1aproximacao.zip: arquivo com os polígonos das regiões de atendimento a serviços de saúde de alta complexidade.
+e) REGIC2018_Regioes_BaixaMedia_complexidade_saude_1aproximacao.zip: arquivo com os polígonos das regiões de atendimento a serviços de saúde de baixa e média complexidade.
+
+
+Bases tabulares
+a)	REGIC 2018 SAÚDE Arranjo Populacional: Este arquivo contém todas as ligações entre as cidades, de acordo com os critérios adotados no REGIC 2018. (município isolado ou do Arranjo Populacional), para os deslocamentos em busca de serviços de saúde de baixa/média complexidade e alta complexidade. A planilha apresenta a seguinte estrutura:
+- Q3_DESTINO_PRINCIPAL:  Tabela que apresenta o destino principal para prestação de serviços de saúde de baixa e média complexidade, segundo informado nas cidades de origem.
+- Q3_LIGAÇOES_COMPLETAS: Dados de ligações referentes à questão 3: “Quais são os municípios mais procurados pela população para utilização de serviços de saúde de baixa e média complexidade (consultas médicas e odontológicas, raio x, colocação de gesso etc.)?” Inclui tanto serviços de saúde pública quanto particular. Não inclui instituições médicas no próprio município.
+- Q4_DESTINO_PRINCIPAL: Tabela que apresenta o destino principal para prestação de serviços de saúde de alta complexidade, segundo informado nas cidades de origem.
+- Q4_LIGAÇÔES_COMPLETAS: Dados de ligações referentes à questão 4: “Quais são os municípios mais procurados pela população para utilização de serviços de saúde de alta complexidade (internações, cirurgias, ressonância magnética, tomografia, tratamento de câncer etc.)?” Inclui tanto serviços de saúde pública quanto particular. Não inclui instituições médicas no próprio município.
+- INDICE_DE_ATRAÇAO_POP_ Q3 e Q4: Tabela com os índices de atração temático das questões 3 (busca de serviços de saúde de baixa e média complexidade) e 4 (serviços de saúde de alta complexidade). 
+- METADADOS_Q3_DESTINO_PRINCIPAL: aba com os metadados da tabela Q3_DESTINO_PRINCIPAL.
+- METADADOS_Q3_LIGAÇÕES_COMPLETAS: aba com os metadados da tabela Q3_LIGAÇÕES_COMPLETAS.
+- METADADOS_Q4_DESTINO_PRINCIPAL: aba com os metadados da tabela Q4_DESTINO_PRINCIPAL.
+- METADADOS Q4_LIGAÇÕES_COMPLETAS: aba com os metadados da tabela Q4_LIGAÇÕES_COMPLETAS.
+- METADADOS_INDICE_ATRACAO_POPULA: aba com os metadados da tabela - INDICE_DE_ATRAÇAO_POP_ Q3 e Q4.
+
+
+b)	REGIC 2018 SAÚDE Municípios: Este arquivo contém todas as ligações entre municípios, para os deslocamentos em busca de serviços de saúde de baixa/média complexidade e alta complexidade. A única diferença em relação ao arquivo “REGIC 2018 SAÚDE Arranjo Populacional.xlsx” é a unidade territorial de agregação dos dados. A planilha apresenta a seguinte estrutura:
+- Q3_DESTINO_PRINCIPAL:  Tabela que apresenta o destino principal para prestação de serviços de saúde de baixa e média complexidade, segundo informado nos municípios de origem
+- Q3_LIGAÇOES_COMPLETAS: Dados de ligações referentes à questão 3: “Quais são os municípios mais procurados pela população para utilização de serviços de saúde de baixa e média complexidade (consultas médicas e odontológicas, raio x, colocação de gesso etc.)?” Inclui tanto serviços de saúde pública quanto particular. Não inclui instituições médicas no próprio município.
+- Q4_DESTINO_PRINCIPAL: Tabela que apresenta o destino principal para prestação de serviços de saúde de alta complexidade, segundo informado nas cidades de origem.
+- Q4_LIGAÇÔES_COMPLETAS: Dados de ligações referentes à questão 4: “Quais são os municípios mais procurados pela população para utilização de serviços de saúde de alta complexidade (internações, cirurgias, ressonância magnética, tomografia, tratamento de câncer etc.)?” Inclui tanto serviços de saúde pública quanto particular. Não inclui instituições médicas no próprio município.
+- INDICE_DE_ATRAÇAO_POP_ Q3 e Q4: Tabela com os índices de atração temático das questões 3 (busca de serviços de saúde de baixa e média complexidade) e 4 (serviços de saúde de alta complexidade). 
+- METADADOS_Q3_DESTINO_PRINCIPAL: aba com os metadados da tabela Q3_DESTINO_PRINCIPAL.
+- METADADOS_Q3_LIGAÇÕES_COMPLETAS: aba com os metadados da tabela Q3_LIGAÇÕES_COMPLETAS.
+- METADADOS_Q4_DESTINO_PRINCIPAL: aba com os metadados da tabela Q4_DESTINO_PRINCIPAL.
+- METADADOS Q4_LIGAÇÕES_COMPLETAS: aba com os metadados da tabela Q4_LIGAÇÕES_COMPLETAS.
+- METADADOS_INDICE_ATRACAO_POPULA: aba com os metadados da tabela - INDICE_DE_ATRAÇAO_POP_ Q3 e Q4.
+
+c)	Polos de Serviços de saúde - REGIC2018: Este arquivo contém os polos e subpolos das regiões de busca de serviços de saúde, tanto de alta complexidade, como de baixa e média complexidade. 
+
+d)	REGIC2018_Regionalizacao_Saude_Primeira_Aproximacao: Este arquivo contém a primeira aproximação da regionalização de saúde a partir do REGIC 2018, tanto para alta complexidade, como para baixa e média complexidade. 
+
+e)	Arranjos_Populacionais_considerados_no_REGIC_2018: Composição dos arranjos populacionais utilizados no REGIC 2018.
