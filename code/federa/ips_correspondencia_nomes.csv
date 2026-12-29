@@ -1,0 +1,7 @@
+municipio_ips,uf,cod_ibge,municipio_ibge,motivo
+Gracho Cardoso,SE,2802601,Graccho Cardoso,grafia diferente; único sem par na UF
+Arês,RN,2401206,Arez,grafia diferente; único sem par na UF
+Açu,RN,2400208,Assú,grafia diferente; único sem par na UF (RN tem 2 casos)
+Barão de Monte Alto,MG,3105509,Barão do Monte Alto,grafia diferente; único sem par na UF
+São Luiz,RR,1400605,São Luiz do Anauá,nome antigo/abreviado; único sem par na UF
+Governador Edison Lobão,MA,2104552,Ribeirãozinho do Maranhão,nome diferente; único sem par na UF

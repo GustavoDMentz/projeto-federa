@@ -1,0 +1,12 @@
+# Nenhuma conversão de fim de linha: os hashes do manifesto dependem dos bytes exatos
+* -text
+*.parquet binary
+*.xls binary
+*.xlsx binary
+*.zip binary
+*.docx binary
+relatorios/** linguist-documentation
+code/federa/painel/modelo.html linguist-documentation
+raw/** linguist-vendored
+interim/** linguist-vendored
+processed/** linguist-vendored

@@ -1,0 +1,53 @@
+arquivo,bytes,sha256,motivo,como_obter
+interim/ips_2026.csv,2603583,79ce2b8c8ba4dc0843a7ca0a940a49bad0c9e5487c66ea56bd1971c755affc8d,contém a exportação do IPS Brasil,python3 -I code/completar_ips.py
+interim/ips_2026.parquet,1609978,6d885d5589f56e83ee9b0bbaf0853150368fa4bb07c8a45a8f5ddbe7902b17b9,contém a exportação do IPS Brasil,python3 -I code/completar_ips.py
+interim/siconfi_dca_2019_long.csv.gz,27494200,e7cd1343b743d801d407387aeb7c9a0e59fd5376a3ce1d22fbfcf73e8cde2cb6,repete o arquivo .parquet de mesmo nome,ler o .parquet
+interim/siconfi_dca_2020_long.csv.gz,26983723,dee059abb4e4838fcb64b5ab693fa14fae808fc8e9cdbeb002a13fc5cf9ea977,repete o arquivo .parquet de mesmo nome,ler o .parquet
+interim/siconfi_dca_2021_long.csv.gz,28068696,6505e310f3c11813cb1a1b9eb9b68b117a7814bac5efcc189c27f992b288722b,repete o arquivo .parquet de mesmo nome,ler o .parquet
+interim/siconfi_dca_2022_long.csv.gz,30016905,1288f0fa4db0e23ad96acdae386b3963e073bfa27a902d8a4ddfa5bd08ea53ce,repete o arquivo .parquet de mesmo nome,ler o .parquet
+interim/siconfi_dca_2023_long.csv.gz,31627127,194dbb034103917ed32d2a209f6a770ac459d2312715435d99036f43597e8951,repete o arquivo .parquet de mesmo nome,ler o .parquet
+interim/siconfi_dca_2024_long.csv.gz,30845119,971d8ca982ad96722bed3f203c901d74360ba9b563faee9a57e265c57857270a,repete o arquivo .parquet de mesmo nome,ler o .parquet
+interim/siconfi_dca_2025_long.csv.gz,32056971,79e4ba3b0719cea8b3377ebde3473c4502bc331ac3106ece123dd7f04595776c,repete o arquivo .parquet de mesmo nome,ler o .parquet
+interim/tesouro_transferencias_mensais.csv.gz,110552337,84fa6139f40109b651ac21f25ba5975f4a07b23c649c079b201d8053b1b4aabc,acima do limite de 100 MB por arquivo do GitHub,python3 -I code/run_phase1.py --etapas tesouro
+interim/tesouro_transferencias_mensais.parquet,119606667,3dae0c446c756d5c25f0859f7bacb3946f81ca35ec664d119874fbdedf858b8a,acima do limite de 100 MB por arquivo do GitHub,python3 -I code/run_phase1.py --etapas tesouro
+raw/ibge/munic/Base_MUNIC_2018_xlsx_20201103.zip,20700702,ef0b1668d6562a96c3cc9153cd268b3596a36613c4aed605ace160bf7e2761c9,"traz características pessoais de prefeitos e secretários, não usadas no estudo",python3 -I code/run_phase4.py --etapas fontes
+raw/ibge/munic/Base_MUNIC_2021_20240425.xlsx,18796622,cc3b942c2885798e767100766c3b2888e31d1eca42b796538af2cfc3e76edb4e,"traz características pessoais de prefeitos e secretários, não usadas no estudo",python3 -I code/run_phase4.py --etapas fontes
+raw/ips/ips_brasil_2026_export.csv,2596647,c77d938ffda7a43febc25629d7b14b70e3fb5ca7d03c0a34d23533a1d946b8db,site do IPS Brasil com direitos reservados,python3 -I code/completar_ips.py
+raw/siconfi/dca/2014_despesas_funcao.jsonl.gz,9099955,49ce06cdc9638229fb5e73a60b207d50bdadcced4492b1e765595facb7a79047,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2014_despesas_natureza.jsonl.gz,10581769,762b3040c099d684f6f1dff929f449c486886f33931ae3a915b6dac4965e71cb,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2014_receitas.jsonl.gz,7494450,ded966d541bba4db67ae5e325eb635496d1255bfbd4458b5e0533015c286f2d1,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2015_despesas_funcao.jsonl.gz,9564558,239412bf790e932e1e653266ded0e41910f6872d65c99df51927a5fb9a03e232,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2015_despesas_natureza.jsonl.gz,11209520,145bf41b9676ea261dcec347fe93552f9097ba51d5b2606921770c4ed1aae881,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2015_receitas.jsonl.gz,9320823,c7faff8a8a0bc8d7945c8755bd72d923ff20e3a1d7e80f44c0378b82d488377f,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2016_despesas_funcao.jsonl.gz,8960258,799b7dc291c1882970bbd4402c934a81385413f66e7055d5c10697569cc7c806,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2016_despesas_natureza.jsonl.gz,10638392,7ea766bc291ac6765f8628c15fa781c1b8080902cc55bede40f42a42dbba787f,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2016_receitas.jsonl.gz,10231338,8264287e66048eb876c6c75e744191c91377387e29b8e148e0b95e93ad78c055,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2017_despesas_funcao.jsonl.gz,10005520,1b4a2aaea2b1a68bdb7d02508dc5edf099e4b256b2af1f313e687ae057a5bdfd,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2017_despesas_natureza.jsonl.gz,11375363,3ba325e81e4598f508d58472bb7aceb6fa3dd3b14dc59b30f42e1d70b42886d6,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2017_receitas.jsonl.gz,10542615,b9a603871bd72dbbe4328f8211dab275cdde976eebbbf0c9bcda5dd77936c17f,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2018_despesas_funcao.jsonl.gz,10400917,774d1b037e59cd28138bef0419a100d6292cf77f030b9dbee09abb9fafc8ce17,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2018_despesas_natureza.jsonl.gz,11730505,d473c871ea108a3cfd27e061f2bf92a925979a106c14ec278db5ee476ee91732,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2018_receitas.jsonl.gz,11351591,42ca89046cd0b382e27e617eda640220eef4812684b728a10c0198667fa53718,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2019_despesas_funcao.jsonl.gz,10326065,4096b486bcb71d3ede23237dab0fc3394307e6a94c242fca74cecbc0ce54303e,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2019_despesas_natureza.jsonl.gz,12053799,2dadd98b338e282bdb2a4c9593a27631b2551bef1db3510958df93c45e9504a9,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2019_receitas.jsonl.gz,14124329,284205cb821f1ebb3dd82744984e872f80c06bd07fa04c62c7a8034f31d8dfcb,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2020_despesas_funcao.jsonl.gz,9642021,76898a36da115ed7c522022f22b2b4f6131774d01a2fc5ab8507239454ab9669,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2020_despesas_natureza.jsonl.gz,11818809,21f6dc17141e4b12124a4fa2176c11c463ff313450020e809eeff61a1f0b4721,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2020_receitas.jsonl.gz,14731181,e7fa08f0ba141074dc8735ddf3a563426823d2c52bb84ed006e92b5711e38a31,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2021_despesas_funcao.jsonl.gz,10258617,3cfe059dbc6a1b1fab47ff427d387c6972cfcface75cd4ff1c6bc8a3c0c83c59,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2021_despesas_natureza.jsonl.gz,12376087,81055395bbbd23a19b488d98e2ff81701f1ad446bb79cdc90ae716a286c7fbae,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2021_receitas.jsonl.gz,14723966,87bb2e688be8958b1dfb5b1b57f52e121df49a096396f68e17caae98fc63f738,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2022_despesas_funcao.jsonl.gz,10794219,48379a37f379f46e8d1d04d9f7f55980a289aaa25ec8dc7a4c59a373fac25e22,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2022_despesas_natureza.jsonl.gz,12708680,6e36d63f2a71db42214f6d3d9306bf193ed62193908ad9ac51d9af8304fa48cd,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2022_receitas.jsonl.gz,16070102,f060a552b820097e47b938e83026c3ff1df5be17e15312cc9394b87a3ef98c5d,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2023_despesas_funcao.jsonl.gz,11244328,8401dff4f4f69e825f67fbcc6daea640e404c1b27524af81179db919de4060e0,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2023_despesas_natureza.jsonl.gz,13268808,b0407a71aaaabe640a5f7c78d4f9002e2c6cbfe5e2479e52105efafbc0afb5bd,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2023_receitas.jsonl.gz,16562909,732ef9c54deaf6154451e3c17e7262de4e6f942d5f40c36078551a1cd7c75cc0,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2024_despesas_funcao.jsonl.gz,10684086,c8144119945d7a1c2fa5b6c2d29333fc1bc5ebb7bcc4650020d9b9af9b137c30,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2024_despesas_natureza.jsonl.gz,12965646,80cecdce9e133ddda5567b190883e4be984f8926bdd742d1e842d04cd734afab,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2024_receitas.jsonl.gz,16841138,6dc13b1b899f76cebe031198f6cd0ff6ce7506b67c67b7b1c09bfcacc44d0899,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2025_despesas_funcao.jsonl.gz,11398427,d843ab0d028ef3866b3c313555c518c95f15c8f54ee87862eb9d47ef71bbc8c9,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2025_despesas_natureza.jsonl.gz,13441352,f5854e80bac50b3d7f541f1e110262fc97bedb4b035db31395728453510fbd68,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+raw/siconfi/dca/2025_receitas.jsonl.gz,16748671,fa885d8b23ac7e28d58dc8f8aea7d54fd9a5ce1398e5d25d6e2c7f7bdf521a54,tamanho (425 MB no total),python3 -I code/federa/siconfi_crawl.py --anos <ano>
+processed/base_municipal_consolidada.parquet (versão com as 60 colunas do IPS),6628129,13a9dedeccf9233468d44e4adcb6123e5d197e1e7f80b861995eea708fc5e85a,"indicadores do IPS Brasil, com direitos reservados",python3 -I code/completar_ips.py
+processed/base_municipal_consolidada.csv (versão com as 60 colunas do IPS),12796952,77c450f3e1834c164a0b30c6b8cbd7a4a6e1cd05cbe5969ee0f4f3859298516b,"indicadores do IPS Brasil, com direitos reservados",python3 -I code/completar_ips.py

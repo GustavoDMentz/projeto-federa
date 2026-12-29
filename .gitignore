@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+node_modules/
+*.part
+# Fora do repositório de propósito: ver manifest/fora_do_repositorio.csv
+raw/ips/ips_brasil_2026_export.csv
+raw/siconfi/dca/
+raw/ibge/munic/
+interim/ips_2026.*
+interim/tesouro_transferencias_mensais.*
+interim/siconfi_dca_*_long.csv.gz

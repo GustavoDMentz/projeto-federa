@@ -1,0 +1,58 @@
+componente;indicador;coluna_exportacao;ano;fonte;limite_superior;limite_inferior;transformacao;sobreposicao;no_restrito;bloco_servicos
+Nutrição e Cuidados Médicos Básicos;Cobertura Vacinal (poliomielite);=;2023;SI-PNI/IEPS;100;0;;nenhuma;1;saude
+Nutrição e Cuidados Médicos Básicos;Hospitalizações por Condições Sensíveis à Atenção Primária;=;2023;SIH/IEPS;0;4546.01;;nenhuma;1;saude
+Nutrição e Cuidados Médicos Básicos;Mortalidade Ajustada por Condições Sensíveis à Atenção Primária;=;2023;SIM/IEPS;0;236.9;;nenhuma;1;saude
+Nutrição e Cuidados Médicos Básicos;Mortalidade Infantil até 5 anos;=;2024;SIM e Sinasc;0;61.15;;nenhuma;1;saude
+Nutrição e Cuidados Médicos Básicos;Subnutrição;=;2025;Sisvan;0;21.53;;nenhuma;1;
+Água e Saneamento;Abastecimento de Água Via Rede de Distribuição;=;2025;CadÚnico;100;0;;nenhuma;1;urbano
+Água e Saneamento;Esgotamento Sanitário Adequado;=;2025;CadÚnico;100;0;;nenhuma;1;urbano
+Água e Saneamento;Índice de Abastecimento de Água;=;2023;Sinisa;100;0;;nenhuma;1;urbano
+Água e Saneamento;Índice de Perdas de Água na Distribuição;=;2023;Sinisa;0;100;;nenhuma;1;
+Moradia;Domicílios com Coleta de Resíduos Adequada;=;2025;CadÚnico;100;0;;nenhuma;1;urbano
+Moradia;Domicílios com Iluminação Elétrica Adequada;=;2025;CadÚnico;100;0;;nenhuma;1;
+Moradia;Domicílios com Paredes Adequadas;=;2025;CadÚnico;100;0;;nenhuma;1;
+Moradia;Domicílios com Pisos Adequados;=;2025;CadÚnico;100;0;;nenhuma;1;
+Segurança Pessoal;Assassinatos de Jovens;=;2024;SIM;0;6;categorias:0,57,105,181;nenhuma;1;
+Segurança Pessoal;Assassinatos de Mulheres;=;2024;SIM;0;5;categorias:0,14,29,61;nenhuma;1;
+Segurança Pessoal;Homicídios;=;2024;SIM;0;72.74;;nenhuma;1;
+Segurança Pessoal;Mortes por Acidentes de Transporte;=;2024;SIM;0;5;categorias:0,32,57,102;nenhuma;1;
+Acesso ao Conhecimento Básico;Abandono no Ensino Fundamental;=;2024;Inep;0;26.36;;nenhuma;1;educacao
+Acesso ao Conhecimento Básico;Abandono no Ensino Médio;=;2024;Inep;0;30.52;;nenhuma;1;
+Acesso ao Conhecimento Básico;Distorção Idade-Série no Ensino Médio;=;2024;Inep;0;76.34;;nenhuma;1;
+Acesso ao Conhecimento Básico;Evasão no Ensino Médio;=;2021-2022;Inep;0;26;;nenhuma;1;
+Acesso ao Conhecimento Básico;Ideb Ensino Fundamental;=;2023;Inep;10;2.6;;nenhuma;1;educacao
+Acesso ao Conhecimento Básico;Reprovação Escolar no Ensino Médio;=;2024;Inep;0;38.54;;nenhuma;1;
+Acesso à Informação e Comunicação;Cobertura de Internet Móvel (4G/5G);=;2024;Anatel;100;0;;nenhuma;1;
+Acesso à Informação e Comunicação;Densidade de Internet Banda Larga Fixa;=;2024;Anatel;100;0;;nenhuma;1;
+Acesso à Informação e Comunicação;Densidade Telefonia Móvel;=;2024;Anatel;100;0;;nenhuma;1;
+Acesso à Informação e Comunicação;Qualidade de Internet Móvel;=;2025;Anatel;100;0;;nenhuma;1;
+Saúde e Bem-estar;Consumo de ultraprocessados;=;2025;Sisvan;0;100;;nenhuma;1;
+Saúde e Bem-estar;Expectativa de Vida;=;2010;Ipea/Pnud/FJP;78.64;65.3;;anterior ao gasto analisado (2010);0;
+Saúde e Bem-estar;Mortalidade entre 15 e 50 anos;=;2024;SIM;29.9;642.49;;nenhuma;1;
+Saúde e Bem-estar;Mortalidades por Doenças Crônicas Não Transmissíveis;=;2024;SIM;77.25;573.85;;nenhuma;1;
+Saúde e Bem-estar;Obesidade;=;2025;Sisvan;7.37;51.27;;nenhuma;1;
+Saúde e Bem-estar;Suicídios;=;2024;SIM;0;37.26;;nenhuma;1;
+Qualidade do Meio Ambiente;Áreas Verdes Urbanas;Índice de Vulnerabilidade Climática dos Municípios (IVCM);2022;MapBiomas;16.83;0;;nenhuma;1;
+Qualidade do Meio Ambiente;Emissões de CO₂e por Habitante;Áreas Verdes Urbanas;2024;Seeg;0;286.58;log;mesmo denominador do gasto (por habitante);0;
+Qualidade do Meio Ambiente;Focos de Calor;Emissões de CO₂e por Habitante;2025;Inpe;0;385.98;;mesmo denominador do gasto (por habitante);0;
+Qualidade do Meio Ambiente;Índice de Vulnerabilidade Climática dos Municípios (IVCM);Supressão da Vegetação Primária e Secundária;2024;Instituto Votorantim;0;81.62;;nenhuma;1;
+Qualidade do Meio Ambiente;Supressão da Vegetação Primária e Secundária;Focos de Calor;2024;MapBiomas;0;75.79;;nenhuma;1;
+Direitos Individuais;Acesso a Programas de Direitos Humanos;=;2023;Munic/IBGE;13;0;;mede a existência de política municipal;0;
+Direitos Individuais;Existência de Ações para Direitos de Minorias;=;2023;Munic/IBGE;12;0;;mede a existência de política municipal;0;
+Direitos Individuais;Índice de Atendimento à Demanda de Justiça;Taxa de Congestionamento Líquida de Processos;2025;CNJ;196.23;0;;nenhuma;1;
+Direitos Individuais;Resposta a Processos Familiares;Índice de Atendimento à Demanda de Justiça;2025;CNJ;0;2368.13;log;nenhuma;1;
+Direitos Individuais;Resposta a Processos Previdenciários;=;2025;CNJ;0;4602.6;log;nenhuma;1;
+Direitos Individuais;Taxa de Congestionamento Líquida de Processos;Resposta a Processos Familiares;2025;CNJ;0;100;;nenhuma;1;
+Liberdades Individuais e de Escolha;Acesso à Cultura, Lazer e Esporte;=;2021;Munic/IBGE;11;0;;mede a existência de estrutura municipal;0;
+Liberdades Individuais e de Escolha;Gravidez na Adolescência (<19);=;2024;Sinasc;0;38.18;;nenhuma;1;
+Liberdades Individuais e de Escolha;Índice de Vulnerabilidade das Famílias do CadÚnico (IVCAD);=;2025;CadÚnico;0;0.75;;mede renda e pobreza, que são controles;0;
+Liberdades Individuais e de Escolha;Praças e Parques em Áreas Urbanas;=;2022;MapBiomas;25.12;0;;mesmo denominador do gasto (por habitante);0;
+Inclusão Social;Famílias em Situação de Rua;=;2025;CadÚnico;0;207.72;;nenhuma;1;
+Inclusão Social;Paridade de Gênero na Câmara Municipal;=;2024;TSE;1;0;;nenhuma;1;
+Inclusão Social;Paridade de Negros na Câmara Municipal;=;2024;TSE;1;0;;nenhuma;1;
+Inclusão Social;Violência Contra Indígenas;=;2024;Sinan;0;2000;log;nenhuma;1;
+Inclusão Social;Violência Contra Mulheres;=;2024;Sinan;0;1010.18;log;nenhuma;1;
+Inclusão Social;Violência Contra Negros;=;2024;Sinan;0;1215.94;log;nenhuma;1;
+Acesso à Educação Superior;Empregados com Ensino Superior;=;2024;Rais;148.77;1.14;;inclui servidores municipais (a folha é gasto);0;
+Acesso à Educação Superior;Mulheres Empregadas com Ensino Superior;=;2024;Rais;161.9;1.27;;inclui servidoras municipais (a folha é gasto);0;
+Acesso à Educação Superior;Nota Mediana no Enem;=;2024;Inep;800;363.26;;nenhuma;1;

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Se usar este trabalho, cite o autor como abaixo."
+title: "Projeto Federa: dinheiro, tamanho e progresso social nos municípios brasileiros"
+type: dataset
+authors:
+  - family-names: "Mentz"
+    given-names: "Gustavo Dullius"
+  - name: "Claude (Anthropic)"
+date-released: "2026-12-29"
+version: "1.0"
+url: "https://github.com/GustavoDMentz/projeto-federa"
+license:
+  - MIT
+  - CC-BY-4.0
+  - ODbL-1.0
