@@ -1,0 +1,58 @@
+componente,indicador,coluna_exportacao,ano,fonte,limite_superior,limite_inferior,transformacao,sobreposicao,no_restrito,bloco_servicos,peso_efetivo
+Nutrição e Cuidados Médicos Básicos,Cobertura Vacinal (poliomielite),Cobertura Vacinal (poliomielite),2023,SI-PNI/IEPS,100.0,0.0,,nenhuma,1,saude,21.636781969179108
+Nutrição e Cuidados Médicos Básicos,Hospitalizações por Condições Sensíveis à Atenção Primária,Hospitalizações por Condições Sensíveis à Atenção Primária,2023,SIH/IEPS,0.0,4546.01,,nenhuma,1,saude,6.112273515056211
+Nutrição e Cuidados Médicos Básicos,Mortalidade Ajustada por Condições Sensíveis à Atenção Primária,Mortalidade Ajustada por Condições Sensíveis à Atenção Primária,2023,SIM/IEPS,0.0,236.9,,nenhuma,1,saude,13.65187955782363
+Nutrição e Cuidados Médicos Básicos,Mortalidade Infantil até 5 anos,Mortalidade Infantil até 5 anos,2024,SIM e Sinasc,0.0,61.15,,nenhuma,1,saude,18.15439446145179
+Nutrição e Cuidados Médicos Básicos,Subnutrição,Subnutrição,2025,Sisvan,0.0,21.53,,nenhuma,1,,46.41127338766294
+Água e Saneamento,Abastecimento de Água Via Rede de Distribuição,Abastecimento de Água Via Rede de Distribuição,2025,CadÚnico,100.0,0.0,,nenhuma,1,urbano,33.8254130308269
+Água e Saneamento,Esgotamento Sanitário Adequado,Esgotamento Sanitário Adequado,2025,CadÚnico,100.0,0.0,,nenhuma,1,urbano,15.309597133595837
+Água e Saneamento,Índice de Abastecimento de Água,Índice de Abastecimento de Água,2023,Sinisa,100.0,0.0,,nenhuma,1,urbano,30.13952760240392
+Água e Saneamento,Índice de Perdas de Água na Distribuição,Índice de Perdas de Água na Distribuição,2023,Sinisa,0.0,100.0,,nenhuma,1,,20.725651133115395
+Moradia,Domicílios com Coleta de Resíduos Adequada,Domicílios com Coleta de Resíduos Adequada,2025,CadÚnico,100.0,0.0,,nenhuma,1,urbano,13.228244184548872
+Moradia,Domicílios com Iluminação Elétrica Adequada,Domicílios com Iluminação Elétrica Adequada,2025,CadÚnico,100.0,0.0,,nenhuma,1,,26.065978938863584
+Moradia,Domicílios com Paredes Adequadas,Domicílios com Paredes Adequadas,2025,CadÚnico,100.0,0.0,,nenhuma,1,,22.749383993021286
+Moradia,Domicílios com Pisos Adequados,Domicílios com Pisos Adequados,2025,CadÚnico,100.0,0.0,,nenhuma,1,,37.95641553607353
+Segurança Pessoal,Assassinatos de Jovens,Assassinatos de Jovens,2024,SIM,0.0,6.0,"categorias:0,57,105,181",nenhuma,1,,53.54595632761125
+Segurança Pessoal,Assassinatos de Mulheres,Assassinatos de Mulheres,2024,SIM,0.0,5.0,"categorias:0,14,29,61",nenhuma,1,,20.029019504507843
+Segurança Pessoal,Homicídios,Homicídios,2024,SIM,0.0,72.74,,nenhuma,1,,32.04584441686453
+Segurança Pessoal,Mortes por Acidentes de Transporte,Mortes por Acidentes de Transporte,2024,SIM,0.0,5.0,"categorias:0,32,57,102",nenhuma,1,,13.177875247037322
+Acesso ao Conhecimento Básico,Abandono no Ensino Fundamental,Abandono no Ensino Fundamental,2024,Inep,0.0,26.36,,nenhuma,1,educacao,28.4986141591779
+Acesso ao Conhecimento Básico,Abandono no Ensino Médio,Abandono no Ensino Médio,2024,Inep,0.0,30.52,,nenhuma,1,,15.339761357959455
+Acesso ao Conhecimento Básico,Distorção Idade-Série no Ensino Médio,Distorção Idade-Série no Ensino Médio,2024,Inep,0.0,76.34,,nenhuma,1,,13.1422416598547
+Acesso ao Conhecimento Básico,Evasão no Ensino Médio,Evasão no Ensino Médio,2021-2022,Inep,0.0,26.0,,nenhuma,1,,13.743419703627186
+Acesso ao Conhecimento Básico,Ideb Ensino Fundamental,Ideb Ensino Fundamental,2023,Inep,10.0,2.6,,nenhuma,1,educacao,16.83583509374737
+Acesso ao Conhecimento Básico,Reprovação Escolar no Ensino Médio,Reprovação Escolar no Ensino Médio,2024,Inep,0.0,38.54,,nenhuma,1,,12.434848781240543
+Acesso à Informação e Comunicação,Cobertura de Internet Móvel (4G/5G),Cobertura de Internet Móvel (4G/5G),2024,Anatel,100.0,0.0,,nenhuma,1,,25.295498724060625
+Acesso à Informação e Comunicação,Densidade de Internet Banda Larga Fixa,Densidade de Internet Banda Larga Fixa,2024,Anatel,100.0,0.0,,nenhuma,1,,18.777105443307022
+Acesso à Informação e Comunicação,Densidade Telefonia Móvel,Densidade Telefonia Móvel,2024,Anatel,100.0,0.0,,nenhuma,1,,20.52992033533369
+Acesso à Informação e Comunicação,Qualidade de Internet Móvel,Qualidade de Internet Móvel,2025,Anatel,100.0,0.0,,nenhuma,1,,35.398564053019776
+Saúde e Bem-estar,Consumo de ultraprocessados,Consumo de ultraprocessados,2025,Sisvan,0.0,100.0,,nenhuma,1,,8.813133009832478
+Saúde e Bem-estar,Expectativa de Vida,Expectativa de Vida,2010,Ipea/Pnud/FJP,78.64,65.3,,anterior ao gasto analisado (2010),0,,16.103450180822826
+Saúde e Bem-estar,Mortalidade entre 15 e 50 anos,Mortalidade entre 15 e 50 anos,2024,SIM,29.9,642.49,,nenhuma,1,,33.89608990852359
+Saúde e Bem-estar,Mortalidades por Doenças Crônicas Não Transmissíveis,Mortalidades por Doenças Crônicas Não Transmissíveis,2024,SIM,77.25,573.85,,nenhuma,1,,14.633204999575401
+Saúde e Bem-estar,Obesidade,Obesidade,2025,Sisvan,7.37,51.27,,nenhuma,1,,16.58528857095176
+Saúde e Bem-estar,Suicídios,Suicídios,2024,SIM,0.0,37.26,,nenhuma,1,,9.966735804278072
+Qualidade do Meio Ambiente,Áreas Verdes Urbanas,Índice de Vulnerabilidade Climática dos Municípios (IVCM),2022,MapBiomas,16.83,0.0,,nenhuma,1,,11.053859121271199
+Qualidade do Meio Ambiente,Emissões de CO₂e por Habitante,Áreas Verdes Urbanas,2024,Seeg,0.0,286.58,log,mesmo denominador do gasto (por habitante),0,,18.1284078245345
+Qualidade do Meio Ambiente,Focos de Calor,Emissões de CO₂e por Habitante,2025,Inpe,0.0,385.98,,mesmo denominador do gasto (por habitante),0,,20.75934757052067
+Qualidade do Meio Ambiente,Índice de Vulnerabilidade Climática dos Municípios (IVCM),Supressão da Vegetação Primária e Secundária,2024,Instituto Votorantim,0.0,81.62,,nenhuma,1,,39.04541086319772
+Qualidade do Meio Ambiente,Supressão da Vegetação Primária e Secundária,Focos de Calor,2024,MapBiomas,0.0,75.79,,nenhuma,1,,10.744147117052352
+Direitos Individuais,Acesso a Programas de Direitos Humanos,Acesso a Programas de Direitos Humanos,2023,Munic/IBGE,13.0,0.0,,mede a existência de política municipal,0,,26.35656867773813
+Direitos Individuais,Existência de Ações para Direitos de Minorias,Existência de Ações para Direitos de Minorias,2023,Munic/IBGE,12.0,0.0,,mede a existência de política municipal,0,,23.64883236532523
+Direitos Individuais,Índice de Atendimento à Demanda de Justiça,Taxa de Congestionamento Líquida de Processos,2025,CNJ,196.23,0.0,,nenhuma,1,,2.8126223236506323
+Direitos Individuais,Resposta a Processos Familiares,Índice de Atendimento à Demanda de Justiça,2025,CNJ,0.0,2368.13,log,nenhuma,1,,17.66011916298997
+Direitos Individuais,Resposta a Processos Previdenciários,Resposta a Processos Previdenciários,2025,CNJ,0.0,4602.6,log,nenhuma,1,,15.6382194566696
+Direitos Individuais,Taxa de Congestionamento Líquida de Processos,Resposta a Processos Familiares,2025,CNJ,0.0,100.0,,nenhuma,1,,7.771632331877417
+Liberdades Individuais e de Escolha,"Acesso à Cultura, Lazer e Esporte","Acesso à Cultura, Lazer e Esporte",2021,Munic/IBGE,11.0,0.0,,mede a existência de estrutura municipal,0,,-0.10819100796613723
+Liberdades Individuais e de Escolha,Gravidez na Adolescência (<19),Gravidez na Adolescência (<19),2024,Sinasc,0.0,38.18,,nenhuma,1,,19.230857940854435
+Liberdades Individuais e de Escolha,Índice de Vulnerabilidade das Famílias do CadÚnico (IVCAD),Índice de Vulnerabilidade das Famílias do CadÚnico (IVCAD),2025,CadÚnico,0.0,0.75,,"mede renda e pobreza, que são controles",0,,61.11165947680343
+Liberdades Individuais e de Escolha,Praças e Parques em Áreas Urbanas,Praças e Parques em Áreas Urbanas,2022,MapBiomas,25.12,0.0,,mesmo denominador do gasto (por habitante),0,,0.5326224588841262
+Inclusão Social,Famílias em Situação de Rua,Famílias em Situação de Rua,2025,CadÚnico,0.0,207.72,,nenhuma,1,,24.76371384426612
+Inclusão Social,Paridade de Gênero na Câmara Municipal,Paridade de Gênero na Câmara Municipal,2024,TSE,1.0,0.0,,nenhuma,1,,11.426912539153237
+Inclusão Social,Paridade de Negros na Câmara Municipal,Paridade de Negros na Câmara Municipal,2024,TSE,1.0,0.0,,nenhuma,1,,9.375165346388947
+Inclusão Social,Violência Contra Indígenas,Violência Contra Indígenas,2024,Sinan,0.0,2000.0,log,nenhuma,1,,14.341353517086954
+Inclusão Social,Violência Contra Mulheres,Violência Contra Mulheres,2024,Sinan,0.0,1010.18,log,nenhuma,1,,22.396787162796034
+Inclusão Social,Violência Contra Negros,Violência Contra Negros,2024,Sinan,0.0,1215.94,log,nenhuma,1,,16.381470053212162
+Acesso à Educação Superior,Empregados com Ensino Superior,Empregados com Ensino Superior,2024,Rais,148.77,1.14,,inclui servidores municipais (a folha é gasto),0,,27.03009440994558
+Acesso à Educação Superior,Mulheres Empregadas com Ensino Superior,Mulheres Empregadas com Ensino Superior,2024,Rais,161.9,1.27,,inclui servidoras municipais (a folha é gasto),0,,35.12854413467934
+Acesso à Educação Superior,Nota Mediana no Enem,Nota Mediana no Enem,2024,Inep,800.0,363.26,,nenhuma,1,,35.51284392246581

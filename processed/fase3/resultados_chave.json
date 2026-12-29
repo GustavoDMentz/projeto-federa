@@ -1,0 +1,13 @@
+{
+ "elasticidade_custo_pop": {
+  "ic_inf": -0.21849365639572743,
+  "mediana": -0.2070595575067624,
+  "ic_sup": -0.19644085033711334
+ },
+ "ajustes_convergiram": {
+  "sfa_producao_ok": 1.0,
+  "sfa_custo_ok": 1.0,
+  "sfa_ips_ok": 1.0
+ },
+ "reamostragens": 200
+}

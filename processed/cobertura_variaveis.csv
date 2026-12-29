@@ -1,0 +1,424 @@
+variavel,municipios_com_dado,total,cobertura_pct,tabela,2019,2020,2021,2022,2023,2024,2025
+area_km2,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+densidade_hab_km2,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+pop_censo2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+pop_rural_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+pop_urbana_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+taxa_urbanizacao_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+pop_0_14_share_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+pop_15_64_share_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+pop_65mais_share_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+razao_dependencia_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+renda_dom_pc_media_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+renda_dom_pc_mediana_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+share_renda_pc_ate_1_4_sm_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+share_renda_pc_ate_1_2_sm_2022,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+checagem_pop_censo_consistente,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Índice de Progresso Social,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__ÁREA km²,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__POPULAÇÃO 2025,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__PIB PER CAPITA,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Necessidades Humanas Básicas,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Fundamentos do Bem-estar,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Oportunidades,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Nutrição e Cuidados Médicos Básicos,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Água e Saneamento,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Moradia,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Segurança Pessoal,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Acesso ao Conhecimento Básico,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Acesso à Informação e Comunicação,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Saúde e Bem-estar,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Qualidade do Meio Ambiente,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Direitos Individuais,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Liberdades Individuais e de Escolha,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Inclusão Social,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Acesso à Educação Superior,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Cobertura Vacinal (poliomielite),5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Hospitalizações por Condições Sensíveis à Atenção Primária,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Mortalidade Ajustada por Condições Sensíveis à Atenção Primária,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Mortalidade Infantil até 5 anos,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Subnutrição,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Abastecimento de Água Via Rede de Distribuição,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Esgotamento Sanitário Adequado,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Índice de Abastecimento de Água,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Índice de Perdas de Água na Distribuição,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Domicílios com Coleta de Resíduos Adequada,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Domicílios com Iluminação Elétrica Adequada,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Domicílios com Paredes Adequadas,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Domicílios com Pisos Adequados,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Assassinatos de Jovens,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Assassinatos de Mulheres,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Homicídios,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Mortes por Acidentes de Transporte,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Abandono no Ensino Fundamental,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Abandono no Ensino Médio,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Distorção Idade-Série no Ensino Médio,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Evasão no Ensino Médio,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Ideb Ensino Fundamental,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Reprovação Escolar no Ensino Médio,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Cobertura de Internet Móvel (4G/5G),5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Densidade de Internet Banda Larga Fixa,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Densidade Telefonia Móvel,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Qualidade de Internet Móvel,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Consumo de ultraprocessados,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Expectativa de Vida ,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Mortalidade entre 15 e 50 anos,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Mortalidades por Doenças Crônicas Não Transmissíveis ,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Obesidade,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Suicídios,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Áreas Verdes Urbanas,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Emissões de CO₂e por Habitante,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Focos de Calor,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Índice de Vulnerabilidade Climática dos Municípios (IVCM),5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Supressão da Vegetação Primária e Secundária,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Acesso a Programas de Direitos Humanos,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Existência de Ações para Direitos de Minorias,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Índice de Atendimento à Demanda de Justiça,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Resposta a Processos Previdenciários,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Resposta a Processos Familiares,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Taxa de Congestionamento Líquida de Processos,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+"ips26__Acesso à Cultura, Lazer e Esporte",5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Gravidez na Adolescência (<19),5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Índice de Vulnerabilidade das Famílias do CadÚnico (IVCAD),5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Praças e Parques em Áreas Urbanas,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Famílias em Situação de Rua,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Paridade de Gênero na Câmara Municipal,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Paridade de Negros na Câmara Municipal,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Violência Contra Indígenas,1492.0,5571.0,26.78,base_municipal_consolidada,,,,,,,
+ips26__Violência Contra Mulheres,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Violência Contra Negros,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Empregados com Ensino Superior,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Mulheres Empregadas com Ensino Superior,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__Nota Mediana no Enem,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+ips26__ligacao,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+impostos_liq_real_pc__media_2019_2025,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+pib_real_pc__media_2019_2025,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+vab_adm_publica_real_pc__media_2019_2025,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+vab_agro_real_pc__media_2019_2025,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+vab_industria_real_pc__media_2019_2025,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+vab_servicos_real_pc__media_2019_2025,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+vab_total_real_pc__media_2019_2025,5570.0,5571.0,99.98,base_municipal_consolidada,,,,,,,
+fpm_credito_tesouro_real_pc__media_2019_2025,5567.0,5571.0,99.93,base_municipal_consolidada,,,,,,,
+fundeb_origem_fpm_tesouro_real_pc__media_2019_2025,5567.0,5571.0,99.93,base_municipal_consolidada,,,,,,,
+desp_capital_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_corrente_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_f01_legislativa_liq_real_pc__media_2019_2025,5562.0,5571.0,99.84,base_municipal_consolidada,,,,,,,
+desp_f04_administracao_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_f06_seguranca_liq_real_pc__media_2019_2025,3471.0,5571.0,62.3,base_municipal_consolidada,,,,,,,
+desp_f08_assistencia_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_f09_previdencia_liq_real_pc__media_2019_2025,3117.0,5571.0,55.95,base_municipal_consolidada,,,,,,,
+desp_f10_saude_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_f12_educacao_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_f13_cultura_liq_real_pc__media_2019_2025,5500.0,5571.0,98.73,base_municipal_consolidada,,,,,,,
+desp_f15_urbanismo_liq_real_pc__media_2019_2025,5548.0,5571.0,99.59,base_municipal_consolidada,,,,,,,
+desp_f16_habitacao_liq_real_pc__media_2019_2025,2530.0,5571.0,45.41,base_municipal_consolidada,,,,,,,
+desp_f17_saneamento_liq_real_pc__media_2019_2025,4247.0,5571.0,76.23,base_municipal_consolidada,,,,,,,
+desp_f18_gestao_ambiental_liq_real_pc__media_2019_2025,4871.0,5571.0,87.43,base_municipal_consolidada,,,,,,,
+desp_f20_agricultura_liq_real_pc__media_2019_2025,5362.0,5571.0,96.25,base_municipal_consolidada,,,,,,,
+desp_f26_transporte_liq_real_pc__media_2019_2025,4825.0,5571.0,86.61,base_municipal_consolidada,,,,,,,
+desp_f27_desporto_lazer_liq_real_pc__media_2019_2025,5506.0,5571.0,98.83,base_municipal_consolidada,,,,,,,
+desp_f28_encargos_especiais_liq_real_pc__media_2019_2025,4910.0,5571.0,88.13,base_municipal_consolidada,,,,,,,
+desp_intra_liq_real_pc__media_2019_2025,2548.0,5571.0,45.74,base_municipal_consolidada,,,,,,,
+desp_investimentos_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_pessoal_intra_liq_real_pc__media_2019_2025,2274.0,5571.0,40.82,base_municipal_consolidada,,,,,,,
+desp_pessoal_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_total_exceto_intra_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+desp_total_liq_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+fpm_bruto_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+fpm_cotas_extraordinarias_real_pc__media_2019_2025,5518.0,5571.0,99.05,base_municipal_consolidada,,,,,,,
+fpm_deducao_fundeb_real_pc__media_2019_2025,5550.0,5571.0,99.62,base_municipal_consolidada,,,,,,,
+fpm_outras_deducoes_real_pc__media_2019_2025,974.0,5571.0,17.48,base_municipal_consolidada,,,,,,,
+rec_capital_bruta_real_pc__media_2019_2025,5563.0,5571.0,99.86,base_municipal_consolidada,,,,,,,
+rec_corrente_bruta_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+rec_iptu_real_pc__media_2019_2025,5550.0,5571.0,99.62,base_municipal_consolidada,,,,,,,
+rec_iss_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+rec_transf_capital_estados_real_pc__media_2019_2025,5281.0,5571.0,94.79,base_municipal_consolidada,,,,,,,
+rec_transf_capital_uniao_real_pc__media_2019_2025,5542.0,5571.0,99.48,base_municipal_consolidada,,,,,,,
+rec_transf_correntes_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+rec_transf_estados_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+rec_transf_uniao_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+rec_tributaria_propria_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+fpm_liquido_real_pc__media_2019_2025,5569.0,5571.0,99.96,base_municipal_consolidada,,,,,,,
+n_anos__impostos_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__pib_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_adm_publica_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_agro_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_industria_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_servicos_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_total_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_credito_tesouro_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fundeb_origem_fpm_tesouro_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_capital_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_corrente_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f01_legislativa_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f04_administracao_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f06_seguranca_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f08_assistencia_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f09_previdencia_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f10_saude_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f12_educacao_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f13_cultura_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f15_urbanismo_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f16_habitacao_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f17_saneamento_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f18_gestao_ambiental_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f20_agricultura_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f26_transporte_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f27_desporto_lazer_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f28_encargos_especiais_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_intra_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_investimentos_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_pessoal_intra_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_pessoal_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_total_exceto_intra_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_total_liq_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_bruto_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_cotas_extraordinarias_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_deducao_fundeb_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_outras_deducoes_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_capital_bruta_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_corrente_bruta_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_iptu_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_iss_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_capital_estados_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_capital_uniao_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_correntes_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_estados_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_uniao_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_tributaria_propria_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_liquido_real_pc__2019_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+desp_capital_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_corrente_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_f01_legislativa_liq_real_pc__media_2023_2025,5521.0,5571.0,99.1,base_municipal_consolidada,,,,,,,
+desp_f04_administracao_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_f06_seguranca_liq_real_pc__media_2023_2025,3151.0,5571.0,56.56,base_municipal_consolidada,,,,,,,
+desp_f08_assistencia_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_f09_previdencia_liq_real_pc__media_2023_2025,2933.0,5571.0,52.65,base_municipal_consolidada,,,,,,,
+desp_f10_saude_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_f12_educacao_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_f13_cultura_liq_real_pc__media_2023_2025,5458.0,5571.0,97.97,base_municipal_consolidada,,,,,,,
+desp_f15_urbanismo_liq_real_pc__media_2023_2025,5525.0,5571.0,99.17,base_municipal_consolidada,,,,,,,
+desp_f16_habitacao_liq_real_pc__media_2023_2025,1875.0,5571.0,33.66,base_municipal_consolidada,,,,,,,
+desp_f17_saneamento_liq_real_pc__media_2023_2025,3556.0,5571.0,63.83,base_municipal_consolidada,,,,,,,
+desp_f18_gestao_ambiental_liq_real_pc__media_2023_2025,4519.0,5571.0,81.12,base_municipal_consolidada,,,,,,,
+desp_f20_agricultura_liq_real_pc__media_2023_2025,5230.0,5571.0,93.88,base_municipal_consolidada,,,,,,,
+desp_f26_transporte_liq_real_pc__media_2023_2025,4433.0,5571.0,79.57,base_municipal_consolidada,,,,,,,
+desp_f27_desporto_lazer_liq_real_pc__media_2023_2025,5382.0,5571.0,96.61,base_municipal_consolidada,,,,,,,
+desp_f28_encargos_especiais_liq_real_pc__media_2023_2025,4713.0,5571.0,84.6,base_municipal_consolidada,,,,,,,
+desp_intra_liq_real_pc__media_2023_2025,2327.0,5571.0,41.77,base_municipal_consolidada,,,,,,,
+desp_investimentos_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_pessoal_intra_liq_real_pc__media_2023_2025,2167.0,5571.0,38.9,base_municipal_consolidada,,,,,,,
+desp_pessoal_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_total_exceto_intra_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+desp_total_liq_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+fpm_bruto_real_pc__media_2023_2025,5559.0,5571.0,99.78,base_municipal_consolidada,,,,,,,
+fpm_cotas_extraordinarias_real_pc__media_2023_2025,5464.0,5571.0,98.08,base_municipal_consolidada,,,,,,,
+fpm_deducao_fundeb_real_pc__media_2023_2025,5514.0,5571.0,98.98,base_municipal_consolidada,,,,,,,
+fpm_outras_deducoes_real_pc__media_2023_2025,393.0,5571.0,7.05,base_municipal_consolidada,,,,,,,
+rec_capital_bruta_real_pc__media_2023_2025,5499.0,5571.0,98.71,base_municipal_consolidada,,,,,,,
+rec_corrente_bruta_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+rec_iptu_real_pc__media_2023_2025,5513.0,5571.0,98.96,base_municipal_consolidada,,,,,,,
+rec_iss_real_pc__media_2023_2025,5558.0,5571.0,99.77,base_municipal_consolidada,,,,,,,
+rec_transf_capital_estados_real_pc__media_2023_2025,4786.0,5571.0,85.91,base_municipal_consolidada,,,,,,,
+rec_transf_capital_uniao_real_pc__media_2023_2025,5343.0,5571.0,95.91,base_municipal_consolidada,,,,,,,
+rec_transf_correntes_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+rec_transf_estados_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+rec_transf_uniao_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+rec_tributaria_propria_real_pc__media_2023_2025,5560.0,5571.0,99.8,base_municipal_consolidada,,,,,,,
+fpm_liquido_real_pc__media_2023_2025,5537.0,5571.0,99.39,base_municipal_consolidada,,,,,,,
+n_anos__impostos_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__pib_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_adm_publica_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_agro_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_industria_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_servicos_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__vab_total_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_credito_tesouro_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fundeb_origem_fpm_tesouro_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_capital_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_corrente_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f01_legislativa_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f04_administracao_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f06_seguranca_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f08_assistencia_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f09_previdencia_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f10_saude_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f12_educacao_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f13_cultura_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f15_urbanismo_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f16_habitacao_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f17_saneamento_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f18_gestao_ambiental_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f20_agricultura_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f26_transporte_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f27_desporto_lazer_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_f28_encargos_especiais_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_intra_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_investimentos_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_pessoal_intra_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_pessoal_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_total_exceto_intra_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__desp_total_liq_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_bruto_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_cotas_extraordinarias_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_deducao_fundeb_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_outras_deducoes_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_capital_bruta_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_corrente_bruta_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_iptu_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_iss_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_capital_estados_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_capital_uniao_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_correntes_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_estados_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_transf_uniao_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__rec_tributaria_propria_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+n_anos__fpm_liquido_real_pc__2023_2025,5571.0,5571.0,100.0,base_municipal_consolidada,,,,,,,
+populacao,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,5570.0,0.0,5570.0,5571.0
+fonte_pop,,,,painel (municípios com dado por ano),5571.0,5571.0,5571.0,5570.0,0.0,5571.0,5571.0
+impostos_liq,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+pib,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,5570.0,5570.0,0.0,0.0
+vab_adm_publica,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_agro,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_industria,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_servicos,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_total,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+fpm_credito_tesouro,,,,painel (municípios com dado por ano),5546.0,0.0,5567.0,0.0,0.0,0.0,0.0
+fundeb_origem_fpm_tesouro,,,,painel (municípios com dado por ano),5546.0,0.0,5567.0,0.0,0.0,0.0,0.0
+meses_fpm_tesouro,,,,painel (municípios com dado por ano),5546.0,5546.0,5567.0,5567.0,5567.0,5567.0,5568.0
+ano_completo_tesouro,,,,painel (municípios com dado por ano),5546.0,5546.0,5567.0,5567.0,5567.0,5567.0,5568.0
+desp_capital_liq,,,,painel (municípios com dado por ano),5545.0,5549.0,5560.0,5558.0,5561.0,5547.0,5519.0
+desp_corrente_liq,,,,painel (municípios com dado por ano),5554.0,5559.0,5564.0,5561.0,5561.0,5551.0,5521.0
+desp_f01_legislativa_liq,,,,painel (municípios com dado por ano),5226.0,5246.0,5307.0,5317.0,5413.0,5382.0,5423.0
+desp_f04_administracao_liq,,,,painel (municípios com dado por ano),5538.0,5546.0,5558.0,5560.0,5554.0,5548.0,5517.0
+desp_f06_seguranca_liq,,,,painel (municípios com dado por ano),2512.0,2586.0,2623.0,2768.0,2865.0,2929.0,3010.0
+desp_f08_assistencia_liq,,,,painel (municípios com dado por ano),5535.0,5548.0,5551.0,5554.0,5552.0,5547.0,5519.0
+desp_f09_previdencia_liq,,,,painel (municípios com dado por ano),2912.0,2918.0,2917.0,2878.0,2893.0,2893.0,2886.0
+desp_f10_saude_liq,,,,painel (municípios com dado por ano),5536.0,5550.0,5551.0,5554.0,5558.0,5547.0,5520.0
+desp_f12_educacao_liq,,,,painel (municípios com dado por ano),5537.0,5551.0,5552.0,5556.0,5557.0,5546.0,5520.0
+desp_f13_cultura_liq,,,,painel (municípios com dado por ano),5105.0,5055.0,5039.0,5192.0,5328.0,5381.0,5348.0
+desp_f15_urbanismo_liq,,,,painel (municípios com dado por ano),5443.0,5476.0,5472.0,5504.0,5497.0,5492.0,5458.0
+desp_f16_habitacao_liq,,,,painel (municípios com dado por ano),1312.0,1333.0,1257.0,1435.0,1508.0,1515.0,1587.0
+desp_f17_saneamento_liq,,,,painel (municípios com dado por ano),3210.0,3339.0,3232.0,3373.0,3289.0,3309.0,3231.0
+desp_f18_gestao_ambiental_liq,,,,painel (municípios com dado por ano),3924.0,3939.0,4055.0,4239.0,4287.0,4293.0,4323.0
+desp_f20_agricultura_liq,,,,painel (municípios com dado por ano),5064.0,5046.0,5067.0,5137.0,5148.0,5137.0,5115.0
+desp_f26_transporte_liq,,,,painel (municípios com dado por ano),4200.0,4281.0,4236.0,4259.0,4258.0,4274.0,4234.0
+desp_f27_desporto_lazer_liq,,,,painel (municípios com dado por ano),5183.0,5082.0,5078.0,5246.0,5260.0,5256.0,5216.0
+desp_f28_encargos_especiais_liq,,,,painel (municípios com dado por ano),4483.0,4558.0,4567.0,4637.0,4615.0,4616.0,4629.0
+desp_intra_liq,,,,painel (municípios com dado por ano),2144.0,2176.0,2215.0,2245.0,2217.0,2242.0,2244.0
+desp_investimentos_liq,,,,painel (municípios com dado por ano),5543.0,5548.0,5559.0,5558.0,5561.0,5547.0,5519.0
+desp_pessoal_intra_liq,,,,painel (municípios com dado por ano),2052.0,2060.0,2091.0,2099.0,2082.0,2101.0,2113.0
+desp_pessoal_liq,,,,painel (municípios com dado por ano),5553.0,5550.0,5564.0,5560.0,5557.0,5545.0,5521.0
+desp_total_exceto_intra_liq,,,,painel (municípios com dado por ano),5553.0,5559.0,5564.0,5561.0,5561.0,5551.0,5521.0
+desp_total_liq,,,,painel (municípios com dado por ano),5555.0,5559.0,5564.0,5561.0,5561.0,5551.0,5521.0
+fpm_bruto,,,,painel (municípios com dado por ano),5523.0,5540.0,5549.0,5508.0,5529.0,5524.0,5514.0
+fpm_cotas_extraordinarias,,,,painel (municípios com dado por ano),4883.0,4978.0,5172.0,5215.0,5233.0,5252.0,5377.0
+fpm_deducao_fundeb,,,,painel (municípios com dado por ano),5135.0,5156.0,5299.0,5287.0,5329.0,5389.0,5436.0
+fpm_outras_deducoes,,,,painel (municípios com dado por ano),299.0,310.0,236.0,222.0,391.0,313.0,185.0
+rec_capital_bruta,,,,painel (municípios com dado por ano),5251.0,5320.0,5287.0,5321.0,5397.0,5341.0,5356.0
+rec_corrente_bruta,,,,painel (municípios com dado por ano),5554.0,5559.0,5562.0,5559.0,5558.0,5549.0,5520.0
+rec_iptu,,,,painel (municípios com dado por ano),5360.0,5349.0,5414.0,5330.0,5421.0,5432.0,5416.0
+rec_iss,,,,painel (municípios com dado por ano),5389.0,5407.0,5491.0,5403.0,5519.0,5523.0,5503.0
+rec_transf_capital_estados,,,,painel (municípios com dado por ano),2938.0,3498.0,3701.0,4536.0,4209.0,4243.0,4351.0
+rec_transf_capital_uniao,,,,painel (municípios com dado por ano),4875.0,5023.0,4846.0,4693.0,5041.0,4889.0,4985.0
+rec_transf_correntes,,,,painel (municípios com dado por ano),5553.0,5558.0,5561.0,5554.0,5556.0,5548.0,5517.0
+rec_transf_estados,,,,painel (municípios com dado por ano),5547.0,5558.0,5557.0,5539.0,5554.0,5547.0,5516.0
+rec_transf_uniao,,,,painel (municípios com dado por ano),5552.0,5557.0,5561.0,5551.0,5554.0,5547.0,5517.0
+rec_tributaria_propria,,,,painel (municípios com dado por ano),5548.0,5556.0,5559.0,5558.0,5555.0,5547.0,5517.0
+fpm_liquido,,,,painel (municípios com dado por ano),5371.0,5411.0,5474.0,5418.0,5437.0,5463.0,5467.0
+impostos_liq_real,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+pib_real,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,5570.0,5570.0,0.0,0.0
+vab_adm_publica_real,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_agro_real,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_industria_real,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_servicos_real,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_total_real,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+fpm_credito_tesouro_real,,,,painel (municípios com dado por ano),5546.0,0.0,5567.0,0.0,0.0,0.0,0.0
+fundeb_origem_fpm_tesouro_real,,,,painel (municípios com dado por ano),5546.0,0.0,5567.0,0.0,0.0,0.0,0.0
+desp_capital_liq_real,,,,painel (municípios com dado por ano),5545.0,5549.0,5560.0,5558.0,5561.0,5547.0,5519.0
+desp_corrente_liq_real,,,,painel (municípios com dado por ano),5554.0,5559.0,5564.0,5561.0,5561.0,5551.0,5521.0
+desp_f01_legislativa_liq_real,,,,painel (municípios com dado por ano),5226.0,5246.0,5307.0,5317.0,5413.0,5382.0,5423.0
+desp_f04_administracao_liq_real,,,,painel (municípios com dado por ano),5538.0,5546.0,5558.0,5560.0,5554.0,5548.0,5517.0
+desp_f06_seguranca_liq_real,,,,painel (municípios com dado por ano),2512.0,2586.0,2623.0,2768.0,2865.0,2929.0,3010.0
+desp_f08_assistencia_liq_real,,,,painel (municípios com dado por ano),5535.0,5548.0,5551.0,5554.0,5552.0,5547.0,5519.0
+desp_f09_previdencia_liq_real,,,,painel (municípios com dado por ano),2912.0,2918.0,2917.0,2878.0,2893.0,2893.0,2886.0
+desp_f10_saude_liq_real,,,,painel (municípios com dado por ano),5536.0,5550.0,5551.0,5554.0,5558.0,5547.0,5520.0
+desp_f12_educacao_liq_real,,,,painel (municípios com dado por ano),5537.0,5551.0,5552.0,5556.0,5557.0,5546.0,5520.0
+desp_f13_cultura_liq_real,,,,painel (municípios com dado por ano),5105.0,5055.0,5039.0,5192.0,5328.0,5381.0,5348.0
+desp_f15_urbanismo_liq_real,,,,painel (municípios com dado por ano),5443.0,5476.0,5472.0,5504.0,5497.0,5492.0,5458.0
+desp_f16_habitacao_liq_real,,,,painel (municípios com dado por ano),1312.0,1333.0,1257.0,1435.0,1508.0,1515.0,1587.0
+desp_f17_saneamento_liq_real,,,,painel (municípios com dado por ano),3210.0,3339.0,3232.0,3373.0,3289.0,3309.0,3231.0
+desp_f18_gestao_ambiental_liq_real,,,,painel (municípios com dado por ano),3924.0,3939.0,4055.0,4239.0,4287.0,4293.0,4323.0
+desp_f20_agricultura_liq_real,,,,painel (municípios com dado por ano),5064.0,5046.0,5067.0,5137.0,5148.0,5137.0,5115.0
+desp_f26_transporte_liq_real,,,,painel (municípios com dado por ano),4200.0,4281.0,4236.0,4259.0,4258.0,4274.0,4234.0
+desp_f27_desporto_lazer_liq_real,,,,painel (municípios com dado por ano),5183.0,5082.0,5078.0,5246.0,5260.0,5256.0,5216.0
+desp_f28_encargos_especiais_liq_real,,,,painel (municípios com dado por ano),4483.0,4558.0,4567.0,4637.0,4615.0,4616.0,4629.0
+desp_intra_liq_real,,,,painel (municípios com dado por ano),2144.0,2176.0,2215.0,2245.0,2217.0,2242.0,2244.0
+desp_investimentos_liq_real,,,,painel (municípios com dado por ano),5543.0,5548.0,5559.0,5558.0,5561.0,5547.0,5519.0
+desp_pessoal_intra_liq_real,,,,painel (municípios com dado por ano),2052.0,2060.0,2091.0,2099.0,2082.0,2101.0,2113.0
+desp_pessoal_liq_real,,,,painel (municípios com dado por ano),5553.0,5550.0,5564.0,5560.0,5557.0,5545.0,5521.0
+desp_total_exceto_intra_liq_real,,,,painel (municípios com dado por ano),5553.0,5559.0,5564.0,5561.0,5561.0,5551.0,5521.0
+desp_total_liq_real,,,,painel (municípios com dado por ano),5555.0,5559.0,5564.0,5561.0,5561.0,5551.0,5521.0
+fpm_bruto_real,,,,painel (municípios com dado por ano),5523.0,5540.0,5549.0,5508.0,5529.0,5524.0,5514.0
+fpm_cotas_extraordinarias_real,,,,painel (municípios com dado por ano),4883.0,4978.0,5172.0,5215.0,5233.0,5252.0,5377.0
+fpm_deducao_fundeb_real,,,,painel (municípios com dado por ano),5135.0,5156.0,5299.0,5287.0,5329.0,5389.0,5436.0
+fpm_outras_deducoes_real,,,,painel (municípios com dado por ano),299.0,310.0,236.0,222.0,391.0,313.0,185.0
+rec_capital_bruta_real,,,,painel (municípios com dado por ano),5251.0,5320.0,5287.0,5321.0,5397.0,5341.0,5356.0
+rec_corrente_bruta_real,,,,painel (municípios com dado por ano),5554.0,5559.0,5562.0,5559.0,5558.0,5549.0,5520.0
+rec_iptu_real,,,,painel (municípios com dado por ano),5360.0,5349.0,5414.0,5330.0,5421.0,5432.0,5416.0
+rec_iss_real,,,,painel (municípios com dado por ano),5389.0,5407.0,5491.0,5403.0,5519.0,5523.0,5503.0
+rec_transf_capital_estados_real,,,,painel (municípios com dado por ano),2938.0,3498.0,3701.0,4536.0,4209.0,4243.0,4351.0
+rec_transf_capital_uniao_real,,,,painel (municípios com dado por ano),4875.0,5023.0,4846.0,4693.0,5041.0,4889.0,4985.0
+rec_transf_correntes_real,,,,painel (municípios com dado por ano),5553.0,5558.0,5561.0,5554.0,5556.0,5548.0,5517.0
+rec_transf_estados_real,,,,painel (municípios com dado por ano),5547.0,5558.0,5557.0,5539.0,5554.0,5547.0,5516.0
+rec_transf_uniao_real,,,,painel (municípios com dado por ano),5552.0,5557.0,5561.0,5551.0,5554.0,5547.0,5517.0
+rec_tributaria_propria_real,,,,painel (municípios com dado por ano),5548.0,5556.0,5559.0,5558.0,5555.0,5547.0,5517.0
+fpm_liquido_real,,,,painel (municípios com dado por ano),5371.0,5411.0,5474.0,5418.0,5437.0,5463.0,5467.0
+impostos_liq_real_pc,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+pib_real_pc,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,5570.0,0.0,0.0,0.0
+vab_adm_publica_real_pc,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_agro_real_pc,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_industria_real_pc,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_servicos_real_pc,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+vab_total_real_pc,,,,painel (municípios com dado por ano),5570.0,5570.0,5570.0,0.0,0.0,0.0,0.0
+fpm_credito_tesouro_real_pc,,,,painel (municípios com dado por ano),5546.0,0.0,5567.0,0.0,0.0,0.0,0.0
+fundeb_origem_fpm_tesouro_real_pc,,,,painel (municípios com dado por ano),5546.0,0.0,5567.0,0.0,0.0,0.0,0.0
+desp_capital_liq_real_pc,,,,painel (municípios com dado por ano),5545.0,5549.0,5560.0,5558.0,0.0,5547.0,5519.0
+desp_corrente_liq_real_pc,,,,painel (municípios com dado por ano),5554.0,5559.0,5564.0,5561.0,0.0,5551.0,5521.0
+desp_f01_legislativa_liq_real_pc,,,,painel (municípios com dado por ano),5226.0,5246.0,5307.0,5317.0,0.0,5382.0,5423.0
+desp_f04_administracao_liq_real_pc,,,,painel (municípios com dado por ano),5538.0,5546.0,5558.0,5560.0,0.0,5548.0,5517.0
+desp_f06_seguranca_liq_real_pc,,,,painel (municípios com dado por ano),2512.0,2586.0,2623.0,2768.0,0.0,2929.0,3010.0
+desp_f08_assistencia_liq_real_pc,,,,painel (municípios com dado por ano),5535.0,5548.0,5551.0,5554.0,0.0,5547.0,5519.0
+desp_f09_previdencia_liq_real_pc,,,,painel (municípios com dado por ano),2912.0,2918.0,2917.0,2878.0,0.0,2893.0,2886.0
+desp_f10_saude_liq_real_pc,,,,painel (municípios com dado por ano),5536.0,5550.0,5551.0,5554.0,0.0,5547.0,5520.0
+desp_f12_educacao_liq_real_pc,,,,painel (municípios com dado por ano),5537.0,5551.0,5552.0,5556.0,0.0,5546.0,5520.0
+desp_f13_cultura_liq_real_pc,,,,painel (municípios com dado por ano),5105.0,5055.0,5039.0,5192.0,0.0,5381.0,5348.0
+desp_f15_urbanismo_liq_real_pc,,,,painel (municípios com dado por ano),5443.0,5476.0,5472.0,5504.0,0.0,5492.0,5458.0
+desp_f16_habitacao_liq_real_pc,,,,painel (municípios com dado por ano),1312.0,1333.0,1257.0,1435.0,0.0,1515.0,1587.0
+desp_f17_saneamento_liq_real_pc,,,,painel (municípios com dado por ano),3210.0,3339.0,3232.0,3373.0,0.0,3309.0,3231.0
+desp_f18_gestao_ambiental_liq_real_pc,,,,painel (municípios com dado por ano),3924.0,3939.0,4055.0,4239.0,0.0,4293.0,4323.0
+desp_f20_agricultura_liq_real_pc,,,,painel (municípios com dado por ano),5064.0,5046.0,5067.0,5137.0,0.0,5137.0,5115.0
+desp_f26_transporte_liq_real_pc,,,,painel (municípios com dado por ano),4200.0,4281.0,4236.0,4259.0,0.0,4274.0,4234.0
+desp_f27_desporto_lazer_liq_real_pc,,,,painel (municípios com dado por ano),5183.0,5082.0,5078.0,5246.0,0.0,5256.0,5216.0
+desp_f28_encargos_especiais_liq_real_pc,,,,painel (municípios com dado por ano),4483.0,4558.0,4567.0,4637.0,0.0,4616.0,4629.0
+desp_intra_liq_real_pc,,,,painel (municípios com dado por ano),2144.0,2176.0,2215.0,2245.0,0.0,2242.0,2244.0
+desp_investimentos_liq_real_pc,,,,painel (municípios com dado por ano),5543.0,5548.0,5559.0,5558.0,0.0,5547.0,5519.0
+desp_pessoal_intra_liq_real_pc,,,,painel (municípios com dado por ano),2052.0,2060.0,2091.0,2099.0,0.0,2101.0,2113.0
+desp_pessoal_liq_real_pc,,,,painel (municípios com dado por ano),5553.0,5550.0,5564.0,5560.0,0.0,5545.0,5521.0
+desp_total_exceto_intra_liq_real_pc,,,,painel (municípios com dado por ano),5553.0,5559.0,5564.0,5561.0,0.0,5551.0,5521.0
+desp_total_liq_real_pc,,,,painel (municípios com dado por ano),5555.0,5559.0,5564.0,5561.0,0.0,5551.0,5521.0
+fpm_bruto_real_pc,,,,painel (municípios com dado por ano),5523.0,5540.0,5549.0,5508.0,0.0,5524.0,5514.0
+fpm_cotas_extraordinarias_real_pc,,,,painel (municípios com dado por ano),4883.0,4978.0,5172.0,5215.0,0.0,5252.0,5377.0
+fpm_deducao_fundeb_real_pc,,,,painel (municípios com dado por ano),5135.0,5156.0,5299.0,5287.0,0.0,5389.0,5436.0
+fpm_outras_deducoes_real_pc,,,,painel (municípios com dado por ano),299.0,310.0,236.0,222.0,0.0,313.0,185.0
+rec_capital_bruta_real_pc,,,,painel (municípios com dado por ano),5251.0,5320.0,5287.0,5321.0,0.0,5341.0,5356.0
+rec_corrente_bruta_real_pc,,,,painel (municípios com dado por ano),5554.0,5559.0,5562.0,5559.0,0.0,5549.0,5520.0
+rec_iptu_real_pc,,,,painel (municípios com dado por ano),5360.0,5349.0,5414.0,5330.0,0.0,5432.0,5416.0
+rec_iss_real_pc,,,,painel (municípios com dado por ano),5389.0,5407.0,5491.0,5403.0,0.0,5523.0,5503.0
+rec_transf_capital_estados_real_pc,,,,painel (municípios com dado por ano),2938.0,3498.0,3701.0,4536.0,0.0,4243.0,4351.0
+rec_transf_capital_uniao_real_pc,,,,painel (municípios com dado por ano),4875.0,5023.0,4846.0,4693.0,0.0,4889.0,4985.0
+rec_transf_correntes_real_pc,,,,painel (municípios com dado por ano),5553.0,5558.0,5561.0,5554.0,0.0,5548.0,5517.0
+rec_transf_estados_real_pc,,,,painel (municípios com dado por ano),5547.0,5558.0,5557.0,5539.0,0.0,5547.0,5516.0
+rec_transf_uniao_real_pc,,,,painel (municípios com dado por ano),5552.0,5557.0,5561.0,5551.0,0.0,5547.0,5517.0
+rec_tributaria_propria_real_pc,,,,painel (municípios com dado por ano),5548.0,5556.0,5559.0,5558.0,0.0,5547.0,5517.0
+fpm_liquido_real_pc,,,,painel (municípios com dado por ano),5371.0,5411.0,5474.0,5418.0,0.0,5463.0,5467.0

@@ -1,0 +1,46 @@
+faixa,saldo_bi,ganham,perdem,saldo_hab,saldo_pct_receita,cenario
+"10,2 a 17 mil",-1.3832459028497275,52,951,-106.15787350316398,-1.3963721031768894,6a. Quem usa paga; só o recurso próprio do polo
+"101,9 a 156,2 mil",0.3630890829729068,72,59,22.32339505413459,0.34467123494407,6a. Quem usa paga; só o recurso próprio do polo
+"156,2 a 500 mil",1.674031936153468,92,62,40.06526963013492,0.6272828215104869,6a. Quem usa paga; só o recurso próprio do polo
+"17 a 30,6 mil",-1.5056390616988042,90,819,-73.90687502629473,-1.0526387904929695,6a. Quem usa paga; só o recurso próprio do polo
+"30,6 a 50,9 mil",-0.9274725177181241,108,390,-48.191979137119475,-0.7104543763236749,6a. Quem usa paga; só o recurso próprio do polo
+"5 a 10,2 mil",-1.2941041911495985,37,1169,-148.49884700613003,-1.7374454712636491,6a. Quem usa paga; só o recurso próprio do polo
+"50,9 a 101,9 mil",-0.11952584797000952,128,207,-5.015885713314927,-0.074524800769715,6a. Quem usa paga; só o recurso próprio do polo
+até 5 mil,-0.8380616401985161,20,1265,-193.5914039261321,-1.5276656706831657,6a. Quem usa paga; só o recurso próprio do polo
+mais de 500 mil,4.030928142458402,36,11,61.21425959673862,0.9766836553310464,6a. Quem usa paga; só o recurso próprio do polo
+"10,2 a 17 mil",-3.473112118664145,45,958,-266.5456634976266,-3.5060699357336613,6b. Quem usa paga; toda a despesa do hospital municipal
+"101,9 a 156,2 mil",0.7307348229736791,68,63,44.92694189395872,0.6936679885519114,6b. Quem usa paga; toda a despesa do hospital municipal
+"156,2 a 500 mil",3.6775376244537257,95,59,88.01596511788217,1.3780239955152347,6b. Quem usa paga; toda a despesa do hospital municipal
+"17 a 30,6 mil",-3.936873513129012,67,842,-193.24818685353776,-2.75238991774573,6b. Quem usa paga; toda a despesa do hospital municipal
+"30,6 a 50,9 mil",-2.314894342682112,87,411,-120.2831757663758,-1.7732350932960532,6b. Quem usa paga; toda a despesa do hospital municipal
+"5 a 10,2 mil",-3.2357891200875764,28,1178,-371.30777936908635,-4.344323425508822,6b. Quem usa paga; toda a despesa do hospital municipal
+"50,9 a 101,9 mil",0.056405433185716954,130,205,2.3670462186603034,0.035168992664664146,6b. Quem usa paga; toda a despesa do hospital municipal
+até 5 mil,-1.9902384646324347,15,1270,-459.74310245809147,-3.6279180826984785,6b. Quem usa paga; toda a despesa do hospital municipal
+mais de 500 mil,10.486229678582161,38,9,159.245405288784,2.540786829028476,6b. Quem usa paga; toda a despesa do hospital municipal
+"10,2 a 17 mil",-1.5715041104474783,28,975,-120.60584038086928,-1.5864167718377595,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+"101,9 a 156,2 mil",0.530863696543531,67,64,32.63849169137301,0.5039354099453497,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+"156,2 a 500 mil",2.288420339001989,94,60,54.7696707148089,0.8575026175125213,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+"17 a 30,6 mil",-1.725881822313916,58,851,-84.71786857601138,-1.2066173096787989,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+"30,6 a 50,9 mil",-0.8229623697957164,75,423,-42.761574707794225,-0.6303984279874515,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+"5 a 10,2 mil",-1.3460331403251011,16,1191,-154.45770961668364,-1.8071645233998672,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+"50,9 a 101,9 mil",0.019901453001772554,116,219,0.8351617284559765,0.012408628302365918,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+até 5 mil,-1.420287950985666,8,1277,-328.08510164664546,-2.5889803817912282,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+mais de 500 mil,4.0474839053205836,39,9,61.46567781354899,0.9806950746413315,6c. Fundo tirado do FPM de todos; recurso próprio do polo
+"10,2 a 17 mil",-0.7733699246246393,56,947,-59.35264760973811,-0.7807087560910556,6d. Fundo pago na proporção da receita corrente; recurso próprio
+"101,9 a 156,2 mil",0.3985120112853498,62,69,24.50126285511157,0.37829732016485873,6d. Fundo pago na proporção da receita corrente; recurso próprio
+"156,2 a 500 mil",1.367966882308597,83,71,32.740093424217946,0.5125960306582669,6d. Fundo pago na proporção da receita corrente; recurso próprio
+"17 a 30,6 mil",-0.8765782440707476,103,806,-43.028346157683295,-0.6128429356568249,6d. Fundo pago na proporção da receita corrente; recurso próprio
+"30,6 a 50,9 mil",-0.4324172908525666,109,389,-22.46863886659117,-0.3312365065436914,6d. Fundo pago na proporção da receita corrente; recurso próprio
+"5 a 10,2 mil",-0.6594246293685587,38,1169,-75.66917549481579,-0.8853339196114759,6d. Fundo pago na proporção da receita corrente; recurso próprio
+"50,9 a 101,9 mil",0.04738062550664999,122,213,1.9883214099962814,0.029541992265250824,6d. Fundo pago na proporção da receita corrente; recurso próprio
+até 5 mil,-0.5064932764953001,18,1267,-116.99944225181989,-0.9232642968247824,6d. Fundo pago na proporção da receita corrente; recurso próprio
+mais de 500 mil,1.434423846311214,29,18,21.783368642809567,0.3475572562935394,6d. Fundo pago na proporção da receita corrente; recurso próprio
+"10,2 a 17 mil",-0.4013755344507595,40,963,-30.8037588441117,-0.40518435518232154,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas
+"101,9 a 156,2 mil",0.10259328215069521,17,114,6.307626625946112,0.09738919431649262,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas
+"156,2 a 500 mil",0.6738124343468966,31,123,16.126619976126356,0.2524867990016783,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas
+"17 a 30,6 mil",-0.3367229337926339,118,791,-16.528622575865302,-0.2354134073532876,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas
+"30,6 a 50,9 mil",-0.13072611871704928,86,412,-6.792600605987242,-0.10013767671611196,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas
+"5 a 10,2 mil",-0.35832468478344426,22,1185,-41.11786586279998,-0.48108151188809556,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas
+"50,9 a 101,9 mil",-0.021670105877848178,57,278,-0.9093830022941426,-0.013511389800894601,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas
+até 5 mil,-0.3810199162006513,14,1271,-88.01522103270213,-0.6945444319446877,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas
+mais de 500 mil,0.8534335773247942,6,42,12.960366125274431,0.2067847891169479,6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas

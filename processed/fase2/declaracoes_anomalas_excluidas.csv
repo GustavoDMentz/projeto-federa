@@ -1,0 +1,114 @@
+cod_ibge,ano,valor_declarado,variavel,razao_mediana,municipio,uf
+1200252,2025,132.01,rec_corrente_bruta,1.8342534766144662e-06,Epitaciolândia,AC
+3117876,2025,76110.4,rec_corrente_bruta,0.0011714286129806517,Confins,MG
+2105104,2020,114097.69,desp_total_exceto_intra_liq,0.0014155098434721596,Icatu,MA
+3533700,2019,42124.36,rec_corrente_bruta,0.001447740881644122,Ocauçu,SP
+5108105,2020,59340.6,rec_corrente_bruta,0.001973965078666412,Tesouro,MT
+5200852,2024,50000.0,desp_total_exceto_intra_liq,0.002110093523432279,Americano do Brasil,GO
+2924207,2020,362213.31,desp_total_exceto_intra_liq,0.006723007849592892,Pedro Alexandre,BA
+5100359,2023,306393.25,desp_total_exceto_intra_liq,0.007157027384661662,Alto Boa Vista,MT
+4209508,2024,458334.77,desp_total_exceto_intra_liq,0.013507017153728675,Laurentino,SC
+4302006,2022,751952.44,rec_corrente_bruta,0.015392472882354763,Barros Cassal,RS
+4302451,2022,599063.71,rec_corrente_bruta,0.01573013176945012,Boqueirão do Leão,RS
+4209508,2025,741643.75,desp_total_exceto_intra_liq,0.02081197973061875,Laurentino,SC
+2105104,2020,2224223.81,rec_corrente_bruta,0.02539794796895916,Icatu,MA
+1100254,2020,1899399.27,rec_corrente_bruta,0.02657577974177157,Presidente Médici,RO
+3522158,2022,797867.18,rec_corrente_bruta,0.0331713843694323,Itaoca,SP
+2104800,2019,8282180.25,rec_corrente_bruta,0.033591213799072116,Grajaú,MA
+4300646,2022,1599648.31,rec_corrente_bruta,0.03942310416623848,Ametista do Sul,RS
+5203962,2024,1005853.63,desp_total_exceto_intra_liq,0.04233345210468753,Buritinópolis,GO
+4315321,2022,1340600.24,rec_corrente_bruta,0.04253212015370809,Quevedos,RS
+4215075,2022,1337483.56,rec_corrente_bruta,0.0462906165136718,Riqueza,SC
+3105301,2024,1582348.32,rec_corrente_bruta,0.046878147158121254,Bandeira do Sul,MG
+3538204,2022,2470361.83,desp_total_exceto_intra_liq,0.05015928617379153,Pinhalzinho,SP
+4202578,2022,1219422.65,rec_corrente_bruta,0.050307063792579224,Bom Jesus do Oeste,SC
+1600055,2019,1426260.87,rec_corrente_bruta,0.052671292823105585,Serra do Navio,AP
+2409332,2020,1122336.22,desp_total_exceto_intra_liq,0.05642544755469004,Santa Maria,RN
+3158003,2019,2434029.66,rec_corrente_bruta,0.056476042146565895,Santa Maria de Itabira,MG
+4116000,2023,1255153.37,rec_corrente_bruta,0.05714943825676112,Miraselva,PR
+1200344,2019,1792866.97,rec_corrente_bruta,0.06047795188955815,Manoel Urbano,AC
+1200252,2025,4450338.0,desp_total_exceto_intra_liq,0.06846925106020141,Epitaciolândia,AC
+4215752,2022,1634614.25,rec_corrente_bruta,0.06874734046756749,São Bernardino,SC
+3166709,2021,2000000.0,desp_total_exceto_intra_liq,0.07111199570161829,Serra dos Aimorés,MG
+2107704,2020,4382720.31,desp_total_exceto_intra_liq,0.07254091997716523,Paraibano,MA
+4118808,2025,5832982.78,rec_corrente_bruta,0.0740542910436245,Peabiru,PR
+1600055,2019,2191493.34,desp_total_exceto_intra_liq,0.07541684897075039,Serra do Navio,AP
+2107704,2020,4944754.42,rec_corrente_bruta,0.07636443954447122,Paraibano,MA
+2706505,2020,5167813.68,desp_total_exceto_intra_liq,0.07921110218708935,Passo de Camaragibe,AL
+3118304,2019,30404918.18,rec_corrente_bruta,0.0819143910391617,Conselheiro Lafaiete,MG
+3118304,2019,24192684.18,desp_total_exceto_intra_liq,0.08220225525035231,Conselheiro Lafaiete,MG
+2607109,2021,2956156.02,rec_corrente_bruta,0.0919961271987951,Ingazeira,PE
+4210100,2020,18223582.41,desp_total_exceto_intra_liq,0.09378564918675782,Mafra,SC
+2409332,2019,1860792.59,desp_total_exceto_intra_liq,0.09655582394182975,Santa Maria,RN
+4321402,2023,7095415.55,rec_corrente_bruta,0.09678794682916947,Tenente Portela,RS
+5107180,2023,6569397.89,rec_corrente_bruta,0.09811998714173283,Ribeirão Cascalheira,MT
+4118808,2025,6884907.68,desp_total_exceto_intra_liq,0.099985508823651,Peabiru,PR
+2202455,2023,2457383.94,rec_corrente_bruta,0.11149770352017346,Capitão Gervásio Oliveira,PI
+3305752,2021,18325652.44,rec_corrente_bruta,0.1121378761895948,Tanguá,RJ
+1200385,2019,5755118.52,rec_corrente_bruta,0.11267030049314325,Plácido de Castro,AC
+1100908,2019,2802106.53,rec_corrente_bruta,0.11374643698620913,Castanheiras,RO
+2207934,2022,1992606.77,desp_total_exceto_intra_liq,0.11735846107269539,Pedro Laurentino,PI
+4124905,2020,3377023.23,rec_corrente_bruta,0.11820453946010032,São João do Caiuá,PR
+2512036,2022,3524108.2,rec_corrente_bruta,0.1279645122567525,Poço Dantas,PB
+1600055,2020,3702614.84,rec_corrente_bruta,0.13248145097743408,Serra do Navio,AP
+2910503,2024,21269214.81,rec_corrente_bruta,0.13345147387619025,Entre Rios,BA
+2207934,2022,2360023.58,rec_corrente_bruta,0.1340758480382943,Pedro Laurentino,PI
+2705002,2022,17051633.84,rec_corrente_bruta,0.13746140612762778,Mata Grande,AL
+2107001,2019,4224596.92,desp_total_exceto_intra_liq,0.14278563205963207,Montes Altos,MA
+4321402,2023,8909395.96,desp_total_exceto_intra_liq,0.14754914249083367,Tenente Portela,RS
+4312138,2023,4229880.92,rec_corrente_bruta,0.1507062893740806,Mato Castelhano,RS
+4112702,2020,6788478.89,desp_total_exceto_intra_liq,0.1552884345032009,Jataizinho,PR
+2916906,2023,8012886.48,rec_corrente_bruta,0.15937487002211911,Itiruçu,BA
+4321832,2022,4364178.82,rec_corrente_bruta,0.15939115704448306,Três Forquilhas,RS
+4121109,2024,6043126.77,rec_corrente_bruta,0.16301975228276433,Quinta do Sol,PR
+1503101,2019,26659250.34,desp_total_exceto_intra_liq,0.17449232882258323,Gurupá,PA
+4320354,2020,4024223.9,desp_total_exceto_intra_liq,0.1808060994551999,Sentinela do Sul,RS
+2104552,2019,11893330.35,rec_corrente_bruta,0.1818141769789127,Ribeirãozinho do Maranhão,MA
+3305752,2021,28910432.95,desp_total_exceto_intra_liq,0.1833622862153924,Tanguá,RJ
+4212502,2020,28053230.26,rec_corrente_bruta,0.19070210946371333,Penha,SC
+2916906,2023,7861142.82,desp_total_exceto_intra_liq,0.1921055511158825,Itiruçu,BA
+3508306,2019,4802633.31,desp_total_exceto_intra_liq,0.19431288625824072,Cabrália Paulista,SP
+3304151,2022,72312258.68,desp_total_exceto_intra_liq,0.20103096984302504,Quissamã,RJ
+1600055,2020,6042877.75,desp_total_exceto_intra_liq,0.20148539161674892,Serra do Navio,AP
+1400456,2019,14132990.06,rec_corrente_bruta,0.20193090849845413,Pacaraima,RR
+2607109,2021,6323190.02,desp_total_exceto_intra_liq,0.20338180767594627,Ingazeira,PE
+5107180,2023,10317947.56,desp_total_exceto_intra_liq,0.2063531424982641,Ribeirão Cascalheira,MT
+3305505,2019,468916582.3,rec_corrente_bruta,0.2167799516780184,Saquarema,RJ
+1200344,2022,8045439.02,rec_corrente_bruta,0.22217494598178367,Manoel Urbano,AC
+1503101,2019,32633950.39,rec_corrente_bruta,0.223610185479125,Gurupá,PA
+4109203,2021,8880265.84,rec_corrente_bruta,0.22742281196579714,Guaraci,PR
+1703701,2021,6808602.19,desp_total_exceto_intra_liq,0.22960918656807813,Brejinho de Nazaré,TO
+2932200,2019,14302510.42,desp_total_exceto_intra_liq,0.23489357017810553,Ubaitaba,BA
+3547650,2019,4436964.42,rec_corrente_bruta,0.24026735906616775,Santa Salete,SP
+3126802,2021,7334725.54,desp_total_exceto_intra_liq,0.25372624291409246,Frei Gaspar,MG
+4320354,2020,6284147.67,rec_corrente_bruta,0.25927350001172217,Sentinela do Sul,RS
+4303400,2021,8133878.67,rec_corrente_bruta,0.2596009462232301,Caiçara,RS
+3304151,2022,120724461.91,rec_corrente_bruta,0.26100878243204295,Quissamã,RJ
+1600709,2019,13810279.45,rec_corrente_bruta,0.26626261374339255,Tartarugalzinho,AP
+4124301,2021,5200105.68,desp_total_exceto_intra_liq,0.2697666367599207,Santo Antônio do Paraíso,PR
+1400472,2021,32502476.73,desp_total_exceto_intra_liq,0.270440844087976,Rorainópolis,RR
+2700904,2021,11662223.3,desp_total_exceto_intra_liq,0.2732894705799831,Belo Monte,AL
+2202455,2023,5895975.86,desp_total_exceto_intra_liq,0.27580097279614896,Capitão Gervásio Oliveira,PI
+2110807,2019,6284214.05,rec_corrente_bruta,0.2771260151842865,São Félix de Balsas,MA
+5200852,2021,6521419.16,rec_corrente_bruta,0.2776266861132071,Americano do Brasil,GO
+2108108,2019,23069824.15,rec_corrente_bruta,0.2800690965136505,Paulo Ramos,MA
+4124301,2021,8310067.94,rec_corrente_bruta,0.3248982533690681,Santo Antônio do Paraíso,PR
+1400050,2019,18345720.12,rec_corrente_bruta,0.3288646047157781,Alto Alegre,RR
+3111606,2022,32399348.72,rec_corrente_bruta,0.3320383823518397,Campos Gerais,MG
+4109500,2025,147999584.54,desp_total_exceto_intra_liq,3.3120847311948167,Guaraqueçaba,PR
+4107504,2025,270777694.18,rec_corrente_bruta,3.320652695261021,Engenheiro Beltrão,PR
+2922102,2021,285369532.63,rec_corrente_bruta,3.4116066345925598,Mundo Novo,BA
+4110953,2024,782100614.04,rec_corrente_bruta,3.472014480200939,Itaipulândia,PR
+2922003,2020,758172708.56,rec_corrente_bruta,3.571564727857521,Mucuri,BA
+1717008,2024,118375886.42,rec_corrente_bruta,3.7099271509842513,Pindorama do Tocantins,TO
+3100609,2025,229293723.76,rec_corrente_bruta,3.7192618444699828,Água Boa,MG
+4102505,2025,241928338.37,rec_corrente_bruta,3.7686560406328926,Barbosa Ferraz,PR
+4109500,2025,196171565.88,rec_corrente_bruta,3.8126919397349646,Guaraqueçaba,PR
+1200385,2025,279584716.74,rec_corrente_bruta,3.908738190022813,Plácido de Castro,AC
+1701903,2024,158520474.54,rec_corrente_bruta,4.20441215483514,Araguacema,TO
+4200705,2022,212289794.77,desp_total_exceto_intra_liq,4.278332339257686,Alfredo Wagner,SC
+4200705,2022,237354011.47,rec_corrente_bruta,4.768710999222169,Alfredo Wagner,SC
+3170701,2023,7230114743.38,desp_total_exceto_intra_liq,8.715922176693253,Varginha,MG
+3170701,2022,7230114743.38,desp_total_exceto_intra_liq,9.116290668515521,Varginha,MG
+3170701,2023,12523918986.02,rec_corrente_bruta,11.704168652838815,Varginha,MG
+3170701,2022,12614780790.5,rec_corrente_bruta,12.330618176848951,Varginha,MG

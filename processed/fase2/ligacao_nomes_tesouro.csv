@@ -1,0 +1,5571 @@
+COD_MUN,Município,UF,cod_ibge,tipo_ligacao
+0643,Acrelândia,AC,1200013,nome
+0157,Assis Brasil,AC,1200054,nome
+0105,Brasiléia,AC,1200104,nome
+0645,Bujari,AC,1200138,nome
+0647,Capixaba,AC,1200179,nome
+0107,Cruzeiro do Sul,AC,1200203,nome
+0651,Epitaciolândia,AC,1200252,nome
+0113,Feijó,AC,1200302,nome
+0653,Jordão,AC,1200328,nome
+0109,Mâncio Lima,AC,1200336,nome
+0155,Manoel Urbano,AC,1200344,nome
+0655,Marechal Thaumaturgo,AC,1200351,nome
+0151,Plácido de Castro,AC,1200385,nome
+0649,Porto Acre,AC,1200807,nome
+0657,Porto Walter,AC,1200393,nome
+0139,Rio Branco,AC,1200401,nome
+0659,Rodrigues Alves,AC,1200427,nome
+0661,Santa Rosa do Purus,AC,1200435,nome
+0145,Sena Madureira,AC,1200500,nome
+0153,Senador Guiomard,AC,1200450,nome
+0147,Tarauacá,AC,1200609,nome
+0149,Xapuri,AC,1200708,nome
+2701,Água Branca,AL,2700102,nome
+2703,Anadia,AL,2700201,nome
+2705,Arapiraca,AL,2700300,nome
+2707,Atalaia,AL,2700409,nome
+2709,Barra de Santo Antônio,AL,2700508,nome
+2711,Barra de São Miguel,AL,2700607,nome
+2713,Batalha,AL,2700706,nome
+2715,Belém,AL,2700805,nome
+2717,Belo Monte,AL,2700904,nome
+2719,Boca da Mata,AL,2701001,nome
+2721,Branquinha,AL,2701100,nome
+2723,Cacimbinhas,AL,2701209,nome
+2725,Cajueiro,AL,2701308,nome
+0560,Campestre,AL,2701357,nome
+2727,Campo Alegre,AL,2701407,nome
+2729,Campo Grande,AL,2701506,nome
+2731,Canapi,AL,2701605,nome
+2733,Capela,AL,2701704,nome
+2735,Carneiros,AL,2701803,nome
+2737,Chã Preta,AL,2701902,nome
+2739,Coité do Nóia,AL,2702009,nome
+2741,Colônia Leopoldina,AL,2702108,nome
+2743,Coqueiro Seco,AL,2702207,nome
+2745,Coruripe,AL,2702306,nome
+2889,Craíbas,AL,2702355,nome
+2747,Delmiro Gouveia,AL,2702405,nome
+2749,Dois Riachos,AL,2702504,nome
+2643,Estrela de Alagoas,AL,2702553,nome
+2751,Feira Grande,AL,2702603,nome
+2753,Feliz Deserto,AL,2702702,nome
+2755,Flexeiras,AL,2702801,nome
+2757,Girau do Ponciano,AL,2702900,nome
+2759,Ibateguara,AL,2703007,nome
+2761,Igaci,AL,2703106,nome
+2763,Igreja Nova,AL,2703205,nome
+2765,Inhapi,AL,2703304,nome
+2767,Jacaré dos Homens,AL,2703403,nome
+2769,Jacuípe,AL,2703502,nome
+2771,Japaratinga,AL,2703601,nome
+2773,Jaramataia,AL,2703700,nome
+0562,Jequiá da Praia,AL,2703759,nome
+2775,Joaquim Gomes,AL,2703809,nome
+2777,Jundiá,AL,2703908,nome
+2779,Junqueiro,AL,2704005,nome
+2781,Lagoa da Canoa,AL,2704104,nome
+2783,Limoeiro de Anadia,AL,2704203,nome
+2785,Maceió,AL,2704302,nome
+2787,Major Isidoro,AL,2704401,nome
+2797,Mar Vermelho,AL,2704906,nome
+2789,Maragogi,AL,2704500,nome
+2791,Maravilha,AL,2704609,nome
+2793,Marechal Deodoro,AL,2704708,nome
+2795,Maribondo,AL,2704807,nome
+2799,Mata Grande,AL,2705002,nome
+2801,Matriz de Camaragibe,AL,2705101,nome
+2803,Messias,AL,2705200,nome
+2805,Minador do Negrão,AL,2705309,nome
+2807,Monteirópolis,AL,2705408,nome
+2809,Murici,AL,2705507,nome
+2811,Novo Lino,AL,2705606,nome
+2813,Olho d'Água das Flores,AL,2705705,nome
+2815,Olho d'Água do Casado,AL,2705804,nome
+2817,Olho d'Água Grande,AL,2705903,nome
+2819,Olivença,AL,2706000,nome
+2821,Ouro Branco,AL,2706109,nome
+2823,Palestina,AL,2706208,nome
+2825,Palmeira dos Índios,AL,2706307,nome
+2827,Pão de Açúcar,AL,2706406,nome
+2645,Pariconha,AL,2706422,nome
+2641,Paripueira,AL,2706448,nome
+2829,Passo de Camaragibe,AL,2706505,nome
+2831,Paulo Jacinto,AL,2706604,nome
+2833,Penedo,AL,2706703,nome
+2835,Piaçabuçu,AL,2706802,nome
+2837,Pilar,AL,2706901,nome
+2839,Pindoba,AL,2707008,nome
+2841,Piranhas,AL,2707107,nome
+2843,Poço das Trincheiras,AL,2707206,nome
+2845,Porto Calvo,AL,2707305,nome
+2847,Porto de Pedras,AL,2707404,nome
+2849,Porto Real do Colégio,AL,2707503,nome
+2851,Quebrangulo,AL,2707602,nome
+2853,Rio Largo,AL,2707701,nome
+2855,Roteiro,AL,2707800,nome
+2857,Santa Luzia do Norte,AL,2707909,nome
+2859,Santana do Ipanema,AL,2708006,nome
+2861,Santana do Mundaú,AL,2708105,nome
+2863,São Brás,AL,2708204,nome
+2865,São José da Laje,AL,2708303,nome
+2867,São José da Tapera,AL,2708402,nome
+2869,São Luís do Quitunde,AL,2708501,nome
+2871,São Miguel dos Campos,AL,2708600,nome
+2873,São Miguel dos Milagres,AL,2708709,nome
+2875,São Sebastião,AL,2708808,nome
+2877,Satuba,AL,2708907,nome
+2891,Senador Rui Palmeira,AL,2708956,nome
+2879,Tanque d'Arca,AL,2709004,nome
+2881,Taquarana,AL,2709103,nome
+0971,Teotônio Vilela,AL,2709152,nome
+2883,Traipu,AL,2709202,nome
+2885,União dos Palmares,AL,2709301,nome
+2887,Viçosa,AL,2709400,nome
+0289,Alvarães,AM,1300029,nome
+0291,Amaturá,AM,1300060,nome
+0293,Anamã,AM,1300086,nome
+0203,Anori,AM,1300102,nome
+0969,Apuí,AM,1300144,nome
+0205,Atalaia do Norte,AM,1300201,nome
+0207,Autazes,AM,1300300,nome
+0209,Barcelos,AM,1300409,nome
+0211,Barreirinha,AM,1300508,nome
+0213,Benjamin Constant,AM,1300607,nome
+0295,Beruri,AM,1300631,nome
+0297,Boa Vista do Ramos,AM,1300680,nome
+0215,Boca do Acre,AM,1300706,nome
+0217,Borba,AM,1300805,nome
+0299,Caapiranga,AM,1300839,nome
+0219,Canutama,AM,1300904,nome
+0221,Carauari,AM,1301001,nome
+0223,Careiro,AM,1301100,nome
+0965,Careiro da Várzea,AM,1301159,nome
+0225,Coari,AM,1301209,nome
+0227,Codajás,AM,1301308,nome
+0229,Eirunepé,AM,1301407,nome
+0231,Envira,AM,1301506,nome
+0233,Fonte Boa,AM,1301605,nome
+0967,Guajará,AM,1301654,nome
+0235,Humaitá,AM,1301704,nome
+0239,Ipixuna,AM,1301803,nome
+9835,Iranduba,AM,1301852,nome
+0241,Itacoatiara,AM,1301902,nome
+9837,Itamarati,AM,1301951,nome
+0243,Itapiranga,AM,1302009,nome
+0245,Japurá,AM,1302108,nome
+0247,Juruá,AM,1302207,nome
+0249,Jutaí,AM,1302306,nome
+0251,Lábrea,AM,1302405,nome
+0253,Manacapuru,AM,1302504,nome
+9839,Manaquiri,AM,1302553,nome
+0255,Manaus,AM,1302603,nome
+0257,Manicoré,AM,1302702,nome
+0259,Maraã,AM,1302801,nome
+0261,Maués,AM,1302900,nome
+0263,Nhamundá,AM,1303007,nome
+0265,Nova Olinda do Norte,AM,1303106,nome
+0201,Novo Airão,AM,1303205,nome
+0267,Novo Aripuanã,AM,1303304,nome
+0269,Parintins,AM,1303403,nome
+0271,Pauini,AM,1303502,nome
+9841,Presidente Figueiredo,AM,1303536,nome
+9843,Rio Preto da Eva,AM,1303569,nome
+0237,Santa Isabel do Rio Negro,AM,1303601,nome
+0273,Santo Antônio do Içá,AM,1303700,nome
+0283,São Gabriel da Cachoeira,AM,1303809,nome
+0275,São Paulo de Olivença,AM,1303908,nome
+9845,São Sebastião do Uatumã,AM,1303957,nome
+0277,Silves,AM,1304005,nome
+9847,Tabatinga,AM,1304062,nome
+0279,Tapauá,AM,1304104,nome
+0281,Tefé,AM,1304203,nome
+9851,Tonantins,AM,1304237,nome
+9849,Uarini,AM,1304260,nome
+0285,Urucará,AM,1304302,nome
+0287,Urucurituba,AM,1304401,nome
+0601,Amapá,AP,1600105,nome
+0603,Calçoene,AP,1600204,nome
+0667,Cutias,AP,1600212,nome
+0611,Ferreira Gomes,AP,1600238,nome
+0669,Itaubal,AP,1600253,nome
+0613,Laranjal do Jari,AP,1600279,nome
+0605,Macapá,AP,1600303,nome
+0607,Mazagão,AP,1600402,nome
+0609,Oiapoque,AP,1600501,nome
+0663,Pedra Branca do Amapari,AP,1600154,nome
+0671,Porto Grande,AP,1600535,nome
+0673,Pracuúba,AP,1600550,nome
+0615,Santana,AP,1600600,nome
+0665,Serra do Navio,AP,1600055,nome
+0617,Tartarugalzinho,AP,1600709,nome
+0070,Vitória do Jari,AP,1600808,nome
+3301,Abaíra,BA,2900108,nome
+3303,Abaré,BA,2900207,nome
+3305,Acajutiba,BA,2900306,nome
+3253,Adustina,BA,2900355,nome
+3307,Água Fria,BA,2900405,nome
+3311,Aiquara,BA,2900603,nome
+3313,Alagoinhas,BA,2900702,nome
+3315,Alcobaça,BA,2900801,nome
+3317,Almadina,BA,2900900,nome
+3319,Amargosa,BA,2901007,nome
+3321,Amélia Rodrigues,BA,2901106,nome
+3071,América Dourada,BA,2901155,nome
+3323,Anagé,BA,2901205,nome
+3325,Andaraí,BA,2901304,nome
+3255,Andorinha,BA,2901353,nome
+3327,Angical,BA,2901403,nome
+3329,Anguera,BA,2901502,nome
+3331,Antas,BA,2901601,nome
+3333,Antônio Cardoso,BA,2901700,nome
+3335,Antônio Gonçalves,BA,2901809,nome
+3337,Aporá,BA,2901908,nome
+3257,Apuarema,BA,2901957,nome
+3259,Araças,BA,2902054,nome
+3339,Aracatu,BA,2902005,nome
+3341,Araci,BA,2902104,nome
+3343,Aramari,BA,2902203,nome
+3073,Arataca,BA,2902252,nome
+3345,Aratuípe,BA,2902302,nome
+3347,Aurelino Leal,BA,2902401,nome
+3349,Baianópolis,BA,2902500,nome
+3351,Baixa Grande,BA,2902609,nome
+3261,Banzaê,BA,2902658,nome
+3353,Barra,BA,2902708,nome
+3355,Barra da Estiva,BA,2902807,nome
+3357,Barra do Choça,BA,2902906,nome
+3359,Barra do Mendes,BA,2903003,nome
+3361,Barra do Rocha,BA,2903102,nome
+3363,Barreiras,BA,2903201,nome
+3075,Barro Alto,BA,2903235,nome
+3365,Barro Preto,BA,2903300,nome
+1110,Barrocas,BA,2903276,nome
+3367,Belmonte,BA,2903409,nome
+3369,Belo Campo,BA,2903508,nome
+3371,Biritinga,BA,2903607,nome
+3373,Boa Nova,BA,2903706,nome
+3375,Boa Vista do Tupim,BA,2903805,nome
+3377,Bom Jesus da Lapa,BA,2903904,nome
+3263,Bom Jesus da Serra,BA,2903953,nome
+3379,Boninal,BA,2904001,nome
+3265,Bonito,BA,2904050,nome
+3381,Boquira,BA,2904100,nome
+3383,Botuporã,BA,2904209,nome
+3385,Brejões,BA,2904308,nome
+3387,Brejolândia,BA,2904407,nome
+3389,Brotas de Macaúbas,BA,2904506,nome
+3391,Brumado,BA,2904605,nome
+3393,Buerarema,BA,2904704,nome
+3079,Buritirama,BA,2904753,nome
+3395,Caatiba,BA,2904803,nome
+3267,Cabaceiras do Paraguaçu,BA,2904852,nome
+3397,Cachoeira,BA,2904902,nome
+3399,Caculé,BA,2905008,nome
+3401,Caém,BA,2905107,nome
+3269,Caetanos,BA,2905156,nome
+3403,Caetité,BA,2905206,nome
+3405,Cafarnaum,BA,2905305,nome
+3407,Cairu,BA,2905404,nome
+3409,Caldeirão Grande,BA,2905503,nome
+3411,Camacan,BA,2905602,nome
+3413,Camaçari,BA,2905701,nome
+3415,Camamu,BA,2905800,nome
+3417,Campo Alegre de Lourdes,BA,2905909,nome
+3419,Campo Formoso,BA,2906006,nome
+3421,Canápolis,BA,2906105,nome
+3423,Canarana,BA,2906204,nome
+3425,Canavieiras,BA,2906303,nome
+3427,Candeal,BA,2906402,nome
+3429,Candeias,BA,2906501,nome
+3431,Candiba,BA,2906600,nome
+3433,Cândido Sales,BA,2906709,nome
+3435,Cansanção,BA,2906808,nome
+3085,Canudos,BA,2906824,nome
+3081,Capela do Alto Alegre,BA,2906857,nome
+3083,Capim Grosso,BA,2906873,nome
+3271,Caraíbas,BA,2906899,nome
+3437,Caravelas,BA,2906907,nome
+3439,Cardeal da Silva,BA,2907004,nome
+3441,Carinhanha,BA,2907103,nome
+3443,Casa Nova,BA,2907202,nome
+3445,Castro Alves,BA,2907301,nome
+3447,Catolândia,BA,2907400,nome
+3449,Catu,BA,2907509,nome
+3273,Caturama,BA,2907558,nome
+3451,Central,BA,2907608,nome
+3453,Chorrochó,BA,2907707,nome
+3455,Cícero Dantas,BA,2907806,nome
+3457,Cipó,BA,2907905,nome
+3459,Coaraci,BA,2908002,nome
+3461,Cocos,BA,2908101,nome
+3463,Conceição da Feira,BA,2908200,nome
+3465,Conceição do Almeida,BA,2908309,nome
+3467,Conceição do Coité,BA,2908408,nome
+3469,Conceição do Jacuípe,BA,2908507,nome
+3471,Conde,BA,2908606,nome
+3473,Condeúba,BA,2908705,nome
+3475,Contendas do Sincorá,BA,2908804,nome
+3477,Coração de Maria,BA,2908903,nome
+3479,Cordeiros,BA,2909000,nome
+3481,Coribe,BA,2909109,nome
+3483,Coronel João Sá,BA,2909208,nome
+3485,Correntina,BA,2909307,nome
+3487,Cotegipe,BA,2909406,nome
+3489,Cravolândia,BA,2909505,nome
+3491,Crisópolis,BA,2909604,nome
+3493,Cristópolis,BA,2909703,nome
+3495,Cruz das Almas,BA,2909802,nome
+3497,Curaçá,BA,2909901,nome
+3499,Dário Meira,BA,2910008,nome
+3087,Dias d'Ávila,BA,2910057,nome
+3501,Dom Basílio,BA,2910107,nome
+3503,Dom Macedo Costa,BA,2910206,nome
+3505,Elísio Medrado,BA,2910305,nome
+3507,Encruzilhada,BA,2910404,nome
+3509,Entre Rios,BA,2910503,nome
+3309,Érico Cardoso,BA,2900504,nome
+3511,Esplanada,BA,2910602,nome
+3513,Euclides da Cunha,BA,2910701,nome
+3117,Eunápolis,BA,2910727,nome
+3089,Fátima,BA,2910750,nome
+3275,Feira da Mata,BA,2910776,nome
+3515,Feira de Santana,BA,2910800,nome
+3091,Filadélfia,BA,2910859,nome
+3517,Firmino Alves,BA,2910909,nome
+3519,Floresta Azul,BA,2911006,nome
+3521,Formosa do Rio Preto,BA,2911105,nome
+3523,Gandu,BA,2911204,nome
+3093,Gavião,BA,2911253,nome
+3525,Gentio do Ouro,BA,2911303,nome
+3527,Glória,BA,2911402,nome
+3529,Gongogi,BA,2911501,nome
+3531,Governador Mangabeira,BA,2911600,nome
+3095,Guajeru,BA,2911659,nome
+3533,Guanambi,BA,2911709,nome
+3535,Guaratinga,BA,2911808,nome
+3097,Heliópolis,BA,2911857,nome
+3537,Iaçu,BA,2911907,nome
+3539,Ibiassucê,BA,2912004,nome
+3541,Ibicaraí,BA,2912103,nome
+3543,Ibicoara,BA,2912202,nome
+3545,Ibicuí,BA,2912301,nome
+3547,Ibipeba,BA,2912400,nome
+3551,Ibipitanga,BA,2912509,nome
+3553,Ibiquera,BA,2912608,nome
+3555,Ibirapitanga,BA,2912707,nome
+3557,Ibirapuã,BA,2912806,nome
+3559,Ibirataia,BA,2912905,nome
+3561,Ibitiara,BA,2913002,nome
+3563,Ibititá,BA,2913101,nome
+3565,Ibotirama,BA,2913200,nome
+3567,Ichu,BA,2913309,nome
+3569,Igaporã,BA,2913408,nome
+3277,Igrapiúna,BA,2913457,nome
+3571,Iguaí,BA,2913507,nome
+3573,Ilhéus,BA,2913606,nome
+3575,Inhambupe,BA,2913705,nome
+3577,Ipecaetá,BA,2913804,nome
+3579,Ipiaú,BA,2913903,nome
+3581,Ipirá,BA,2914000,nome
+3583,Ipupiara,BA,2914109,nome
+3585,Irajuba,BA,2914208,nome
+3587,Iramaia,BA,2914307,nome
+3589,Iraquara,BA,2914406,nome
+3591,Irará,BA,2914505,nome
+3593,Irecê,BA,2914604,nome
+3279,Itabela,BA,2914653,nome
+3595,Itaberaba,BA,2914703,nome
+3597,Itabuna,BA,2914802,nome
+3599,Itacaré,BA,2914901,nome
+3601,Itaeté,BA,2915007,nome
+3603,Itagi,BA,2915106,nome
+3605,Itagibá,BA,2915205,nome
+3607,Itagimirim,BA,2915304,nome
+3281,Itaguaçu da Bahia,BA,2915353,nome
+3609,Itaju do Colônia,BA,2915403,nome
+3611,Itajuípe,BA,2915502,nome
+3613,Itamaraju,BA,2915601,nome
+3615,Itamari,BA,2915700,nome
+3617,Itambé,BA,2915809,nome
+3619,Itanagra,BA,2915908,nome
+3621,Itanhém,BA,2916005,nome
+3623,Itaparica,BA,2916104,nome
+3625,Itapé,BA,2916203,nome
+3627,Itapebi,BA,2916302,nome
+3629,Itapetinga,BA,2916401,nome
+3631,Itapicuru,BA,2916500,nome
+3633,Itapitanga,BA,2916609,nome
+3635,Itaquara,BA,2916708,nome
+3637,Itarantim,BA,2916807,nome
+3283,Itatim,BA,2916856,nome
+3639,Itiruçu,BA,2916906,nome
+3641,Itiúba,BA,2917003,nome
+3643,Itororó,BA,2917102,nome
+3645,Ituaçu,BA,2917201,nome
+3647,Ituberá,BA,2917300,nome
+3285,Iuiú,BA,2917334,nome
+9859,Jaborandi,BA,2917359,nome
+3649,Jacaraci,BA,2917409,nome
+3651,Jacobina,BA,2917508,nome
+3653,Jaguaquara,BA,2917607,nome
+3655,Jaguarari,BA,2917706,nome
+3657,Jaguaripe,BA,2917805,nome
+3659,Jandaíra,BA,2917904,nome
+3661,Jequié,BA,2918001,nome
+3663,Jeremoabo,BA,2918100,nome
+3665,Jiquiriçá,BA,2918209,nome
+3667,Jitaúna,BA,2918308,nome
+3099,João Dourado,BA,2918357,nome
+3669,Juazeiro,BA,2918407,nome
+3287,Jucuruçu,BA,2918456,nome
+3671,Jussara,BA,2918506,nome
+3069,Jussari,BA,2918555,nome
+3673,Jussiape,BA,2918605,nome
+3675,Lafaiete Coutinho,BA,2918704,nome
+3289,Lagoa Real,BA,2918753,nome
+3677,Laje,BA,2918803,nome
+3679,Lajedão,BA,2918902,nome
+3681,Lajedinho,BA,2919009,nome
+3291,Lajedo do Tabocal,BA,2919058,nome
+3683,Lamarão,BA,2919108,nome
+3973,Lapão,BA,2919157,nome
+3685,Lauro de Freitas,BA,2919207,nome
+3687,Lençóis,BA,2919306,nome
+3689,Licínio de Almeida,BA,2919405,nome
+3691,Livramento de Nossa Senhora,BA,2919504,nome
+1112,Luís Eduardo Magalhães,BA,2919553,nome
+3693,Macajuba,BA,2919603,nome
+3695,Macarani,BA,2919702,nome
+3697,Macaúbas,BA,2919801,nome
+3699,Macururé,BA,2919900,nome
+3293,Madre de Deus,BA,2919926,nome
+3975,Maetinga,BA,2919959,nome
+3701,Maiquinique,BA,2920007,nome
+3703,Mairi,BA,2920106,nome
+3705,Malhada,BA,2920205,nome
+3707,Malhada de Pedras,BA,2920304,nome
+3709,Manoel Vitorino,BA,2920403,nome
+3977,Mansidão,BA,2920452,nome
+3711,Maracás,BA,2920502,nome
+3713,Maragogipe,BA,2920601,nome
+3715,Maraú,BA,2920700,nome
+3717,Marcionílio Souza,BA,2920809,nome
+3719,Mascote,BA,2920908,nome
+3721,Mata de São João,BA,2921005,nome
+3295,Matina,BA,2921054,nome
+3723,Medeiros Neto,BA,2921104,nome
+3725,Miguel Calmon,BA,2921203,nome
+3727,Milagres,BA,2921302,nome
+3729,Mirangaba,BA,2921401,nome
+3297,Mirante,BA,2921450,nome
+3731,Monte Santo,BA,2921500,nome
+3733,Morpará,BA,2921609,nome
+3735,Morro do Chapéu,BA,2921708,nome
+3737,Mortugaba,BA,2921807,nome
+3739,Mucugê,BA,2921906,nome
+3741,Mucuri,BA,2922003,nome
+3299,Mulungu do Morro,BA,2922052,nome
+3743,Mundo Novo,BA,2922102,nome
+3745,Muniz Ferreira,BA,2922201,nome
+3005,Muquém de São Francisco,BA,2922250,similaridade (Fase I)
+3747,Muritiba,BA,2922300,nome
+3749,Mutuípe,BA,2922409,nome
+3751,Nazaré,BA,2922508,nome
+3753,Nilo Peçanha,BA,2922607,nome
+3979,Nordestina,BA,2922656,nome
+3755,Nova Canaã,BA,2922706,nome
+3007,Nova Fátima,BA,2922730,nome
+3009,Nova Ibiá,BA,2922755,nome
+3757,Nova Itarana,BA,2922805,nome
+3011,Nova Redenção,BA,2922854,nome
+3759,Nova Soure,BA,2922904,nome
+3761,Nova Viçosa,BA,2923001,nome
+3013,Novo Horizonte,BA,2923035,nome
+3015,Novo Triunfo,BA,2923050,nome
+3763,Olindina,BA,2923100,nome
+3765,Oliveira dos Brejinhos,BA,2923209,nome
+3767,Ouriçangas,BA,2923308,nome
+3017,Ourolândia,BA,2923357,nome
+3769,Palmas de Monte Alto,BA,2923407,nome
+3771,Palmeiras,BA,2923506,nome
+3773,Paramirim,BA,2923605,nome
+3775,Paratinga,BA,2923704,nome
+3777,Paripiranga,BA,2923803,nome
+3779,Pau Brasil,BA,2923902,nome
+3781,Paulo Afonso,BA,2924009,nome
+3981,Pé de Serra,BA,2924058,nome
+3783,Pedrão,BA,2924108,nome
+3785,Pedro Alexandre,BA,2924207,nome
+3787,Piatã,BA,2924306,nome
+3789,Pilão Arcado,BA,2924405,nome
+3791,Pindaí,BA,2924504,nome
+3793,Pindobaçu,BA,2924603,nome
+3983,Pintadas,BA,2924652,nome
+3019,Piraí do Norte,BA,2924678,nome
+3795,Piripá,BA,2924702,nome
+3797,Piritiba,BA,2924801,nome
+3799,Planaltino,BA,2924900,nome
+3801,Planalto,BA,2925006,nome
+3803,Poções,BA,2925105,nome
+3805,Pojuca,BA,2925204,nome
+3021,Ponto Novo,BA,2925253,nome
+3807,Porto Seguro,BA,2925303,nome
+3809,Potiraguá,BA,2925402,nome
+3811,Prado,BA,2925501,nome
+3813,Presidente Dutra,BA,2925600,nome
+3815,Presidente Jânio Quadros,BA,2925709,nome
+3023,Presidente Tancredo Neves,BA,2925758,nome
+3817,Queimadas,BA,2925808,nome
+3819,Quijingue,BA,2925907,nome
+3025,Quixabeira,BA,2925931,nome
+3985,Rafael Jambeiro,BA,2925956,nome
+3821,Remanso,BA,2926004,nome
+3823,Retirolândia,BA,2926103,nome
+3825,Riachão das Neves,BA,2926202,nome
+3827,Riachão do Jacuípe,BA,2926301,nome
+3829,Riacho de Santana,BA,2926400,nome
+3831,Ribeira do Amparo,BA,2926509,nome
+3833,Ribeira do Pombal,BA,2926608,nome
+3027,Ribeirão do Largo,BA,2926657,nome
+3835,Rio de Contas,BA,2926707,nome
+3837,Rio do Antônio,BA,2926806,nome
+3839,Rio do Pires,BA,2926905,nome
+3841,Rio Real,BA,2927002,nome
+3843,Rodelas,BA,2927101,nome
+3845,Ruy Barbosa,BA,2927200,nome
+3847,Salinas da Margarida,BA,2927309,nome
+3849,Salvador,BA,2927408,nome
+3851,Santa Bárbara,BA,2927507,nome
+3853,Santa Brígida,BA,2927606,nome
+3855,Santa Cruz Cabrália,BA,2927705,nome
+3857,Santa Cruz da Vitória,BA,2927804,nome
+3859,Santa Inês,BA,2927903,nome
+3987,Santa Luzia,BA,2928059,nome
+3863,Santa Maria da Vitória,BA,2928109,nome
+3549,Santa Rita de Cássia,BA,2928406,nome
+3869,Santa Teresinha,BA,2928505,similaridade (Fase I)
+3861,Santaluz,BA,2928000,nome
+3865,Santana,BA,2928208,nome
+3867,Santanópolis,BA,2928307,nome
+3871,Santo Amaro,BA,2928604,nome
+3873,Santo Antônio de Jesus,BA,2928703,nome
+3875,Santo Estêvão,BA,2928802,nome
+3877,São Desidério,BA,2928901,nome
+3029,São Domingos,BA,2928950,nome
+3881,São Felipe,BA,2929107,nome
+3879,São Félix,BA,2929008,nome
+3031,São Félix do Coribe,BA,2929057,nome
+3883,São Francisco do Conde,BA,2929206,nome
+3989,São Gabriel,BA,2929255,nome
+3885,São Gonçalo dos Campos,BA,2929305,nome
+3035,São José da Vitória,BA,2929354,nome
+3033,São José do Jacuípe,BA,2929370,nome
+3887,São Miguel das Matas,BA,2929404,nome
+3889,São Sebastião do Passé,BA,2929503,nome
+3891,Sapeaçu,BA,2929602,nome
+3893,Sátiro Dias,BA,2929701,nome
+3037,Saubara,BA,2929750,nome
+3895,Saúde,BA,2929800,nome
+3897,Seabra,BA,2929909,nome
+3899,Sebastião Laranjeiras,BA,2930006,nome
+3901,Senhor do Bonfim,BA,2930105,nome
+3903,Sento Sé,BA,2930204,nome
+3039,Serra do Ramalho,BA,2930154,nome
+3905,Serra Dourada,BA,2930303,nome
+3907,Serra Preta,BA,2930402,nome
+3909,Serrinha,BA,2930501,nome
+3911,Serrolândia,BA,2930600,nome
+3913,Simões Filho,BA,2930709,nome
+3041,Sítio do Mato,BA,2930758,nome
+3043,Sítio do Quinto,BA,2930766,nome
+3045,Sobradinho,BA,2930774,nome
+3915,Souto Soares,BA,2930808,nome
+3917,Tabocas do Brejo Velho,BA,2930907,nome
+3919,Tanhaçu,BA,2931004,nome
+3991,Tanque Novo,BA,2931053,nome
+3921,Tanquinho,BA,2931103,nome
+3923,Taperoá,BA,2931202,nome
+3925,Tapiramutá,BA,2931301,nome
+3993,Teixeira de Freitas,BA,2931350,nome
+3927,Teodoro Sampaio,BA,2931400,nome
+3929,Teofilândia,BA,2931509,nome
+3931,Teolândia,BA,2931608,nome
+3933,Terra Nova,BA,2931707,nome
+3935,Tremedal,BA,2931806,nome
+3937,Tucano,BA,2931905,nome
+3939,Uauá,BA,2932002,nome
+3941,Ubaíra,BA,2932101,nome
+3943,Ubaitaba,BA,2932200,nome
+3945,Ubatã,BA,2932309,nome
+3947,Uibaí,BA,2932408,nome
+3047,Umburanas,BA,2932457,nome
+3949,Una,BA,2932507,nome
+3951,Urandi,BA,2932606,nome
+3953,Uruçuca,BA,2932705,nome
+3955,Utinga,BA,2932804,nome
+3957,Valença,BA,2932903,nome
+3959,Valente,BA,2933000,nome
+3997,Várzea da Roça,BA,2933059,nome
+3961,Várzea do Poço,BA,2933109,nome
+3995,Várzea Nova,BA,2933158,nome
+3049,Varzedo,BA,2933174,nome
+3963,Vera Cruz,BA,2933208,nome
+3051,Vereda,BA,2933257,nome
+3965,Vitória da Conquista,BA,2933307,nome
+3967,Wagner,BA,2933406,nome
+3999,Wanderley,BA,2933455,nome
+3969,Wenceslau Guimarães,BA,2933505,nome
+3971,Xique-Xique,BA,2933604,nome
+1301,Abaiara,CE,2300101,nome
+1231,Acarape,CE,2300150,nome
+1303,Acaraú,CE,2300200,nome
+1305,Acopiara,CE,2300309,nome
+1307,Aiuaba,CE,2300408,nome
+1309,Alcântaras,CE,2300507,nome
+1311,Altaneira,CE,2300606,nome
+1313,Alto Santo,CE,2300705,nome
+1587,Amontada,CE,2300754,nome
+1315,Antonina do Norte,CE,2300804,nome
+1317,Apuiarés,CE,2300903,nome
+1319,Aquiraz,CE,2301000,nome
+1321,Aracati,CE,2301109,nome
+1323,Aracoiaba,CE,2301208,nome
+0989,Ararendá,CE,2301257,nome
+1325,Araripe,CE,2301307,nome
+1327,Aratuba,CE,2301406,nome
+1329,Arneiroz,CE,2301505,nome
+1331,Assaré,CE,2301604,nome
+1333,Aurora,CE,2301703,nome
+1335,Baixio,CE,2301802,nome
+1233,Banabuiú,CE,2301851,nome
+1337,Barbalha,CE,2301901,nome
+1235,Barreira,CE,2301950,nome
+1339,Barro,CE,2302008,nome
+1237,Barroquinha,CE,2302057,nome
+1341,Baturité,CE,2302107,nome
+1343,Beberibe,CE,2302206,nome
+1345,Bela Cruz,CE,2302305,nome
+1347,Boa Viagem,CE,2302404,nome
+1349,Brejo Santo,CE,2302503,nome
+1351,Camocim,CE,2302602,nome
+1353,Campos Sales,CE,2302701,nome
+1355,Canindé,CE,2302800,nome
+1357,Capistrano,CE,2302909,nome
+1359,Caridade,CE,2303006,nome
+1361,Cariré,CE,2303105,nome
+1363,Caririaçu,CE,2303204,nome
+1365,Cariús,CE,2303303,nome
+1367,Carnaubal,CE,2303402,nome
+1369,Cascavel,CE,2303501,nome
+1371,Catarina,CE,2303600,nome
+0983,Catunda,CE,2303659,nome
+1373,Caucaia,CE,2303709,nome
+1375,Cedro,CE,2303808,nome
+1377,Chaval,CE,2303907,nome
+0993,Choró,CE,2303931,nome
+1239,Chorozinho,CE,2303956,nome
+1381,Coreaú,CE,2304004,nome
+1383,Crateús,CE,2304103,nome
+1385,Crato,CE,2304202,nome
+1241,Croatá,CE,2304236,nome
+1589,Cruz,CE,2304251,nome
+1243,Deputado Irapuan Pinheiro,CE,2304269,nome
+1245,Ererê,CE,2304277,nome
+1247,Eusébio,CE,2304285,nome
+1387,Farias Brito,CE,2304301,nome
+1591,Forquilha,CE,2304350,nome
+1389,Fortaleza,CE,2304400,nome
+0987,Fortim,CE,2304459,nome
+1391,Frecheirinha,CE,2304509,nome
+1393,General Sampaio,CE,2304608,nome
+1249,Graça,CE,2304657,nome
+1395,Granja,CE,2304707,nome
+1397,Granjeiro,CE,2304806,nome
+1399,Groaíras,CE,2304905,nome
+1251,Guaiúba,CE,2304954,nome
+1401,Guaraciaba do Norte,CE,2305001,nome
+1403,Guaramiranga,CE,2305100,nome
+1405,Hidrolândia,CE,2305209,nome
+1253,Horizonte,CE,2305233,nome
+1255,Ibaretama,CE,2305266,nome
+1407,Ibiapina,CE,2305308,nome
+1257,Ibicuitinga,CE,2305332,nome
+1593,Icapuí,CE,2305357,nome
+1409,Icó,CE,2305407,nome
+1411,Iguatu,CE,2305506,nome
+1413,Independência,CE,2305605,nome
+1259,Ipaporanga,CE,2305654,nome
+1415,Ipaumirim,CE,2305704,nome
+1417,Ipu,CE,2305803,nome
+1419,Ipueiras,CE,2305902,nome
+1421,Iracema,CE,2306009,nome
+1423,Irauçuba,CE,2306108,nome
+1425,Itaiçaba,CE,2306207,nome
+0991,Itaitinga,CE,2306256,nome
+1427,Itapagé,CE,2306306,similaridade (Fase I)
+1429,Itapipoca,CE,2306405,nome
+1431,Itapiúna,CE,2306504,nome
+1595,Itarema,CE,2306553,nome
+1433,Itatira,CE,2306603,nome
+1435,Jaguaretama,CE,2306702,nome
+1437,Jaguaribara,CE,2306801,nome
+1439,Jaguaribe,CE,2306900,nome
+1441,Jaguaruana,CE,2307007,nome
+1443,Jardim,CE,2307106,nome
+1445,Jati,CE,2307205,nome
+0985,Jijoca de Jericoacoara,CE,2307254,nome
+1447,Juazeiro do Norte,CE,2307304,nome
+1449,Jucás,CE,2307403,nome
+1451,Lavras da Mangabeira,CE,2307502,nome
+1453,Limoeiro do Norte,CE,2307601,nome
+1261,Madalena,CE,2307635,nome
+1585,Maracanaú,CE,2307650,nome
+1455,Maranguape,CE,2307700,nome
+1457,Marco,CE,2307809,nome
+1459,Martinópole,CE,2307908,nome
+1461,Massapê,CE,2308005,nome
+1463,Mauriti,CE,2308104,nome
+1465,Meruoca,CE,2308203,nome
+1467,Milagres,CE,2308302,nome
+1597,Milhã,CE,2308351,nome
+1263,Miraíma,CE,2308377,nome
+1469,Missão Velha,CE,2308401,nome
+1471,Mombaça,CE,2308500,nome
+1473,Monsenhor Tabosa,CE,2308609,nome
+1475,Morada Nova,CE,2308708,nome
+1477,Moraújo,CE,2308807,nome
+1479,Morrinhos,CE,2308906,nome
+1481,Mucambo,CE,2309003,nome
+1483,Mulungu,CE,2309102,nome
+1485,Nova Olinda,CE,2309201,nome
+1487,Nova Russas,CE,2309300,nome
+1489,Novo Oriente,CE,2309409,nome
+1265,Ocara,CE,2309458,nome
+1491,Orós,CE,2309508,nome
+1493,Pacajus,CE,2309607,nome
+1495,Pacatuba,CE,2309706,nome
+1497,Pacoti,CE,2309805,nome
+1499,Pacujá,CE,2309904,nome
+1501,Palhano,CE,2310001,nome
+1503,Palmácia,CE,2310100,nome
+1505,Paracuru,CE,2310209,nome
+1599,Paraipaba,CE,2310258,nome
+1507,Parambu,CE,2310308,nome
+1509,Paramoti,CE,2310407,nome
+1511,Pedra Branca,CE,2310506,nome
+1513,Penaforte,CE,2310605,nome
+1515,Pentecoste,CE,2310704,nome
+1517,Pereiro,CE,2310803,nome
+1267,Pindoretama,CE,2310852,nome
+1519,Piquet Carneiro,CE,2310902,nome
+1269,Pires Ferreira,CE,2310951,nome
+1521,Poranga,CE,2311009,nome
+1523,Porteiras,CE,2311108,nome
+1525,Potengi,CE,2311207,nome
+1271,Potiretama,CE,2311231,nome
+9917,Quiterianópolis,CE,2311264,nome
+1527,Quixadá,CE,2311306,nome
+9853,Quixelô,CE,2311355,nome
+1529,Quixeramobim,CE,2311405,nome
+1531,Quixeré,CE,2311504,nome
+1533,Redenção,CE,2311603,nome
+1535,Reriutaba,CE,2311702,nome
+1537,Russas,CE,2311801,nome
+1539,Saboeiro,CE,2311900,nome
+1273,Salitre,CE,2311959,nome
+1545,Santa Quitéria,CE,2312205,nome
+1541,Santana do Acaraú,CE,2312007,nome
+1543,Santana do Cariri,CE,2312106,nome
+1547,São Benedito,CE,2312304,nome
+1549,São Gonçalo do Amarante,CE,2312403,nome
+1551,São João do Jaguaribe,CE,2312502,nome
+1553,São Luís do Curu,CE,2312601,nome
+1555,Senador Pompeu,CE,2312700,nome
+1557,Senador Sá,CE,2312809,nome
+1559,Sobral,CE,2312908,nome
+1561,Solonópole,CE,2313005,nome
+1563,Tabuleiro do Norte,CE,2313104,nome
+1565,Tamboril,CE,2313203,nome
+1275,Tarrafas,CE,2313252,nome
+1567,Tauá,CE,2313302,nome
+1277,Tejuçuoca,CE,2313351,nome
+1569,Tianguá,CE,2313401,nome
+1571,Trairi,CE,2313500,nome
+1279,Tururu,CE,2313559,nome
+1573,Ubajara,CE,2313609,nome
+1575,Umari,CE,2313708,nome
+9855,Umirim,CE,2313757,nome
+1577,Uruburetama,CE,2313807,nome
+1579,Uruoca,CE,2313906,nome
+9857,Varjota,CE,2313955,nome
+1581,Várzea Alegre,CE,2314003,nome
+1583,Viçosa do Ceará,CE,2314102,nome
+9701,Brasília,DF,5300108,nome
+5601,Afonso Cláudio,ES,3200102,nome
+5717,Água Doce do Norte,ES,3200169,nome
+5733,Águia Branca,ES,3200136,nome
+5603,Alegre,ES,3200201,nome
+5605,Alfredo Chaves,ES,3200300,nome
+5719,Alto Rio Novo,ES,3200359,nome
+5607,Anchieta,ES,3200409,nome
+5609,Apiacá,ES,3200508,nome
+5611,Aracruz,ES,3200607,nome
+5613,Atilio Vivacqua,ES,3200706,nome
+5615,Baixo Guandu,ES,3200805,nome
+5617,Barra de São Francisco,ES,3200904,nome
+5619,Boa Esperança,ES,3201001,nome
+5621,Bom Jesus do Norte,ES,3201100,nome
+0758,Brejetuba,ES,3201159,nome
+5623,Cachoeiro de Itapemirim,ES,3201209,nome
+5625,Cariacica,ES,3201308,nome
+5627,Castelo,ES,3201407,nome
+5629,Colatina,ES,3201506,nome
+5631,Conceição da Barra,ES,3201605,nome
+5633,Conceição do Castelo,ES,3201704,nome
+5635,Divino de São Lourenço,ES,3201803,nome
+5637,Domingos Martins,ES,3201902,nome
+5639,Dores do Rio Preto,ES,3202009,nome
+5641,Ecoporanga,ES,3202108,nome
+5643,Fundão,ES,3202207,nome
+1114,Governador Lindenberg,ES,3202256,nome
+5645,Guaçuí,ES,3202306,nome
+5647,Guarapari,ES,3202405,nome
+5709,Ibatiba,ES,3202454,nome
+5649,Ibiraçu,ES,3202504,nome
+6011,Ibitirama,ES,3202553,nome
+5651,Iconha,ES,3202603,nome
+2931,Irupi,ES,3202652,nome
+5653,Itaguaçu,ES,3202702,nome
+5655,Itapemirim,ES,3202801,nome
+5657,Itarana,ES,3202900,nome
+5659,Iúna,ES,3203007,nome
+5713,Jaguaré,ES,3203056,nome
+5661,Jerônimo Monteiro,ES,3203106,nome
+5721,João Neiva,ES,3203130,nome
+5723,Laranja da Terra,ES,3203163,nome
+5663,Linhares,ES,3203205,nome
+5665,Mantenópolis,ES,3203304,nome
+0760,Marataízes,ES,3203320,nome
+2929,Marechal Floriano,ES,3203346,nome
+5707,Marilândia,ES,3203353,nome
+5667,Mimoso do Sul,ES,3203403,nome
+5669,Montanha,ES,3203502,nome
+5671,Mucurici,ES,3203601,nome
+5673,Muniz Freire,ES,3203700,nome
+5675,Muqui,ES,3203809,nome
+5677,Nova Venécia,ES,3203908,nome
+5679,Pancas,ES,3204005,nome
+5715,Pedro Canário,ES,3204054,nome
+5681,Pinheiros,ES,3204104,nome
+5683,Piúma,ES,3204203,nome
+0762,Ponto Belo,ES,3204252,nome
+5685,Presidente Kennedy,ES,3204302,nome
+5711,Rio Bananal,ES,3204351,nome
+5687,Rio Novo do Sul,ES,3204401,nome
+5689,Santa Leopoldina,ES,3204500,nome
+5725,Santa Maria de Jetibá,ES,3204559,nome
+5691,Santa Teresa,ES,3204609,nome
+2933,São Domingos do Norte,ES,3204658,nome
+5693,São Gabriel da Palha,ES,3204708,nome
+5695,São José do Calçado,ES,3204807,nome
+5697,São Mateus,ES,3204906,nome
+0764,São Roque do Canaã,ES,3204955,nome
+5699,Serra,ES,3205002,nome
+0766,Sooretama,ES,3205010,nome
+5727,Vargem Alta,ES,3205036,nome
+5729,Venda Nova do Imigrante,ES,3205069,nome
+5701,Viana,ES,3205101,nome
+2935,Vila Pavão,ES,3205150,nome
+0768,Vila Valério,ES,3205176,nome
+5703,Vila Velha,ES,3205200,nome
+5705,Vitória,ES,3205309,nome
+1050,Abadia de Goiás,GO,5200050,nome
+9201,Abadiânia,GO,5200100,nome
+9645,Acreúna,GO,5200134,nome
+9769,Adelândia,GO,5200159,nome
+9771,Água Fria de Goiás,GO,5200175,nome
+9203,Água Limpa,GO,5200209,nome
+1052,Águas Lindas de Goiás,GO,5200258,nome
+9205,Alexânia,GO,5200308,nome
+9209,Aloândia,GO,5200506,nome
+0085,Alto Horizonte,GO,5200555,nome
+9211,Alto Paraíso de Goiás,GO,5200605,nome
+9215,Alvorada do Norte,GO,5200803,nome
+1054,Amaralina,GO,5200829,nome
+9661,Americano do Brasil,GO,5200852,nome
+9217,Amorinópolis,GO,5200902,nome
+9221,Anápolis,GO,5201108,nome
+9223,Anhanguera,GO,5201207,nome
+9225,Anicuns,GO,5201306,nome
+9227,Aparecida de Goiânia,GO,5201405,nome
+0071,Aparecida do Rio Doce,GO,5201454,nome
+9229,Aporé,GO,5201504,nome
+9231,Araçu,GO,5201603,nome
+9233,Aragarças,GO,5201702,nome
+9235,Aragoiânia,GO,5201801,nome
+9669,Araguapaz,GO,5202155,nome
+9671,Arenópolis,GO,5202353,nome
+9249,Aruanã,GO,5202502,nome
+9251,Aurilândia,GO,5202601,nome
+9255,Avelinópolis,GO,5202809,nome
+9261,Baliza,GO,5203104,nome
+9263,Barro Alto,GO,5203203,nome
+9265,Bela Vista de Goiás,GO,5203302,nome
+9267,Bom Jardim de Goiás,GO,5203401,nome
+9269,Bom Jesus de Goiás,GO,5203500,nome
+9775,Bonfinópolis,GO,5203559,nome
+1056,Bonópolis,GO,5203575,nome
+9271,Brazabrantes,GO,5203609,nome
+9275,Britânia,GO,5203807,nome
+9277,Buriti Alegre,GO,5203906,nome
+0063,Buriti de Goiás,GO,5203939,nome
+0061,Buritinópolis,GO,5203962,nome
+9279,Cabeceiras,GO,5204003,nome
+9281,Cachoeira Alta,GO,5204102,nome
+9283,Cachoeira de Goiás,GO,5204201,nome
+9673,Cachoeira Dourada,GO,5204250,nome
+9285,Caçu,GO,5204300,nome
+9287,Caiapônia,GO,5204409,nome
+9289,Caldas Novas,GO,5204508,nome
+0031,Caldazinha,GO,5204557,nome
+9291,Campestre de Goiás,GO,5204607,nome
+9687,Campinaçu,GO,5204656,nome
+9293,Campinorte,GO,5204706,nome
+9295,Campo Alegre de Goiás,GO,5204805,nome
+1070,Campo Limpo de Goiás,GO,5204854,nome
+9297,Campos Belos,GO,5204904,nome
+9781,Campos Verdes,GO,5204953,nome
+9299,Carmo do Rio Verde,GO,5205000,nome
+0081,Castelândia,GO,5205059,nome
+9301,Catalão,GO,5205109,nome
+9303,Caturaí,GO,5205208,nome
+9305,Cavalcante,GO,5205307,nome
+9307,Ceres,GO,5205406,nome
+9785,Cezarina,GO,5205455,nome
+0073,Chapadão do Céu,GO,5205471,nome
+0077,Cidade Ocidental,GO,5205497,nome
+0055,Cocalzinho de Goiás,GO,5205513,nome
+9791,Colinas do Sul,GO,5205521,nome
+9315,Córrego do Ouro,GO,5205703,nome
+9317,Corumbá de Goiás,GO,5205802,nome
+9319,Corumbaíba,GO,5205901,nome
+9325,Cristalina,GO,5206206,nome
+9327,Cristianópolis,GO,5206305,nome
+9329,Crixás,GO,5206404,nome
+9331,Cromínia,GO,5206503,nome
+9333,Cumari,GO,5206602,nome
+9335,Damianópolis,GO,5206701,nome
+9337,Damolândia,GO,5206800,nome
+9339,Davinópolis,GO,5206909,nome
+9343,Diorama,GO,5207105,nome
+9309,Divinópolis de Goiás,GO,5208301,nome
+9675,Doverlândia,GO,5207253,nome
+9795,Edealina,GO,5207352,nome
+9349,Edéia,GO,5207402,nome
+9351,Estrela do Norte,GO,5207501,nome
+9797,Faina,GO,5207535,nome
+9353,Fazenda Nova,GO,5207600,nome
+9357,Firminópolis,GO,5207808,nome
+9359,Flores de Goiás,GO,5207907,nome
+9361,Formosa,GO,5208004,nome
+9363,Formoso,GO,5208103,nome
+1072,Gameleira de Goiás,GO,5208152,nome
+9367,Goianápolis,GO,5208400,nome
+9369,Goiandira,GO,5208509,nome
+9371,Goianésia,GO,5208608,nome
+9373,Goiânia,GO,5208707,nome
+9375,Goianira,GO,5208806,nome
+9377,Goiás,GO,5208905,nome
+9379,Goiatuba,GO,5209101,nome
+9799,Gouvelândia,GO,5209150,nome
+9381,Guapó,GO,5209200,nome
+0065,Guaraíta,GO,5209291,nome
+9383,Guarani de Goiás,GO,5209408,nome
+9993,Guarinos,GO,5209457,nome
+9387,Heitoraí,GO,5209606,nome
+9389,Hidrolândia,GO,5209705,nome
+9391,Hidrolina,GO,5209804,nome
+9393,Iaciara,GO,5209903,nome
+0069,Inaciolândia,GO,5209937,nome
+9681,Indiara,GO,5209952,nome
+9395,Inhumas,GO,5210000,nome
+9397,Ipameri,GO,5210109,nome
+1074,Ipiranga de Goiás,GO,5210158,nome
+9399,Iporá,GO,5210208,nome
+9401,Israelândia,GO,5210307,nome
+9403,Itaberaí,GO,5210406,nome
+9919,Itaguari,GO,5210562,nome
+9407,Itaguaru,GO,5210604,nome
+9411,Itajá,GO,5210802,nome
+9413,Itapaci,GO,5210901,nome
+9415,Itapirapuã,GO,5211008,nome
+9419,Itapuranga,GO,5211206,nome
+9421,Itarumã,GO,5211305,nome
+9423,Itauçu,GO,5211404,nome
+9425,Itumbiara,GO,5211503,nome
+9427,Ivolândia,GO,5211602,nome
+9429,Jandaia,GO,5211701,nome
+9431,Jaraguá,GO,5211800,nome
+9433,Jataí,GO,5211909,nome
+9435,Jaupaci,GO,5212006,nome
+0049,Jesúpolis,GO,5212055,nome
+9437,Joviânia,GO,5212105,nome
+9439,Jussara,GO,5212204,nome
+1076,Lagoa Santa,GO,5212253,nome
+9443,Leopoldo de Bulhões,GO,5212303,nome
+9445,Luziânia,GO,5212501,nome
+9447,Mairipotaba,GO,5212600,nome
+9449,Mambaí,GO,5212709,nome
+9451,Mara Rosa,GO,5212808,nome
+9453,Marzagão,GO,5212907,nome
+9927,Matrinchã,GO,5212956,nome
+9457,Maurilândia,GO,5213004,nome
+9931,Mimoso de Goiás,GO,5213053,nome
+9647,Minaçu,GO,5213087,nome
+9459,Mineiros,GO,5213103,nome
+9465,Moiporá,GO,5213400,nome
+9467,Monte Alegre de Goiás,GO,5213509,nome
+9471,Montes Claros de Goiás,GO,5213707,nome
+9933,Montividiu,GO,5213756,nome
+0079,Montividiu do Norte,GO,5213772,nome
+9473,Morrinhos,GO,5213806,nome
+9935,Morro Agudo de Goiás,GO,5213855,nome
+9475,Mossâmedes,GO,5213905,nome
+9477,Mozarlândia,GO,5214002,nome
+9651,Mundo Novo,GO,5214051,nome
+9479,Mutunópolis,GO,5214101,nome
+9485,Nazário,GO,5214408,nome
+9487,Nerópolis,GO,5214507,nome
+9489,Niquelândia,GO,5214606,nome
+9491,Nova América,GO,5214705,nome
+9493,Nova Aurora,GO,5214804,nome
+9653,Nova Crixás,GO,5214838,nome
+9655,Nova Glória,GO,5214861,nome
+0087,Nova Iguaçu de Goiás,GO,5214879,nome
+9495,Nova Roma,GO,5214903,nome
+9497,Nova Veneza,GO,5215009,nome
+9501,Novo Brasil,GO,5215207,nome
+1058,Novo Gama,GO,5215231,nome
+9735,Novo Planalto,GO,5215256,nome
+9503,Orizona,GO,5215306,nome
+9505,Ouro Verde de Goiás,GO,5215405,nome
+9507,Ouvidor,GO,5215504,nome
+9509,Padre Bernardo,GO,5215603,nome
+9737,Palestina de Goiás,GO,5215652,nome
+9511,Palmeiras de Goiás,GO,5215702,nome
+9513,Palmelo,GO,5215801,nome
+9515,Palminópolis,GO,5215900,nome
+9517,Panamá,GO,5216007,nome
+9455,Paranaiguara,GO,5216304,nome
+9523,Paraúna,GO,5216403,nome
+0075,Perolândia,GO,5216452,nome
+9531,Petrolina de Goiás,GO,5216809,nome
+9535,Pilar de Goiás,GO,5216908,nome
+9539,Piracanjuba,GO,5217104,nome
+9541,Piranhas,GO,5217203,nome
+9543,Pirenópolis,GO,5217302,nome
+9545,Pires do Rio,GO,5217401,nome
+9595,Planaltina,GO,5217609,nome
+9549,Pontalina,GO,5217708,nome
+9555,Porangatu,GO,5218003,nome
+1060,Porteirão,GO,5218052,nome
+9557,Portelândia,GO,5218102,nome
+9561,Posse,GO,5218300,nome
+0051,Professor Jamil,GO,5218391,nome
+9563,Quirinópolis,GO,5218508,nome
+9565,Rialma,GO,5218607,nome
+9567,Rianápolis,GO,5218706,nome
+9995,Rio Quente,GO,5218789,nome
+9571,Rio Verde,GO,5218805,nome
+9573,Rubiataba,GO,5218904,nome
+9575,Sanclerlândia,GO,5219001,nome
+9577,Santa Bárbara de Goiás,GO,5219100,nome
+9579,Santa Cruz de Goiás,GO,5219209,nome
+9743,Santa Fé de Goiás,GO,5219258,nome
+9581,Santa Helena de Goiás,GO,5219308,nome
+9689,Santa Isabel,GO,5219357,nome
+9583,Santa Rita do Araguaia,GO,5219407,nome
+1062,Santa Rita do Novo Destino,GO,5219456,nome
+9585,Santa Rosa de Goiás,GO,5219506,nome
+9587,Santa Tereza de Goiás,GO,5219605,nome
+9589,Santa Terezinha de Goiás,GO,5219704,nome
+0083,Santo Antônio da Barra,GO,5219712,nome
+0053,Santo Antônio de Goiás,GO,5219738,nome
+9677,Santo Antônio do Descoberto,GO,5219753,nome
+9591,São Domingos,GO,5219803,nome
+9593,São Francisco de Goiás,GO,5219902,nome
+9747,São João da Paraúna,GO,5220058,nome
+9597,São João d'Aliança,GO,5220009,nome
+9599,São Luís de Montes Belos,GO,5220108,nome
+9749,São Luíz do Norte,GO,5220157,nome
+9601,São Miguel do Araguaia,GO,5220207,nome
+9751,São Miguel do Passa Quatro,GO,5220264,nome
+1064,São Patrício,GO,5220280,nome
+9605,São Simão,GO,5220405,nome
+9753,Senador Canedo,GO,5220454,nome
+9607,Serranópolis,GO,5220504,nome
+9609,Silvânia,GO,5220603,nome
+9755,Simolândia,GO,5220686,nome
+9611,Sítio d'Abadia,GO,5220702,nome
+9617,Taquaral de Goiás,GO,5221007,nome
+9759,Teresina de Goiás,GO,5221080,nome
+0057,Terezópolis de Goiás,GO,5221197,nome
+9623,Três Ranchos,GO,5221304,nome
+9625,Trindade,GO,5221403,nome
+9761,Trombas,GO,5221452,nome
+9631,Turvânia,GO,5221502,nome
+9765,Turvelândia,GO,5221551,nome
+0059,Uirapuru,GO,5221577,nome
+9633,Uruaçu,GO,5221601,nome
+9635,Uruana,GO,5221700,nome
+9637,Urutaí,GO,5221809,nome
+1066,Valparaíso de Goiás,GO,5221858,nome
+9639,Varjão,GO,5221908,nome
+9641,Vianópolis,GO,5222005,nome
+9657,Vicentinópolis,GO,5222054,nome
+0067,Vila Boa,GO,5222203,nome
+1068,Vila Propício,GO,5222302,nome
+0961,Açailândia,MA,2100055,nome
+0701,Afonso Cunha,MA,2100105,nome
+0104,Água Doce do Maranhão,MA,2100154,nome
+0703,Alcântara,MA,2100204,nome
+0705,Aldeias Altas,MA,2100303,nome
+0707,Altamira do Maranhão,MA,2100402,nome
+0106,Alto Alegre do Maranhão,MA,2100436,nome
+0108,Alto Alegre do Pindaré,MA,2100477,nome
+0709,Alto Parnaíba,MA,2100501,nome
+0110,Amapá do Maranhão,MA,2100550,nome
+0711,Amarante do Maranhão,MA,2100600,nome
+0713,Anajatuba,MA,2100709,nome
+0715,Anapurus,MA,2100808,nome
+0112,Apicum-Açu,MA,2100832,nome
+0114,Araguanã,MA,2100873,nome
+0717,Araioses,MA,2100907,nome
+1281,Arame,MA,2100956,nome
+0719,Arari,MA,2101004,nome
+0721,Axixá,MA,2101103,nome
+0723,Bacabal,MA,2101202,nome
+0116,Bacabeira,MA,2101251,nome
+0725,Bacuri,MA,2101301,nome
+0118,Bacurituba,MA,2101350,nome
+0727,Balsas,MA,2101400,nome
+0729,Barão de Grajaú,MA,2101509,nome
+0731,Barra do Corda,MA,2101608,nome
+0733,Barreirinhas,MA,2101707,nome
+0122,Bela Vista do Maranhão,MA,2101772,nome
+0120,Belágua,MA,2101731,nome
+0735,Benedito Leite,MA,2101806,nome
+0737,Bequimão,MA,2101905,nome
+0124,Bernardo do Mearim,MA,2101939,nome
+0126,Boa Vista do Gurupi,MA,2101970,nome
+0955,Bom Jardim,MA,2102002,nome
+0128,Bom Jesus das Selvas,MA,2102036,nome
+0130,Bom Lugar,MA,2102077,nome
+0739,Brejo,MA,2102101,nome
+0132,Brejo de Areia,MA,2102150,nome
+0741,Buriti,MA,2102200,nome
+0743,Buriti Bravo,MA,2102309,nome
+0134,Buriticupu,MA,2102325,nome
+0136,Buritirana,MA,2102358,nome
+0138,Cachoeira Grande,MA,2102374,nome
+0745,Cajapió,MA,2102408,nome
+0747,Cajari,MA,2102507,nome
+0140,Campestre do Maranhão,MA,2102556,nome
+0749,Cândido Mendes,MA,2102606,nome
+0751,Cantanhede,MA,2102705,nome
+0142,Capinzal do Norte,MA,2102754,nome
+0753,Carolina,MA,2102804,nome
+0755,Carutapera,MA,2102903,nome
+0757,Caxias,MA,2103000,nome
+0759,Cedral,MA,2103109,nome
+0144,Central do Maranhão,MA,2103125,nome
+0146,Centro do Guilherme,MA,2103158,nome
+0148,Centro Novo do Maranhão,MA,2103174,nome
+0761,Chapadinha,MA,2103208,nome
+0150,Cidelândia,MA,2103257,nome
+0763,Codó,MA,2103307,nome
+0765,Coelho Neto,MA,2103406,nome
+0767,Colinas,MA,2103505,nome
+0152,Conceição do Lago-Açu,MA,2103554,nome
+0769,Coroatá,MA,2103604,nome
+0771,Cururupu,MA,2103703,nome
+0154,Davinópolis,MA,2103752,nome
+0773,Dom Pedro,MA,2103802,nome
+0775,Duque Bacelar,MA,2103901,nome
+0777,Esperantinópolis,MA,2104008,nome
+0963,Estreito,MA,2104057,nome
+0156,Feira Nova do Maranhão,MA,2104073,nome
+0158,Fernando Falcão,MA,2104081,nome
+0160,Formosa da Serra Negra,MA,2104099,nome
+0779,Fortaleza dos Nogueiras,MA,2104107,nome
+0781,Fortuna,MA,2104206,nome
+0783,Godofredo Viana,MA,2104305,nome
+0785,Gonçalves Dias,MA,2104404,nome
+0787,Governador Archer,MA,2104503,nome
+0162,Governador Edison Lobão,MA,2104552,nome antigo ou grafia (Fase II)
+0789,Governador Eugênio Barros,MA,2104602,nome
+0164,Governador Luiz Rocha,MA,2104628,nome
+0166,Governador Newton Bello,MA,2104651,nome
+0168,Governador Nunes Freire,MA,2104677,nome
+0791,Graça Aranha,MA,2104701,nome
+0793,Grajaú,MA,2104800,nome
+0795,Guimarães,MA,2104909,nome
+0797,Humberto de Campos,MA,2105005,nome
+0799,Icatu,MA,2105104,nome
+0170,Igarapé do Meio,MA,2105153,nome
+0801,Igarapé Grande,MA,2105203,nome
+0803,Imperatriz,MA,2105302,nome
+0172,Itaipava do Grajaú,MA,2105351,nome
+0807,Itapecuru Mirim,MA,2105401,nome
+0174,Itinga do Maranhão,MA,2105427,nome
+0176,Jatobá,MA,2105450,nome
+0178,Jenipapo dos Vieiras,MA,2105476,nome
+0809,João Lisboa,MA,2105500,nome
+0811,Joselândia,MA,2105609,nome
+0180,Junco do Maranhão,MA,2105658,nome
+0813,Lago da Pedra,MA,2105708,nome
+0815,Lago do Junco,MA,2105807,nome
+0817,Lago Verde,MA,2105906,nome
+0182,Lagoa do Mato,MA,2105922,nome
+0184,Lago dos Rodrigues,MA,2105948,nome
+0186,Lagoa Grande do Maranhão,MA,2105963,nome
+0188,Lajeado Novo,MA,2105989,nome
+0819,Lima Campos,MA,2106003,nome
+0821,Loreto,MA,2106102,nome
+0823,Luís Domingues,MA,2106201,nome
+0825,Magalhães de Almeida,MA,2106300,nome
+0190,Maracaçumé,MA,2106326,nome
+0192,Marajá do Sena,MA,2106359,nome
+0194,Maranhãozinho,MA,2106375,nome
+0827,Mata Roma,MA,2106409,nome
+0829,Matinha,MA,2106508,nome
+0831,Matões,MA,2106607,nome
+0196,Matões do Norte,MA,2106631,nome
+0198,Milagres do Maranhão,MA,2106672,nome
+0833,Mirador,MA,2106706,nome
+1283,Miranda do Norte,MA,2106755,nome
+0835,Mirinzal,MA,2106805,nome
+0837,Monção,MA,2106904,nome
+0839,Montes Altos,MA,2107001,nome
+0841,Morros,MA,2107100,nome
+0843,Nina Rodrigues,MA,2107209,nome
+0200,Nova Colinas,MA,2107258,nome
+0845,Nova Iorque,MA,2107308,nome
+0202,Nova Olinda do Maranhão,MA,2107357,nome
+0847,Olho d'Água das Cunhãs,MA,2107407,nome
+0204,Olinda Nova do Maranhão,MA,2107456,nome
+0849,Paço do Lumiar,MA,2107506,nome
+0851,Palmeirândia,MA,2107605,nome
+0853,Paraibano,MA,2107704,nome
+0855,Parnarama,MA,2107803,nome
+0857,Passagem Franca,MA,2107902,nome
+0859,Pastos Bons,MA,2108009,nome
+0206,Paulino Neves,MA,2108058,nome
+0959,Paulo Ramos,MA,2108108,nome
+0861,Pedreiras,MA,2108207,nome
+0208,Pedro do Rosário,MA,2108256,nome
+0863,Penalva,MA,2108306,nome
+0865,Peri Mirim,MA,2108405,nome
+0210,Peritoró,MA,2108454,nome
+0867,Pindaré-Mirim,MA,2108504,nome
+0869,Pinheiro,MA,2108603,nome
+0871,Pio XII,MA,2108702,nome
+0873,Pirapemas,MA,2108801,nome
+0875,Poção de Pedras,MA,2108900,nome
+0877,Porto Franco,MA,2109007,nome
+0212,Porto Rico do Maranhão,MA,2109056,nome
+0879,Presidente Dutra,MA,2109106,nome
+0881,Presidente Juscelino,MA,2109205,nome
+0214,Presidente Médici,MA,2109239,nome
+0216,Presidente Sarney,MA,2109270,nome
+0883,Presidente Vargas,MA,2109304,nome
+0885,Primeira Cruz,MA,2109403,nome
+0218,Raposa,MA,2109452,nome
+0887,Riachão,MA,2109502,nome
+0220,Ribamar Fiquene,MA,2109551,nome
+0891,Rosário,MA,2109601,nome
+0893,Sambaíba,MA,2109700,nome
+0222,Santa Filomena do Maranhão,MA,2109759,nome
+0895,Santa Helena,MA,2109809,nome
+0957,Santa Inês,MA,2109908,nome
+0897,Santa Luzia,MA,2110005,nome
+1285,Santa Luzia do Paruá,MA,2110039,nome
+0899,Santa Quitéria do Maranhão,MA,2110104,nome
+0901,Santa Rita,MA,2110203,nome
+0224,Santana do Maranhão,MA,2110237,nome
+0226,Santo Amaro do Maranhão,MA,2110278,nome
+0903,Santo Antônio dos Lopes,MA,2110302,nome
+0905,São Benedito do Rio Preto,MA,2110401,nome
+0907,São Bento,MA,2110500,nome
+0909,São Bernardo,MA,2110609,nome
+0228,São Domingos do Azeitão,MA,2110658,nome
+0911,São Domingos do Maranhão,MA,2110708,nome
+0913,São Félix de Balsas,MA,2110807,nome
+0230,São Francisco do Brejão,MA,2110856,nome
+0915,São Francisco do Maranhão,MA,2110906,nome
+0917,São João Batista,MA,2111003,nome
+0232,São João do Carú,MA,2111029,nome
+0234,São João do Paraíso,MA,2111052,nome
+0236,São João do Soter,MA,2111078,nome
+0919,São João dos Patos,MA,2111102,nome
+0889,São José de Ribamar,MA,2111201,nome
+0238,São José dos Basílios,MA,2111250,nome
+0921,São Luís,MA,2111300,nome
+0805,São Luís Gonzaga do Maranhão,MA,2111409,nome
+0923,São Mateus do Maranhão,MA,2111508,nome
+0240,São Pedro da Água Branca,MA,2111532,nome
+0242,São Pedro dos Crentes,MA,2111573,nome
+0925,São Raimundo das Mangabeiras,MA,2111607,nome
+0244,São Raimundo do Doca Bezerra,MA,2111631,nome
+0246,São Roberto,MA,2111672,nome
+0927,São Vicente Ferrer,MA,2111706,nome
+0248,Satubinha,MA,2111722,nome
+0250,Senador Alexandre Costa,MA,2111748,nome
+0252,Senador La Rocque,MA,2111763,nome
+0254,Serrano do Maranhão,MA,2111789,nome
+0929,Sítio Novo,MA,2111805,nome
+0931,Sucupira do Norte,MA,2111904,nome
+0256,Sucupira do Riachão,MA,2111953,nome
+0933,Tasso Fragoso,MA,2112001,nome
+0935,Timbiras,MA,2112100,nome
+0937,Timon,MA,2112209,nome
+0258,Trizidela do Vale,MA,2112233,nome
+0260,Tufilândia,MA,2112274,nome
+0939,Tuntum,MA,2112308,nome
+0941,Turiaçu,MA,2112407,nome
+0262,Turilândia,MA,2112456,nome
+0943,Tutóia,MA,2112506,nome
+0945,Urbano Santos,MA,2112605,nome
+0947,Vargem Grande,MA,2112704,nome
+0949,Viana,MA,2112803,nome
+0264,Vila Nova dos Martírios,MA,2112852,nome
+0951,Vitória do Mearim,MA,2112902,nome
+0953,Vitorino Freire,MA,2113009,nome
+1287,Zé Doca,MA,2114007,nome
+4001,Abadia dos Dourados,MG,3100104,nome
+4003,Abaeté,MG,3100203,nome
+4005,Abre Campo,MG,3100302,nome
+4007,Acaiaca,MG,3100401,nome
+4009,Açucena,MG,3100500,nome
+4011,Água Boa,MG,3100609,nome
+4013,Água Comprida,MG,3100708,nome
+4015,Aguanil,MG,3100807,nome
+4017,Águas Formosas,MG,3100906,nome
+4019,Águas Vermelhas,MG,3101003,nome
+4021,Aimorés,MG,3101102,nome
+4023,Aiuruoca,MG,3101201,nome
+4025,Alagoa,MG,3101300,nome
+4027,Albertina,MG,3101409,nome
+4029,Além Paraíba,MG,3101508,nome
+4031,Alfenas,MG,3101607,nome
+2681,Alfredo Vasconcelos,MG,3101631,nome
+4033,Almenara,MG,3101706,nome
+4035,Alpercata,MG,3101805,nome
+4037,Alpinópolis,MG,3101904,nome
+4039,Alterosa,MG,3102001,nome
+0564,Alto Caparaó,MG,3102050,nome
+5069,Alto Jequitibá,MG,3153509,nome
+4041,Alto Rio Doce,MG,3102100,nome
+4043,Alvarenga,MG,3102209,nome
+4045,Alvinópolis,MG,3102308,nome
+4047,Alvorada de Minas,MG,3102407,nome
+4049,Amparo do Serra,MG,3102506,nome
+4051,Andradas,MG,3102605,nome
+4055,Andrelândia,MG,3102803,nome
+0566,Angelândia,MG,3102852,nome
+4057,Antônio Carlos,MG,3102902,nome
+4059,Antônio Dias,MG,3103009,nome
+4061,Antônio Prado de Minas,MG,3103108,nome
+4063,Araçaí,MG,3103207,nome
+4065,Aracitaba,MG,3103306,nome
+4067,Araçuaí,MG,3103405,nome
+4069,Araguari,MG,3103504,nome
+4071,Arantina,MG,3103603,nome
+4073,Araponga,MG,3103702,nome
+2903,Araporã,MG,3103751,nome
+4075,Arapuá,MG,3103801,nome
+4077,Araújos,MG,3103900,nome
+4079,Araxá,MG,3104007,nome
+4081,Arceburgo,MG,3104106,nome
+4083,Arcos,MG,3104205,nome
+4085,Areado,MG,3104304,nome
+4087,Argirita,MG,3104403,nome
+0568,Aricanduva,MG,3104452,nome
+4089,Arinos,MG,3104502,nome
+4091,Astolfo Dutra,MG,3104601,nome
+4093,Ataléia,MG,3104700,nome
+4095,Augusto de Lima,MG,3104809,nome
+4097,Baependi,MG,3104908,nome
+4099,Baldim,MG,3105004,nome
+4101,Bambuí,MG,3105103,nome
+4103,Bandeira,MG,3105202,nome
+4105,Bandeira do Sul,MG,3105301,nome
+4107,Barão de Cocais,MG,3105400,nome
+4109,Barão de Monte Alto,MG,3105509,nome antigo ou grafia (Fase II)
+4111,Barbacena,MG,3105608,nome
+4113,Barra Longa,MG,3105707,nome
+4117,Barroso,MG,3105905,nome
+4119,Bela Vista de Minas,MG,3106002,nome
+4121,Belmiro Braga,MG,3106101,nome
+4123,Belo Horizonte,MG,3106200,nome
+4125,Belo Oriente,MG,3106309,nome
+4127,Belo Vale,MG,3106408,nome
+4129,Berilo,MG,3106507,nome
+0570,Berizal,MG,3106655,nome
+4131,Bertópolis,MG,3106606,nome
+4133,Betim,MG,3106705,nome
+4135,Bias Fortes,MG,3106804,nome
+4137,Bicas,MG,3106903,nome
+4139,Biquinhas,MG,3107000,nome
+4141,Boa Esperança,MG,3107109,nome
+4143,Bocaina de Minas,MG,3107208,nome
+4145,Bocaiúva,MG,3107307,nome
+4147,Bom Despacho,MG,3107406,nome
+4149,Bom Jardim de Minas,MG,3107505,nome
+4151,Bom Jesus da Penha,MG,3107604,nome
+4153,Bom Jesus do Amparo,MG,3107703,nome
+4155,Bom Jesus do Galho,MG,3107802,nome
+4157,Bom Repouso,MG,3107901,nome
+4159,Bom Sucesso,MG,3108008,nome
+4161,Bonfim,MG,3108107,nome
+4163,Bonfinópolis de Minas,MG,3108206,nome
+0572,Bonito de Minas,MG,3108255,nome
+4165,Borda da Mata,MG,3108305,nome
+4167,Botelhos,MG,3108404,nome
+4169,Botumirim,MG,3108503,nome
+4173,Brás Pires,MG,3108701,nome
+0574,Brasilândia de Minas,MG,3108552,nome
+4171,Brasília de Minas,MG,3108602,nome
+4177,Brasópolis,MG,3108909,similaridade (Fase I)
+4175,Braúnas,MG,3108800,nome
+4179,Brumadinho,MG,3109006,nome
+4181,Bueno Brandão,MG,3109105,nome
+4183,Buenópolis,MG,3109204,nome
+0576,Bugre,MG,3109253,nome
+4185,Buritis,MG,3109303,nome
+4187,Buritizeiro,MG,3109402,nome
+0578,Cabeceira Grande,MG,3109451,nome
+4189,Cabo Verde,MG,3109501,nome
+4191,Cachoeira da Prata,MG,3109600,nome
+4193,Cachoeira de Minas,MG,3109709,nome
+4053,Cachoeira de Pajeú,MG,3102704,nome
+4195,Cachoeira Dourada,MG,3109808,nome
+4197,Caetanópolis,MG,3109907,nome
+4199,Caeté,MG,3110004,nome
+4201,Caiana,MG,3110103,nome
+4203,Cajuri,MG,3110202,nome
+4205,Caldas,MG,3110301,nome
+4207,Camacho,MG,3110400,nome
+4209,Camanducaia,MG,3110509,nome
+4211,Cambuí,MG,3110608,nome
+4213,Cambuquira,MG,3110707,nome
+4215,Campanário,MG,3110806,nome
+4217,Campanha,MG,3110905,nome
+4219,Campestre,MG,3111002,nome
+4221,Campina Verde,MG,3111101,nome
+0580,Campo Azul,MG,3111150,nome
+4223,Campo Belo,MG,3111200,nome
+4225,Campo do Meio,MG,3111309,nome
+4227,Campo Florido,MG,3111408,nome
+4229,Campos Altos,MG,3111507,nome
+4231,Campos Gerais,MG,3111606,nome
+4237,Cana Verde,MG,3111903,nome
+4233,Canaã,MG,3111705,nome
+4235,Canápolis,MG,3111804,nome
+4239,Candeias,MG,3112000,nome
+0582,Cantagalo,MG,3112059,nome
+4241,Caparaó,MG,3112109,nome
+4243,Capela Nova,MG,3112208,nome
+4245,Capelinha,MG,3112307,nome
+4247,Capetinga,MG,3112406,nome
+4249,Capim Branco,MG,3112505,nome
+4251,Capinópolis,MG,3112604,nome
+2651,Capitão Andrade,MG,3112653,nome
+4253,Capitão Enéas,MG,3112703,nome
+4255,Capitólio,MG,3112802,nome
+4257,Caputira,MG,3112901,nome
+4259,Caraí,MG,3113008,nome
+4261,Caranaíba,MG,3113107,nome
+4263,Carandaí,MG,3113206,nome
+4265,Carangola,MG,3113305,nome
+4267,Caratinga,MG,3113404,nome
+4269,Carbonita,MG,3113503,nome
+4271,Careaçu,MG,3113602,nome
+4273,Carlos Chagas,MG,3113701,nome
+4275,Carmésia,MG,3113800,nome
+4277,Carmo da Cachoeira,MG,3113909,nome
+4279,Carmo da Mata,MG,3114006,nome
+4281,Carmo de Minas,MG,3114105,nome
+4283,Carmo do Cajuru,MG,3114204,nome
+4285,Carmo do Paranaíba,MG,3114303,nome
+4287,Carmo do Rio Claro,MG,3114402,nome
+4289,Carmópolis de Minas,MG,3114501,nome
+2685,Carneirinho,MG,3114550,nome
+4291,Carrancas,MG,3114600,nome
+4293,Carvalhópolis,MG,3114709,nome
+4295,Carvalhos,MG,3114808,nome
+4297,Casa Grande,MG,3114907,nome
+4299,Cascalho Rico,MG,3115003,nome
+4301,Cássia,MG,3115102,nome
+4305,Cataguases,MG,3115300,nome
+0584,Catas Altas,MG,3115359,nome
+4307,Catas Altas da Noruega,MG,3115409,nome
+2653,Catuji,MG,3115458,nome
+0586,Catuti,MG,3115474,nome
+4309,Caxambu,MG,3115508,nome
+4311,Cedro do Abaeté,MG,3115607,nome
+4313,Central de Minas,MG,3115706,nome
+4315,Centralina,MG,3115805,nome
+4317,Chácara,MG,3115904,nome
+4319,Chalé,MG,3116001,nome
+4321,Chapada do Norte,MG,3116100,nome
+0588,Chapada Gaúcha,MG,3116159,nome
+4323,Chiador,MG,3116209,nome
+4325,Cipotânea,MG,3116308,nome
+4327,Claraval,MG,3116407,nome
+4329,Claro dos Poções,MG,3116506,nome
+4331,Cláudio,MG,3116605,nome
+4333,Coimbra,MG,3116704,nome
+4335,Coluna,MG,3116803,nome
+4337,Comendador Gomes,MG,3116902,nome
+4339,Comercinho,MG,3117009,nome
+4341,Conceição da Aparecida,MG,3117108,nome
+4303,Conceição da Barra de Minas,MG,3115201,nome
+4345,Conceição das Alagoas,MG,3117306,nome
+4343,Conceição das Pedras,MG,3117207,nome
+4347,Conceição de Ipanema,MG,3117405,nome
+4349,Conceição do Mato Dentro,MG,3117504,nome
+4351,Conceição do Pará,MG,3117603,nome
+4353,Conceição do Rio Verde,MG,3117702,nome
+4355,Conceição dos Ouros,MG,3117801,nome
+0590,Cônego Marinho,MG,3117836,nome
+0592,Confins,MG,3117876,nome
+4357,Congonhal,MG,3117900,nome
+4359,Congonhas,MG,3118007,nome
+4361,Congonhas do Norte,MG,3118106,nome
+4363,Conquista,MG,3118205,nome
+4365,Conselheiro Lafaiete,MG,3118304,nome
+4367,Conselheiro Pena,MG,3118403,nome
+4369,Consolação,MG,3118502,nome
+4371,Contagem,MG,3118601,nome
+4373,Coqueiral,MG,3118700,nome
+4375,Coração de Jesus,MG,3118809,nome
+4377,Cordisburgo,MG,3118908,nome
+4379,Cordislândia,MG,3119005,nome
+4381,Corinto,MG,3119104,nome
+4383,Coroaci,MG,3119203,nome
+4385,Coromandel,MG,3119302,nome
+4387,Coronel Fabriciano,MG,3119401,nome
+4389,Coronel Murta,MG,3119500,nome
+4391,Coronel Pacheco,MG,3119609,nome
+4393,Coronel Xavier Chaves,MG,3119708,nome
+4395,Córrego Danta,MG,3119807,nome
+4397,Córrego do Bom Jesus,MG,3119906,nome
+0594,Córrego Fundo,MG,3119955,nome
+4399,Córrego Novo,MG,3120003,nome
+4401,Couto de Magalhães de Minas,MG,3120102,nome
+0596,Crisólita,MG,3120151,nome
+4403,Cristais,MG,3120201,nome
+4405,Cristália,MG,3120300,nome
+4407,Cristiano Otoni,MG,3120409,nome
+4409,Cristina,MG,3120508,nome
+4411,Crucilândia,MG,3120607,nome
+4413,Cruzeiro da Fortaleza,MG,3120706,nome
+4415,Cruzília,MG,3120805,nome
+0598,Cuparaque,MG,3120839,nome
+0600,Curral de Dentro,MG,3120870,nome
+4417,Curvelo,MG,3120904,nome
+4419,Datas,MG,3121001,nome
+4421,Delfim Moreira,MG,3121100,nome
+4423,Delfinópolis,MG,3121209,nome
+0602,Delta,MG,3121258,nome
+4425,Descoberto,MG,3121308,nome
+4427,Desterro de Entre Rios,MG,3121407,nome
+4429,Desterro do Melo,MG,3121506,nome
+4431,Diamantina,MG,3121605,nome
+4433,Diogo de Vasconcelos,MG,3121704,nome
+4435,Dionísio,MG,3121803,nome
+4437,Divinésia,MG,3121902,nome
+4439,Divino,MG,3122009,nome
+4441,Divino das Laranjeiras,MG,3122108,nome
+4443,Divinolândia de Minas,MG,3122207,nome
+4445,Divinópolis,MG,3122306,nome
+0604,Divisa Alegre,MG,3122355,nome
+4447,Divisa Nova,MG,3122405,nome
+2657,Divisópolis,MG,3122454,nome
+0606,Dom Bosco,MG,3122470,nome
+4449,Dom Cavati,MG,3122504,nome
+4451,Dom Joaquim,MG,3122603,nome
+4453,Dom Silvério,MG,3122702,nome
+4455,Dom Viçoso,MG,3122801,nome
+4457,Dona Eusébia,MG,3122900,nome antigo ou grafia (Fase II)
+4459,Dores de Campos,MG,3123007,nome
+4461,Dores de Guanhães,MG,3123106,nome
+4463,Dores do Indaiá,MG,3123205,nome
+4465,Dores do Turvo,MG,3123304,nome
+4467,Doresópolis,MG,3123403,nome
+4469,Douradoquara,MG,3123502,nome
+2675,Durandé,MG,3123528,nome
+4471,Elói Mendes,MG,3123601,nome
+4473,Engenheiro Caldas,MG,3123700,nome
+4475,Engenheiro Navarro,MG,3123809,nome
+2663,Entre Folhas,MG,3123858,nome
+4477,Entre Rios de Minas,MG,3123908,nome
+4479,Ervália,MG,3124005,nome
+4481,Esmeraldas,MG,3124104,nome
+4483,Espera Feliz,MG,3124203,nome
+4485,Espinosa,MG,3124302,nome
+4487,Espírito Santo do Dourado,MG,3124401,nome
+4489,Estiva,MG,3124500,nome
+4491,Estrela Dalva,MG,3124609,nome
+4493,Estrela do Indaiá,MG,3124708,nome
+4495,Estrela do Sul,MG,3124807,nome
+4497,Eugenópolis,MG,3124906,nome
+4499,Ewbank da Câmara,MG,3125002,nome
+4501,Extrema,MG,3125101,nome
+4503,Fama,MG,3125200,nome
+4505,Faria Lemos,MG,3125309,nome
+4507,Felício dos Santos,MG,3125408,nome
+4511,Felisburgo,MG,3125606,nome
+4513,Felixlândia,MG,3125705,nome
+4515,Fernandes Tourinho,MG,3125804,nome
+4517,Ferros,MG,3125903,nome
+2683,Fervedouro,MG,3125952,nome
+4519,Florestal,MG,3126000,nome
+4521,Formiga,MG,3126109,nome
+4523,Formoso,MG,3126208,nome
+4525,Fortaleza de Minas,MG,3126307,nome
+4527,Fortuna de Minas,MG,3126406,nome
+4529,Francisco Badaró,MG,3126505,nome
+4531,Francisco Dumont,MG,3126604,nome
+4533,Francisco Sá,MG,3126703,nome
+0608,Franciscópolis,MG,3126752,nome
+4535,Frei Gaspar,MG,3126802,nome
+4537,Frei Inocêncio,MG,3126901,nome
+0610,Frei Lagonegro,MG,3126950,nome
+4539,Fronteira,MG,3127008,nome
+4935,Fronteira dos Vales,MG,3127057,nome
+0612,Fruta de Leite,MG,3127073,nome
+4541,Frutal,MG,3127107,nome
+4543,Funilândia,MG,3127206,nome
+4545,Galiléia,MG,3127305,nome
+0614,Gameleiras,MG,3127339,nome
+0616,Glaucilândia,MG,3127354,nome
+0618,Goiabeira,MG,3127370,nome
+0620,Goianá,MG,3127388,nome
+4547,Gonçalves,MG,3127404,nome
+4549,Gonzaga,MG,3127503,nome
+4551,Gouveia,MG,3127602,nome
+4553,Governador Valadares,MG,3127701,nome
+4555,Grão Mogol,MG,3127800,nome
+4557,Grupiara,MG,3127909,nome
+4559,Guanhães,MG,3128006,nome
+4561,Guapé,MG,3128105,nome
+4563,Guaraciaba,MG,3128204,nome
+0622,Guaraciama,MG,3128253,nome
+4565,Guaranésia,MG,3128303,nome
+4567,Guarani,MG,3128402,nome
+4569,Guarará,MG,3128501,nome
+4571,Guarda-Mor,MG,3128600,nome
+4573,Guaxupé,MG,3128709,nome
+4575,Guidoval,MG,3128808,nome
+4577,Guimarânia,MG,3128907,nome
+4579,Guiricema,MG,3129004,nome
+4581,Gurinhatã,MG,3129103,nome
+4583,Heliodora,MG,3129202,nome
+4585,Iapu,MG,3129301,nome
+4587,Ibertioga,MG,3129400,nome
+4589,Ibiá,MG,3129509,nome
+4591,Ibiaí,MG,3129608,nome
+0624,Ibiracatu,MG,3129657,nome
+4593,Ibiraci,MG,3129707,nome
+4595,Ibirité,MG,3129806,nome
+4597,Ibitiúra de Minas,MG,3129905,nome
+4599,Ibituruna,MG,3130002,nome
+2693,Icaraí de Minas,MG,3130051,nome
+4601,Igarapé,MG,3130101,nome
+4603,Igaratinga,MG,3130200,nome
+4605,Iguatama,MG,3130309,nome
+4607,Ijaci,MG,3130408,nome
+4609,Ilicínea,MG,3130507,nome
+0626,Imbé de Minas,MG,3130556,nome
+4611,Inconfidentes,MG,3130606,nome
+0628,Indaiabira,MG,3130655,nome
+4613,Indianópolis,MG,3130705,nome
+4615,Ingaí,MG,3130804,nome
+4617,Inhapim,MG,3130903,nome
+4619,Inhaúma,MG,3131000,nome
+4621,Inimutaba,MG,3131109,nome
+2665,Ipaba,MG,3131158,nome
+4623,Ipanema,MG,3131208,nome
+4625,Ipatinga,MG,3131307,nome
+4627,Ipiaçu,MG,3131406,nome
+4629,Ipuiúna,MG,3131505,nome
+4631,Iraí de Minas,MG,3131604,nome
+4633,Itabira,MG,3131703,nome
+4635,Itabirinha,MG,3131802,nome
+4637,Itabirito,MG,3131901,nome
+4639,Itacambira,MG,3132008,nome
+4641,Itacarambi,MG,3132107,nome
+4643,Itaguara,MG,3132206,nome
+4645,Itaipé,MG,3132305,nome
+4647,Itajubá,MG,3132404,nome
+4649,Itamarandiba,MG,3132503,nome
+4651,Itamarati de Minas,MG,3132602,nome
+4653,Itambacuri,MG,3132701,nome
+4655,Itambé do Mato Dentro,MG,3132800,nome
+4657,Itamogi,MG,3132909,nome
+4659,Itamonte,MG,3133006,nome
+4661,Itanhandu,MG,3133105,nome
+4663,Itanhomi,MG,3133204,nome
+4665,Itaobim,MG,3133303,nome
+4667,Itapagipe,MG,3133402,nome
+4669,Itapecerica,MG,3133501,nome
+4671,Itapeva,MG,3133600,nome
+4673,Itatiaiuçu,MG,3133709,nome
+5731,Itaú de Minas,MG,3133758,nome
+4675,Itaúna,MG,3133808,nome
+4677,Itaverava,MG,3133907,nome
+4679,Itinga,MG,3134004,nome
+4681,Itueta,MG,3134103,nome
+4683,Ituiutaba,MG,3134202,nome
+4685,Itumirim,MG,3134301,nome
+4687,Iturama,MG,3134400,nome
+4689,Itutinga,MG,3134509,nome
+4691,Jaboticatubas,MG,3134608,nome
+4693,Jacinto,MG,3134707,nome
+4695,Jacuí,MG,3134806,nome
+4697,Jacutinga,MG,3134905,nome
+4699,Jaguaraçu,MG,3135001,nome
+2893,Jaíba,MG,3135050,nome
+2655,Jampruca,MG,3135076,nome
+4701,Janaúba,MG,3135100,nome
+4703,Januária,MG,3135209,nome
+4705,Japaraíba,MG,3135308,nome
+0630,Japonvar,MG,3135357,nome
+4707,Jeceaba,MG,3135407,nome
+0632,Jenipapo de Minas,MG,3135456,nome
+4709,Jequeri,MG,3135506,nome
+4711,Jequitaí,MG,3135605,nome
+4713,Jequitibá,MG,3135704,nome
+4715,Jequitinhonha,MG,3135803,nome
+4717,Jesuânia,MG,3135902,nome
+4719,Joaíma,MG,3136009,nome
+4721,Joanésia,MG,3136108,nome
+4723,João Monlevade,MG,3136207,nome
+4725,João Pinheiro,MG,3136306,nome
+4727,Joaquim Felício,MG,3136405,nome
+4729,Jordânia,MG,3136504,nome
+0634,José Gonçalves de Minas,MG,3136520,nome
+0636,José Raydan,MG,3136553,nome
+0638,Josenópolis,MG,3136579,nome
+2691,Juatuba,MG,3136652,nome
+4733,Juiz de Fora,MG,3136702,nome
+4735,Juramento,MG,3136801,nome
+4737,Juruaia,MG,3136900,nome
+0640,Juvenília,MG,3136959,nome
+4739,Ladainha,MG,3137007,nome
+4741,Lagamar,MG,3137106,nome
+4743,Lagoa da Prata,MG,3137205,nome
+4745,Lagoa dos Patos,MG,3137304,nome
+4747,Lagoa Dourada,MG,3137403,nome
+4749,Lagoa Formosa,MG,3137502,nome
+2905,Lagoa Grande,MG,3137536,nome
+4751,Lagoa Santa,MG,3137601,nome
+4753,Lajinha,MG,3137700,nome
+4755,Lambari,MG,3137809,nome
+4757,Lamim,MG,3137908,nome
+4759,Laranjal,MG,3138005,nome
+4761,Lassance,MG,3138104,nome
+4763,Lavras,MG,3138203,nome
+4765,Leandro Ferreira,MG,3138302,nome
+0642,Leme do Prado,MG,3138351,nome
+4767,Leopoldina,MG,3138401,nome
+4769,Liberdade,MG,3138500,nome
+4771,Lima Duarte,MG,3138609,nome
+2687,Limeira do Oeste,MG,3138625,nome
+2695,Lontra,MG,3138658,nome
+0644,Luisburgo,MG,3138674,nome
+0646,Luislândia,MG,3138682,nome
+4773,Luminárias,MG,3138708,nome
+4775,Luz,MG,3138807,nome
+4777,Machacalis,MG,3138906,nome
+4779,Machado,MG,3139003,nome
+4781,Madre de Deus de Minas,MG,3139102,nome
+4783,Malacacheta,MG,3139201,nome
+2895,Mamonas,MG,3139250,nome
+4785,Manga,MG,3139300,nome
+4787,Manhuaçu,MG,3139409,nome
+4789,Manhumirim,MG,3139508,nome
+4791,Mantena,MG,3139607,nome
+4795,Mar de Espanha,MG,3139805,nome
+4793,Maravilhas,MG,3139706,nome
+4797,Maria da Fé,MG,3139904,nome
+4799,Mariana,MG,3140001,nome
+4801,Marilac,MG,3140100,nome
+0648,Mário Campos,MG,3140159,nome
+4803,Maripá de Minas,MG,3140209,nome
+4805,Marliéria,MG,3140308,nome
+4807,Marmelópolis,MG,3140407,nome
+4809,Martinho Campos,MG,3140506,nome
+0650,Martins Soares,MG,3140530,nome
+2659,Mata Verde,MG,3140555,nome
+4811,Materlândia,MG,3140605,nome
+4813,Mateus Leme,MG,3140704,nome
+5431,Mathias Lobato,MG,3171501,nome
+4815,Matias Barbosa,MG,3140803,nome
+2897,Matias Cardoso,MG,3140852,nome
+4817,Matipó,MG,3140902,nome
+4819,Mato Verde,MG,3141009,nome
+4821,Matozinhos,MG,3141108,nome
+4823,Matutina,MG,3141207,nome
+4825,Medeiros,MG,3141306,nome
+4827,Medina,MG,3141405,nome
+4829,Mendes Pimentel,MG,3141504,nome
+4831,Mercês,MG,3141603,nome
+4833,Mesquita,MG,3141702,nome
+4835,Minas Novas,MG,3141801,nome
+4837,Minduri,MG,3141900,nome
+4839,Mirabela,MG,3142007,nome
+4841,Miradouro,MG,3142106,nome
+4843,Miraí,MG,3142205,nome
+0652,Miravânia,MG,3142254,nome
+4845,Moeda,MG,3142304,nome
+4847,Moema,MG,3142403,nome
+4849,Monjolos,MG,3142502,nome
+4851,Monsenhor Paulo,MG,3142601,nome
+4853,Montalvânia,MG,3142700,nome
+4855,Monte Alegre de Minas,MG,3142809,nome
+4857,Monte Azul,MG,3142908,nome
+4859,Monte Belo,MG,3143005,nome
+4861,Monte Carmelo,MG,3143104,nome
+0654,Monte Formoso,MG,3143153,nome
+4863,Monte Santo de Minas,MG,3143203,nome
+4867,Monte Sião,MG,3143401,nome
+4865,Montes Claros,MG,3143302,nome
+2697,Montezuma,MG,3143450,nome
+4869,Morada Nova de Minas,MG,3143500,nome
+4871,Morro da Garça,MG,3143609,nome
+4873,Morro do Pilar,MG,3143708,nome
+4875,Munhoz,MG,3143807,nome
+4877,Muriaé,MG,3143906,nome
+4879,Mutum,MG,3144003,nome
+4881,Muzambinho,MG,3144102,nome
+4883,Nacip Raydan,MG,3144201,nome
+4885,Nanuque,MG,3144300,nome
+0656,Naque,MG,3144359,nome
+0658,Natalândia,MG,3144375,nome
+4887,Natércia,MG,3144409,nome
+4889,Nazareno,MG,3144508,nome
+4891,Nepomuceno,MG,3144607,nome
+0660,Ninheira,MG,3144656,nome
+0662,Nova Belém,MG,3144672,nome
+4893,Nova Era,MG,3144706,nome
+4895,Nova Lima,MG,3144805,nome
+4897,Nova Módica,MG,3144904,nome
+4899,Nova Ponte,MG,3145000,nome
+0664,Nova Porteirinha,MG,3145059,nome
+4901,Nova Resende,MG,3145109,nome
+4903,Nova Serrana,MG,3145208,nome
+4731,Nova União,MG,3136603,nome
+4905,Novo Cruzeiro,MG,3145307,nome
+0666,Novo Oriente de Minas,MG,3145356,nome
+0668,Novorizonte,MG,3145372,nome
+4907,Olaria,MG,3145406,nome
+0670,Olhos-d'Água,MG,3145455,nome
+4909,Olímpio Noronha,MG,3145505,nome
+4911,Oliveira,MG,3145604,nome
+4913,Oliveira Fortes,MG,3145703,nome
+4915,Onça de Pitangui,MG,3145802,nome
+0672,Oratórios,MG,3145851,nome
+0674,Orizânia,MG,3145877,nome
+4917,Ouro Branco,MG,3145901,nome
+4919,Ouro Fino,MG,3146008,nome
+4921,Ouro Preto,MG,3146107,nome
+4923,Ouro Verde de Minas,MG,3146206,nome
+0676,Padre Carvalho,MG,3146255,nome
+4925,Padre Paraíso,MG,3146305,nome
+0678,Pai Pedro,MG,3146552,nome
+4927,Paineiras,MG,3146404,nome
+4929,Pains,MG,3146503,nome
+4931,Paiva,MG,3146602,nome
+4933,Palma,MG,3146701,nome
+2661,Palmópolis,MG,3146750,nome
+4937,Papagaios,MG,3146909,nome
+4941,Pará de Minas,MG,3147105,nome
+4939,Paracatu,MG,3147006,nome
+4943,Paraguaçu,MG,3147204,nome
+4945,Paraisópolis,MG,3147303,nome
+4947,Paraopeba,MG,3147402,nome
+4951,Passa Quatro,MG,3147600,nome
+4953,Passa Tempo,MG,3147709,nome
+4955,Passa-Vinte,MG,3147808,nome
+4949,Passabém,MG,3147501,nome
+4957,Passos,MG,3147907,nome
+0680,Patis,MG,3147956,nome
+4959,Patos de Minas,MG,3148004,nome
+4961,Patrocínio,MG,3148103,nome
+4963,Patrocínio do Muriaé,MG,3148202,nome
+4965,Paula Cândido,MG,3148301,nome
+4967,Paulistas,MG,3148400,nome
+4969,Pavão,MG,3148509,nome
+4971,Peçanha,MG,3148608,nome
+4973,Pedra Azul,MG,3148707,nome
+0682,Pedra Bonita,MG,3148756,nome
+4975,Pedra do Anta,MG,3148806,nome
+4977,Pedra do Indaiá,MG,3148905,nome
+4979,Pedra Dourada,MG,3149002,nome
+4981,Pedralva,MG,3149101,nome
+2899,Pedras de Maria da Cruz,MG,3149150,nome
+4983,Pedrinópolis,MG,3149200,nome
+4985,Pedro Leopoldo,MG,3149309,nome
+4987,Pedro Teixeira,MG,3149408,nome
+4989,Pequeri,MG,3149507,nome
+4991,Pequi,MG,3149606,nome
+4993,Perdigão,MG,3149705,nome
+4995,Perdizes,MG,3149804,nome
+4997,Perdões,MG,3149903,nome
+0684,Periquito,MG,3149952,nome
+4999,Pescador,MG,3150000,nome
+5001,Piau,MG,3150109,nome
+0686,Piedade de Caratinga,MG,3150158,nome
+5003,Piedade de Ponte Nova,MG,3150208,nome
+5005,Piedade do Rio Grande,MG,3150307,nome
+5007,Piedade dos Gerais,MG,3150406,nome
+5009,Pimenta,MG,3150505,nome
+0688,Pingo-d'Água,MG,3150539,nome
+0690,Pintópolis,MG,3150570,nome
+5011,Piracema,MG,3150604,nome
+5013,Pirajuba,MG,3150703,nome
+5015,Piranga,MG,3150802,nome
+5017,Piranguçu,MG,3150901,nome
+5019,Piranguinho,MG,3151008,nome
+5021,Pirapetinga,MG,3151107,nome
+5023,Pirapora,MG,3151206,nome
+5025,Piraúba,MG,3151305,nome
+5027,Pitangui,MG,3151404,nome
+5029,Piumhi,MG,3151503,nome
+5031,Planura,MG,3151602,nome
+5033,Poço Fundo,MG,3151701,nome
+5035,Poços de Caldas,MG,3151800,nome
+5037,Pocrane,MG,3151909,nome
+5039,Pompéu,MG,3152006,nome
+0692,Ponto Chique,MG,3152131,nome
+5041,Ponte Nova,MG,3152105,nome
+0694,Ponto dos Volantes,MG,3152170,nome
+5043,Porteirinha,MG,3152204,nome
+5045,Porto Firme,MG,3152303,nome
+5047,Poté,MG,3152402,nome
+5049,Pouso Alegre,MG,3152501,nome
+5051,Pouso Alto,MG,3152600,nome
+5053,Prados,MG,3152709,nome
+5055,Prata,MG,3152808,nome
+5057,Pratápolis,MG,3152907,nome
+5059,Pratinha,MG,3153004,nome
+5061,Presidente Bernardes,MG,3153103,nome
+5063,Presidente Juscelino,MG,3153202,nome
+5065,Presidente Kubitschek,MG,3153301,nome
+5067,Presidente Olegário,MG,3153400,nome
+5071,Prudente de Morais,MG,3153608,nome
+5073,Quartel Geral,MG,3153707,nome
+5075,Queluzito,MG,3153806,nome
+5077,Raposos,MG,3153905,nome
+5079,Raul Soares,MG,3154002,nome
+5081,Recreio,MG,3154101,nome
+0696,Reduto,MG,3154150,nome
+5083,Resende Costa,MG,3154200,nome
+5085,Resplendor,MG,3154309,nome
+5087,Ressaquinha,MG,3154408,nome
+2901,Riachinho,MG,3154457,nome
+5089,Riacho dos Machados,MG,3154507,nome
+5091,Ribeirão das Neves,MG,3154606,nome
+5093,Ribeirão Vermelho,MG,3154705,nome
+5095,Rio Acima,MG,3154804,nome
+5097,Rio Casca,MG,3154903,nome
+5101,Rio do Prado,MG,3155108,nome
+5099,Rio Doce,MG,3155009,nome
+5103,Rio Espera,MG,3155207,nome
+5105,Rio Manso,MG,3155306,nome
+5107,Rio Novo,MG,3155405,nome
+5109,Rio Paranaíba,MG,3155504,nome
+5111,Rio Pardo de Minas,MG,3155603,nome
+5113,Rio Piracicaba,MG,3155702,nome
+5115,Rio Pomba,MG,3155801,nome
+5117,Rio Preto,MG,3155900,nome
+5119,Rio Vermelho,MG,3156007,nome
+5121,Ritápolis,MG,3156106,nome
+5123,Rochedo de Minas,MG,3156205,nome
+5125,Rodeiro,MG,3156304,nome
+5127,Romaria,MG,3156403,nome
+0698,Rosário da Limeira,MG,3156452,nome
+5129,Rubelita,MG,3156502,nome
+5131,Rubim,MG,3156601,nome
+5133,Sabará,MG,3156700,nome
+5135,Sabinópolis,MG,3156809,nome
+5137,Sacramento,MG,3156908,nome
+5139,Salinas,MG,3157005,nome
+5141,Salto da Divisa,MG,3157104,nome
+5143,Santa Bárbara,MG,3157203,nome
+2667,Santa Bárbara do Leste,MG,3157252,nome
+0700,Santa Bárbara do Monte Verde,MG,3157278,nome
+5145,Santa Bárbara do Tugúrio,MG,3157302,nome
+0702,Santa Cruz de Minas,MG,3157336,nome
+0704,Santa Cruz de Salinas,MG,3157377,nome
+5147,Santa Cruz do Escalvado,MG,3157401,nome
+5149,Santa Efigênia de Minas,MG,3157500,nome
+5151,Santa Fé de Minas,MG,3157609,nome
+0706,Santa Helena de Minas,MG,3157658,nome
+5153,Santa Juliana,MG,3157708,nome
+5155,Santa Luzia,MG,3157807,nome
+5157,Santa Margarida,MG,3157906,nome
+5159,Santa Maria de Itabira,MG,3158003,nome
+5161,Santa Maria do Salto,MG,3158102,nome
+5163,Santa Maria do Suaçuí,MG,3158201,nome
+5183,Santa Rita de Caldas,MG,3159209,nome
+5187,Santa Rita de Ibitipoca,MG,3159407,nome
+5185,Santa Rita de Jacutinga,MG,3159308,nome
+2669,Santa Rita de Minas,MG,3159357,nome
+5189,Santa Rita do Itueto,MG,3159506,nome
+5191,Santa Rita do Sapucaí,MG,3159605,nome
+5193,Santa Rosa da Serra,MG,3159704,nome
+5195,Santa Vitória,MG,3159803,nome
+5165,Santana da Vargem,MG,3158300,nome
+5167,Santana de Cataguases,MG,3158409,nome
+5169,Santana de Pirapama,MG,3158508,nome
+5171,Santana do Deserto,MG,3158607,nome
+5173,Santana do Garambéu,MG,3158706,nome
+5175,Santana do Jacaré,MG,3158805,nome
+5177,Santana do Manhuaçu,MG,3158904,nome
+2673,Santana do Paraíso,MG,3158953,nome
+5179,Santana do Riacho,MG,3159001,nome
+5181,Santana dos Montes,MG,3159100,nome
+5197,Santo Antônio do Amparo,MG,3159902,nome
+5199,Santo Antônio do Aventureiro,MG,3160009,nome
+5201,Santo Antônio do Grama,MG,3160108,nome
+5203,Santo Antônio do Itambé,MG,3160207,nome
+5205,Santo Antônio do Jacinto,MG,3160306,nome
+5207,Santo Antônio do Monte,MG,3160405,nome
+0708,Santo Antônio do Retiro,MG,3160454,nome
+5209,Santo Antônio do Rio Abaixo,MG,3160504,nome
+5211,Santo Hipólito,MG,3160603,nome
+5213,Santos Dumont,MG,3160702,nome
+5215,São Bento Abade,MG,3160801,nome
+5217,São Brás do Suaçuí,MG,3160900,nome
+0710,São Domingos das Dores,MG,3160959,nome
+5219,São Domingos do Prata,MG,3161007,nome
+0712,São Félix de Minas,MG,3161056,nome
+5221,São Francisco,MG,3161106,nome
+5223,São Francisco de Paula,MG,3161205,nome
+5225,São Francisco de Sales,MG,3161304,nome
+5227,São Francisco do Glória,MG,3161403,nome
+5229,São Geraldo,MG,3161502,nome
+5231,São Geraldo da Piedade,MG,3161601,nome
+0714,São Geraldo do Baixio,MG,3161650,nome
+5233,São Gonçalo do Abaeté,MG,3161700,nome
+5235,São Gonçalo do Pará,MG,3161809,nome
+5237,São Gonçalo do Rio Abaixo,MG,3161908,nome
+4509,São Gonçalo do Rio Preto,MG,3125507,nome
+5239,São Gonçalo do Sapucaí,MG,3162005,nome
+5241,São Gotardo,MG,3162104,nome
+5243,São João Batista do Glória,MG,3162203,nome
+0716,São João da Lagoa,MG,3162252,nome
+5245,São João da Mata,MG,3162302,nome
+5247,São João da Ponte,MG,3162401,nome
+0718,São João das Missões,MG,3162450,nome
+5249,São João del Rei,MG,3162500,nome
+2677,São João do Manhuaçu,MG,3162559,nome
+2679,São João do Manteninha,MG,3162575,nome
+5251,São João do Oriente,MG,3162609,nome
+0720,São João do Pacuí,MG,3162658,nome
+5253,São João do Paraíso,MG,3162708,nome
+5255,São João Evangelista,MG,3162807,nome
+5257,São João Nepomuceno,MG,3162906,nome
+0722,São Joaquim de Bicas,MG,3162922,nome
+0724,São José da Barra,MG,3162948,nome
+2649,São José da Lapa,MG,3162955,nome
+5259,São José da Safira,MG,3163003,nome
+5261,São José da Varginha,MG,3163102,nome
+5263,São José do Alegre,MG,3163201,nome
+5265,São José do Divino,MG,3163300,nome
+5267,São José do Goiabal,MG,3163409,nome
+5269,São José do Jacuri,MG,3163508,nome
+5271,São José do Mantimento,MG,3163607,nome
+5273,São Lourenço,MG,3163706,nome
+5275,São Miguel do Anta,MG,3163805,nome
+5277,São Pedro da União,MG,3163904,nome
+5281,São Pedro do Suaçuí,MG,3164100,nome
+5279,São Pedro dos Ferros,MG,3164001,nome
+5283,São Romão,MG,3164209,nome
+5285,São Roque de Minas,MG,3164308,nome
+5287,São Sebastião da Bela Vista,MG,3164407,nome
+0726,São Sebastião da Vargem Alegre,MG,3164431,nome
+0728,São Sebastião do Anta,MG,3164472,nome
+5289,São Sebastião do Maranhão,MG,3164506,nome
+5291,São Sebastião do Oeste,MG,3164605,nome
+5293,São Sebastião do Paraíso,MG,3164704,nome
+5295,São Sebastião do Rio Preto,MG,3164803,nome
+5297,São Sebastião do Rio Verde,MG,3164902,nome
+5303,São Thomé das Letras,MG,3165206,similaridade (Fase I)
+5299,São Tiago,MG,3165008,nome
+5301,São Tomás de Aquino,MG,3165107,nome
+5305,São Vicente de Minas,MG,3165305,nome
+5307,Sapucaí-Mirim,MG,3165404,nome
+5309,Sardoá,MG,3165503,nome
+0730,Sarzedo,MG,3165537,nome
+0734,Sem-Peixe,MG,3165560,nome
+2689,Senador Amaral,MG,3165578,nome
+5311,Senador Cortes,MG,3165602,nome
+5313,Senador Firmino,MG,3165701,nome
+5315,Senador José Bento,MG,3165800,nome
+5317,Senador Modestino Gonçalves,MG,3165909,nome
+5319,Senhora de Oliveira,MG,3166006,nome
+5321,Senhora do Porto,MG,3166105,nome
+5323,Senhora dos Remédios,MG,3166204,nome
+5325,Sericita,MG,3166303,nome
+5327,Seritinga,MG,3166402,nome
+5329,Serra Azul de Minas,MG,3166501,nome
+5331,Serra da Saudade,MG,3166600,nome
+5335,Serra do Salitre,MG,3166808,nome
+5333,Serra dos Aimorés,MG,3166709,nome
+5337,Serrania,MG,3166907,nome
+0736,Serranópolis de Minas,MG,3166956,nome
+5339,Serranos,MG,3167004,nome
+5341,Serro,MG,3167103,nome
+5343,Sete Lagoas,MG,3167202,nome
+0732,Setubinha,MG,3165552,nome
+5345,Silveirânia,MG,3167301,nome
+5347,Silvianópolis,MG,3167400,nome
+5349,Simão Pereira,MG,3167509,nome
+5351,Simonésia,MG,3167608,nome
+5353,Sobrália,MG,3167707,nome
+5355,Soledade de Minas,MG,3167806,nome
+5357,Tabuleiro,MG,3167905,nome
+5359,Taiobeiras,MG,3168002,nome
+0738,Taparuba,MG,3168051,nome
+5361,Tapira,MG,3168101,nome
+5363,Tapiraí,MG,3168200,nome
+5365,Taquaraçu de Minas,MG,3168309,nome
+5367,Tarumirim,MG,3168408,nome
+5369,Teixeiras,MG,3168507,nome
+5371,Teófilo Otoni,MG,3168606,nome
+5373,Timóteo,MG,3168705,nome
+5375,Tiradentes,MG,3168804,nome
+5377,Tiros,MG,3168903,nome
+5379,Tocantins,MG,3169000,nome
+0740,Tocos do Moji,MG,3169059,nome
+5381,Toledo,MG,3169109,nome
+5383,Tombos,MG,3169208,nome
+5385,Três Corações,MG,3169307,nome
+4115,Três Marias,MG,3169356,nome
+5387,Três Pontas,MG,3169406,nome
+5389,Tumiritinga,MG,3169505,nome
+5391,Tupaciguara,MG,3169604,nome
+5393,Turmalina,MG,3169703,nome
+5395,Turvolândia,MG,3169802,nome
+5397,Ubá,MG,3169901,nome
+5399,Ubaí,MG,3170008,nome
+2671,Ubaporanga,MG,3170057,nome
+5401,Uberaba,MG,3170107,nome
+5403,Uberlândia,MG,3170206,nome
+5405,Umburatiba,MG,3170305,nome
+5407,Unaí,MG,3170404,nome
+0742,União de Minas,MG,3170438,nome
+0744,Uruana de Minas,MG,3170479,nome
+5409,Urucânia,MG,3170503,nome
+2699,Urucuia,MG,3170529,nome
+0746,Vargem Alegre,MG,3170578,nome
+5411,Vargem Bonita,MG,3170602,nome
+0748,Vargem Grande do Rio Pardo,MG,3170651,nome
+5413,Varginha,MG,3170701,nome
+0750,Varjão de Minas,MG,3170750,nome
+5415,Várzea da Palma,MG,3170800,nome
+5417,Varzelândia,MG,3170909,nome
+5419,Vazante,MG,3171006,nome
+0752,Verdelândia,MG,3171030,nome
+0754,Veredinha,MG,3171071,nome
+5423,Veríssimo,MG,3171105,nome
+0756,Vermelho Novo,MG,3171154,nome
+5425,Vespasiano,MG,3171204,nome
+5427,Viçosa,MG,3171303,nome
+5429,Vieiras,MG,3171402,nome
+5433,Virgem da Lapa,MG,3171600,nome
+5435,Virgínia,MG,3171709,nome
+5437,Virginópolis,MG,3171808,nome
+5439,Virgolândia,MG,3171907,nome
+5441,Visconde do Rio Branco,MG,3172004,nome
+5443,Volta Grande,MG,3172103,nome
+5421,Wenceslau Braz,MG,3172202,nome
+9003,Água Clara,MS,5000203,nome
+0141,Alcinópolis,MS,5000252,nome
+9011,Amambaí,MS,5000609,nome
+9013,Anastácio,MS,5000708,nome
+9015,Anaurilândia,MS,5000807,nome
+9169,Angélica,MS,5000856,nome
+9017,Antônio João,MS,5000906,nome
+9019,Aparecida do Taboado,MS,5001003,nome
+9021,Aquidauana,MS,5001102,nome
+9171,Aral Moreira,MS,5001243,nome
+9029,Bandeirantes,MS,5001508,nome
+9037,Bataguassu,MS,5001904,nome
+9039,Batayporã,MS,5002001,nome
+9041,Bela Vista,MS,5002100,nome
+9801,Bodoquena,MS,5002159,nome
+9043,Bonito,MS,5002209,nome
+9045,Brasilândia,MS,5002308,nome
+9055,Caarapó,MS,5002407,nome
+9049,Camapuã,MS,5002605,nome
+9051,Campo Grande,MS,5002704,nome
+9053,Caracol,MS,5002803,nome
+9057,Cassilândia,MS,5002902,nome
+9787,Chapadão do Sul,MS,5002951,nome
+9061,Corguinho,MS,5003108,nome
+9997,Coronel Sapucaia,MS,5003157,nome
+9063,Corumbá,MS,5003207,nome
+9803,Costa Rica,MS,5003256,nome
+9065,Coxim,MS,5003306,nome
+9175,Deodápolis,MS,5003454,nome
+9793,Dois Irmãos do Buriti,MS,5003488,nome
+9805,Douradina,MS,5003504,nome
+9073,Dourados,MS,5003702,nome
+9173,Eldorado,MS,5003751,nome
+9075,Fátima do Sul,MS,5003801,nome
+1178,Figueirão,MS,5003900,nome
+9079,Glória de Dourados,MS,5004007,nome
+9081,Guia Lopes da Laguna,MS,5004106,nome
+9085,Iguatemi,MS,5004304,nome
+9087,Inocência,MS,5004403,nome
+9089,Itaporã,MS,5004502,nome
+9807,Itaquiraí,MS,5004601,nome
+9093,Ivinhema,MS,5004700,nome
+0161,Japorã,MS,5004809,nome
+9097,Jaraguari,MS,5004908,nome
+9099,Jardim,MS,5005004,nome
+9101,Jateí,MS,5005103,nome
+9923,Juti,MS,5005152,nome
+9103,Ladário,MS,5005202,nome
+0163,Laguna Carapã,MS,5005251,nome
+9107,Maracaju,MS,5005400,nome
+9111,Miranda,MS,5005608,nome
+9179,Mundo Novo,MS,5005681,nome
+9113,Naviraí,MS,5005707,nome
+9115,Nioaque,MS,5005806,nome
+0143,Nova Alvorada do Sul,MS,5006002,nome
+9123,Nova Andradina,MS,5006200,nome
+0159,Novo Horizonte do Sul,MS,5006259,nome
+1196,Paraíso das Águas,MS,5006275,nome
+9125,Paranaíba,MS,5006309,nome
+9739,Paranhos,MS,5006358,nome
+9127,Pedro Gomes,MS,5006408,nome
+9131,Ponta Porã,MS,5006606,nome
+9137,Porto Murtinho,MS,5006903,nome
+9141,Ribas do Rio Pardo,MS,5007109,nome
+9143,Rio Brilhante,MS,5007208,nome
+9145,Rio Negro,MS,5007307,nome
+9147,Rio Verde de Mato Grosso,MS,5007406,nome
+9149,Rochedo,MS,5007505,nome
+9745,Santa Rita do Pardo,MS,5007554,nome
+9809,São Gabriel do Oeste,MS,5007695,nome
+9811,Selvíria,MS,5007802,nome
+9813,Sete Quedas,MS,5007703,nome
+9157,Sidrolândia,MS,5007901,nome
+9757,Sonora,MS,5007935,nome
+9815,Tacuru,MS,5007950,nome
+9817,Taquarussu,MS,5007976,nome
+9159,Terenos,MS,5008008,nome
+9165,Três Lagoas,MS,5008305,nome
+9187,Vicentina,MS,5008404,nome
+9001,Acorizal,MT,5100102,nome
+9191,Água Boa,MT,5100201,nome
+8987,Alta Floresta,MT,5100250,nome
+9005,Alto Araguaia,MT,5100300,nome
+0127,Alto Boa Vista,MT,5100359,nome
+9007,Alto Garças,MT,5100409,nome
+9009,Alto Paraguai,MT,5100508,nome
+9911,Alto Taquari,MT,5100607,nome
+9773,Apiacás,MT,5100805,nome
+9869,Araguaiana,MT,5101001,nome
+9023,Araguainha,MT,5101209,nome
+8989,Araputanga,MT,5101258,nome
+9025,Arenápolis,MT,5101308,nome
+9027,Aripuanã,MT,5101407,nome
+9031,Barão de Melgaço,MT,5101605,nome
+9033,Barra do Bugres,MT,5101704,nome
+9035,Barra do Garças,MT,5101803,nome
+1182,Boa Esperança do Norte,MT,5101837,nome
+1078,Bom Jesus do Araguaia,MT,5101852,nome
+9873,Brasnorte,MT,5101902,nome
+9047,Cáceres,MT,5102504,nome
+9863,Campinápolis,MT,5102603,nome
+9777,Campo Novo do Parecis,MT,5102637,nome
+9779,Campo Verde,MT,5102678,nome
+1032,Campos de Júlio,MT,5102686,nome
+0129,Canabrava do Norte,MT,5102694,nome
+9193,Canarana,MT,5102702,nome
+1034,Carlinda,MT,5102793,nome
+9783,Castanheira,MT,5102850,nome
+9059,Chapada dos Guimarães,MT,5103007,nome
+9789,Cláudia,MT,5103056,nome
+9865,Cocalinho,MT,5103106,nome
+8979,Colíder,MT,5103205,nome
+1080,Colniza,MT,5103254,nome
+9883,Comodoro,MT,5103304,nome
+0131,Confresa,MT,5103353,nome
+1082,Conquista D'Oeste,MT,5103361,nome
+0089,Cotriguaçu,MT,5103379,nome
+9067,Cuiabá,MT,5103403,nome
+1084,Curvelândia,MT,5103437,nome
+9833,Denise,MT,5103452,nome
+9069,Diamantino,MT,5103502,nome
+9071,Dom Aquino,MT,5103601,nome
+1036,Feliz Natal,MT,5103700,nome
+9881,Figueirópolis D'Oeste,MT,5103809,nome
+1038,Gaúcha do Norte,MT,5103858,nome
+9077,General Carneiro,MT,5103908,nome
+0135,Glória D'Oeste,MT,5103957,nome
+9887,Guarantã do Norte,MT,5104104,nome
+9083,Guiratinga,MT,5104203,nome
+9877,Indiavaí,MT,5104500,nome
+1184,Ipiranga do Norte,MT,5104526,nome
+1186,Itanhangá,MT,5104542,nome
+9901,Itaúba,MT,5104559,nome
+9091,Itiquira,MT,5104609,nome
+9095,Jaciara,MT,5104807,nome
+9861,Jangada,MT,5104906,nome
+8991,Jauru,MT,5105002,nome
+9819,Juara,MT,5105101,nome
+9831,Juína,MT,5105150,nome
+9921,Juruena,MT,5105176,nome
+9189,Juscimeira,MT,5105200,nome
+0137,Lambari D'Oeste,MT,5105234,nome
+9925,Lucas do Rio Verde,MT,5105259,nome
+9105,Luciára,MT,5105309,nome
+9899,Marcelândia,MT,5105580,nome
+9929,Matupá,MT,5105606,nome
+9177,Mirassol d'Oeste,MT,5105622,nome
+9117,Nobres,MT,5105903,nome
+9119,Nortelândia,MT,5106000,nome
+9121,Nossa Senhora do Livramento,MT,5106109,nome
+0117,Nova Bandeirantes,MT,5106158,nome
+8981,Nova Brasilândia,MT,5106208,nome
+9889,Nova Canaã do Norte,MT,5106216,nome
+0121,Nova Guarita,MT,5108808,nome
+1040,Nova Lacerda,MT,5106182,nome
+0103,Nova Marilândia,MT,5108857,nome
+0111,Nova Maringá,MT,5108907,nome
+0119,Nova Monte Verde,MT,5108956,nome
+9937,Nova Mutum,MT,5106224,nome
+1086,Nova Nazaré,MT,5106174,nome
+9893,Nova Olímpia,MT,5106232,nome
+1088,Nova Santa Helena,MT,5106190,nome
+1042,Nova Ubiratã,MT,5106240,nome
+9195,Nova Xavantina,MT,5106257,nome
+9903,Novo Horizonte do Norte,MT,5106273,nome
+1044,Novo Mundo,MT,5106265,nome
+1090,Novo Santo Antônio,MT,5106315,nome
+9867,Novo São Joaquim,MT,5106281,nome
+9885,Paranaíta,MT,5106299,nome
+8983,Paranatinga,MT,5106307,nome
+9181,Pedra Preta,MT,5106372,nome
+9891,Peixoto de Azevedo,MT,5106422,nome
+0091,Planalto da Serra,MT,5106455,nome
+9129,Poconé,MT,5106505,nome
+0095,Pontal do Araguaia,MT,5106653,nome
+9133,Ponte Branca,MT,5106703,nome
+8999,Pontes e Lacerda,MT,5106752,nome
+9895,Porto Alegre do Norte,MT,5106778,nome
+9135,Porto dos Gaúchos,MT,5106802,nome
+9875,Porto Esperidião,MT,5106828,nome
+0101,Porto Estrela,MT,5106851,nome
+9139,Poxoréo,MT,5107008,similaridade (Fase I)
+9871,Primavera do Leste,MT,5107040,nome
+0097,Querência,MT,5107065,nome
+9879,Reserva do Cabaçal,MT,5107156,nome
+9741,Ribeirão Cascalheira,MT,5107180,nome
+0099,Ribeirãozinho,MT,5107198,nome
+8995,Rio Branco,MT,5107206,nome
+1092,Rondolândia,MT,5107578,nome
+9151,Rondonópolis,MT,5107602,nome
+9153,Rosário Oeste,MT,5107701,nome
+8997,Salto do Céu,MT,5107750,nome
+0123,Santa Carmem,MT,5107248,nome
+1094,Santa Cruz do Xingu,MT,5107743,nome
+1096,Santa Rita do Trivelato,MT,5107768,nome
+9197,Santa Terezinha,MT,5107776,nome
+0115,Santo Afonso,MT,5107263,nome
+1098,Santo Antônio do Leste,MT,5107792,nome
+9155,Santo Antônio do Leverger,MT,5107800,similaridade (Fase I)
+9183,São Félix do Araguaia,MT,5107859,nome
+6087,São José do Povo,MT,5107297,nome
+9199,São José do Rio Claro,MT,5107305,nome
+0133,São José do Xingu,MT,5107354,nome
+8993,São José dos Quatro Marcos,MT,5107107,nome
+0093,São Pedro da Cipa,MT,5107404,nome
+1046,Sapezal,MT,5107875,nome
+1100,Serra Nova Dourada,MT,5107883,nome
+8985,Sinop,MT,5107909,nome
+9907,Sorriso,MT,5107925,nome
+0125,Tabaporã,MT,5107941,nome
+9185,Tangará da Serra,MT,5107958,nome
+9763,Tapurah,MT,5108006,nome
+9909,Terra Nova do Norte,MT,5108055,nome
+9161,Tesouro,MT,5108105,nome
+9163,Torixoréu,MT,5108204,nome
+1048,União do Sul,MT,5108303,nome
+1102,Vale de São Domingos,MT,5108352,nome
+9167,Várzea Grande,MT,5108402,nome
+9905,Vera,MT,5108501,nome
+9109,Vila Bela da Santíssima Trindade,MT,5105507,nome
+9897,Vila Rica,MT,5108600,nome
+0401,Abaetetuba,PA,1500107,nome
+0375,Abel Figueiredo,PA,1500131,nome
+0403,Acará,PA,1500206,nome
+0405,Afuá,PA,1500305,nome
+0383,Água Azul do Norte,PA,1500347,nome
+0407,Alenquer,PA,1500404,nome
+0409,Almeirim,PA,1500503,nome
+0411,Altamira,PA,1500602,nome
+0413,Anajás,PA,1500701,nome
+0415,Ananindeua,PA,1500800,nome
+0040,Anapu,PA,1500859,nome
+0417,Augusto Corrêa,PA,1500909,nome
+0389,Aurora do Pará,PA,1500958,nome
+0419,Aveiro,PA,1501006,nome
+0421,Bagre,PA,1501105,nome
+0423,Baião,PA,1501204,nome
+0042,Bannach,PA,1501253,nome
+0425,Barcarena,PA,1501303,nome
+0427,Belém,PA,1501402,nome
+0044,Belterra,PA,1501451,nome
+0429,Benevides,PA,1501501,nome
+0575,Bom Jesus do Tocantins,PA,1501576,nome
+0431,Bonito,PA,1501600,nome
+0433,Bragança,PA,1501709,nome
+0639,Brasil Novo,PA,1501725,nome
+0577,Brejo Grande do Araguaia,PA,1501758,nome
+0625,Breu Branco,PA,1501782,nome
+0435,Breves,PA,1501808,nome
+0437,Bujaru,PA,1501907,nome
+0439,Cachoeira do Arari,PA,1502004,nome
+0046,Cachoeira do Piriá,PA,1501956,nome
+0441,Cametá,PA,1502103,nome
+0048,Canaã dos Carajás,PA,1502152,nome
+0443,Capanema,PA,1502202,nome
+0445,Capitão Poço,PA,1502301,nome
+0447,Castanhal,PA,1502400,nome
+0449,Chaves,PA,1502509,nome
+0451,Colares,PA,1502608,nome
+0453,Conceição do Araguaia,PA,1502707,nome
+0579,Concórdia do Pará,PA,1502756,nome
+0385,Cumaru do Norte,PA,1502764,nome
+0581,Curionópolis,PA,1502772,nome
+0455,Curralinho,PA,1502806,nome
+0050,Curuá,PA,1502855,nome
+0457,Curuçá,PA,1502905,nome
+0583,Dom Eliseu,PA,1502939,nome
+0377,Eldorado dos Carajás,PA,1502954,similaridade (Fase I)
+0459,Faro,PA,1503002,nome
+0052,Floresta do Araguaia,PA,1503044,nome
+0585,Garrafão do Norte,PA,1503077,nome
+0627,Goianésia do Pará,PA,1503093,nome
+0461,Gurupá,PA,1503101,nome
+0463,Igarapé-Açu,PA,1503200,nome
+0465,Igarapé-Miri,PA,1503309,nome
+0467,Inhangapi,PA,1503408,nome
+0621,Ipixuna do Pará,PA,1503457,nome
+0469,Irituia,PA,1503507,nome
+0471,Itaituba,PA,1503606,nome
+0473,Itupiranga,PA,1503705,nome
+0631,Jacareacanga,PA,1503754,nome
+0475,Jacundá,PA,1503804,nome
+0477,Juruti,PA,1503903,nome
+0479,Limoeiro do Ajuru,PA,1504000,nome
+0587,Mãe do Rio,PA,1504059,nome
+0481,Magalhães Barata,PA,1504109,nome
+0483,Marabá,PA,1504208,nome
+0485,Maracanã,PA,1504307,nome
+0487,Marapanim,PA,1504406,nome
+0054,Marituba,PA,1504422,nome
+0589,Medicilândia,PA,1504455,nome
+0489,Melgaço,PA,1504505,nome
+0491,Mocajuba,PA,1504604,nome
+0493,Moju,PA,1504703,nome
+1190,Mojuí dos Campos,PA,1504752,nome
+0495,Monte Alegre,PA,1504802,nome
+0497,Muaná,PA,1504901,nome
+0391,Nova Esperança do Piriá,PA,1504950,nome
+0056,Nova Ipixuna,PA,1504976,nome
+0499,Nova Timboteua,PA,1505007,nome
+0633,Novo Progresso,PA,1505031,nome
+0629,Novo Repartimento,PA,1505064,nome
+0501,Óbidos,PA,1505106,nome
+0503,Oeiras do Pará,PA,1505205,nome
+0505,Oriximiná,PA,1505304,nome
+0507,Ourém,PA,1505403,nome
+0591,Ourilândia do Norte,PA,1505437,nome
+0593,Pacajá,PA,1505486,nome
+0379,Palestina do Pará,PA,1505494,nome
+0509,Paragominas,PA,1505502,nome
+0595,Parauapebas,PA,1505536,nome
+0387,Pau D'Arco,PA,1505551,nome
+0511,Peixe-Boi,PA,1505601,nome
+0058,Piçarra,PA,1505635,nome
+0060,Placas,PA,1505650,nome
+0513,Ponta de Pedras,PA,1505700,nome
+0515,Portel,PA,1505809,nome
+0517,Porto de Moz,PA,1505908,nome
+0519,Prainha,PA,1506005,nome
+0521,Primavera,PA,1506104,nome
+0062,Quatipuru,PA,1506112,nome
+0567,Redenção,PA,1506138,nome
+0569,Rio Maria,PA,1506161,nome
+0573,Rondon do Pará,PA,1506187,nome
+0597,Rurópolis,PA,1506195,nome
+0523,Salinópolis,PA,1506203,nome
+0525,Salvaterra,PA,1506302,nome
+0369,Santa Bárbara do Pará,PA,1506351,nome
+0527,Santa Cruz do Arari,PA,1506401,nome
+0529,Santa Isabel do Pará,PA,1506500,similaridade (Fase I)
+0371,Santa Luzia do Pará,PA,1506559,nome
+0599,Santa Maria das Barreiras,PA,1506583,nome
+0531,Santa Maria do Pará,PA,1506609,nome
+0533,Santana do Araguaia,PA,1506708,nome
+0535,Santarém,PA,1506807,nome
+0537,Santarém Novo,PA,1506906,nome
+0539,Santo Antônio do Tauá,PA,1507003,nome
+0541,São Caetano de Odivelas,PA,1507102,nome
+0381,São Domingos do Araguaia,PA,1507151,nome
+0543,São Domingos do Capim,PA,1507201,nome
+0545,São Félix do Xingu,PA,1507300,nome
+0547,São Francisco do Pará,PA,1507409,nome
+0619,São Geraldo do Araguaia,PA,1507458,nome
+0064,São João da Ponta,PA,1507466,nome
+0393,São João de Pirabas,PA,1507474,nome
+0549,São João do Araguaia,PA,1507508,nome
+0551,São Miguel do Guamá,PA,1507607,nome
+0553,São Sebastião da Boa Vista,PA,1507706,nome
+0066,Sapucaia,PA,1507755,nome
+0555,Senador José Porfírio,PA,1507805,nome
+0557,Soure,PA,1507904,nome
+0395,Tailândia,PA,1507953,nome
+0373,Terra Alta,PA,1507961,nome
+0637,Terra Santa,PA,1507979,nome
+0559,Tomé-Açu,PA,1508001,nome
+0068,Tracuateua,PA,1508035,nome
+0635,Trairão,PA,1508050,nome
+0397,Tucumã,PA,1508084,nome
+0561,Tucuruí,PA,1508100,nome
+0623,Ulianópolis,PA,1508126,nome
+0399,Uruará,PA,1508159,nome
+0563,Vigia,PA,1508209,nome
+0565,Viseu,PA,1508308,nome
+0641,Vitória do Xingu,PA,1508357,nome
+0571,Xinguara,PA,1508407,nome
+1901,Água Branca,PB,2500106,nome
+1903,Aguiar,PB,2500205,nome
+1905,Alagoa Grande,PB,2500304,nome
+1907,Alagoa Nova,PB,2500403,nome
+1909,Alagoinha,PB,2500502,nome
+0440,Alcantil,PB,2500536,nome
+0442,Algodão de Jandaíra,PB,2500577,nome
+1911,Alhandra,PB,2500601,nome
+0444,Amparo,PB,2500734,nome
+0446,Aparecida,PB,2500775,nome
+1915,Araçagi,PB,2500809,nome
+1917,Arara,PB,2500908,nome
+1919,Araruna,PB,2501005,nome
+1921,Areia,PB,2501104,nome
+0448,Areia de Baraúnas,PB,2501153,nome
+1923,Areial,PB,2501203,nome
+1925,Aroeiras,PB,2501302,nome
+0450,Assunção,PB,2501351,nome
+1929,Baía da Traição,PB,2501401,nome
+1931,Bananeiras,PB,2501500,nome
+0452,Baraúna,PB,2501534,nome
+1933,Barra de Santa Rosa,PB,2501609,nome
+0454,Barra de Santana,PB,2501575,nome
+1935,Barra de São Miguel,PB,2501708,nome
+1937,Bayeux,PB,2501807,nome
+1939,Belém,PB,2501906,nome
+1941,Belém do Brejo do Cruz,PB,2502003,nome
+0456,Bernardino Batista,PB,2502052,nome
+1943,Boa Ventura,PB,2502102,nome
+0458,Boa Vista,PB,2502151,nome
+1945,Bom Jesus,PB,2502201,nome
+1947,Bom Sucesso,PB,2502300,nome
+1949,Bonito de Santa Fé,PB,2502409,nome
+1951,Boqueirão,PB,2502508,nome
+1955,Borborema,PB,2502706,nome
+1957,Brejo do Cruz,PB,2502805,nome
+1959,Brejo dos Santos,PB,2502904,nome
+1961,Caaporã,PB,2503001,nome
+1963,Cabaceiras,PB,2503100,nome
+1965,Cabedelo,PB,2503209,nome
+1967,Cachoeira dos Índios,PB,2503308,nome
+1969,Cacimba de Areia,PB,2503407,nome
+1971,Cacimba de Dentro,PB,2503506,nome
+0460,Cacimbas,PB,2503555,nome
+1973,Caiçara,PB,2503605,nome
+1975,Cajazeiras,PB,2503704,nome
+0462,Cajazeirinhas,PB,2503753,nome
+1977,Caldas Brandão,PB,2503803,nome
+1979,Camalaú,PB,2503902,nome
+1981,Campina Grande,PB,2504009,nome
+0464,Capim,PB,2504033,nome
+0466,Caraúbas,PB,2504074,nome
+1983,Carrapateira,PB,2504108,nome
+0468,Casserengue,PB,2504157,nome
+1985,Catingueira,PB,2504207,nome
+1987,Catolé do Rocha,PB,2504306,nome
+0470,Caturité,PB,2504355,nome
+1989,Conceição,PB,2504405,nome
+1991,Condado,PB,2504504,nome
+1993,Conde,PB,2504603,nome
+1995,Congo,PB,2504702,nome
+1997,Coremas,PB,2504801,nome
+0472,Coxixola,PB,2504850,nome
+1999,Cruz do Espírito Santo,PB,2504900,nome
+2001,Cubati,PB,2505006,nome
+2003,Cuité,PB,2505105,nome
+0474,Cuité de Mamanguape,PB,2505238,nome
+2005,Cuitegi,PB,2505204,nome
+0476,Curral de Cima,PB,2505279,nome
+2007,Curral Velho,PB,2505303,nome
+0478,Damião,PB,2505352,nome
+2009,Desterro,PB,2505402,nome
+2013,Diamante,PB,2505600,nome
+2015,Dona Inês,PB,2505709,nome
+2017,Duas Estradas,PB,2505808,nome
+2019,Emas,PB,2505907,nome
+2021,Esperança,PB,2506004,nome
+2023,Fagundes,PB,2506103,nome
+2025,Frei Martinho,PB,2506202,nome
+0480,Gado Bravo,PB,2506251,nome
+2027,Guarabira,PB,2506301,nome
+2029,Gurinhém,PB,2506400,nome
+2031,Gurjão,PB,2506509,nome
+2033,Ibiara,PB,2506608,nome
+1953,Igaracy,PB,2502607,nome
+2035,Imaculada,PB,2506707,nome
+2037,Ingá,PB,2506806,nome
+2039,Itabaiana,PB,2506905,nome
+2041,Itaporanga,PB,2507002,nome
+2043,Itapororoca,PB,2507101,nome
+2045,Itatuba,PB,2507200,nome
+2047,Jacaraú,PB,2507309,nome
+2049,Jericó,PB,2507408,nome
+2051,João Pessoa,PB,2507507,nome
+2053,Juarez Távora,PB,2507606,nome
+2055,Juazeirinho,PB,2507705,nome
+2057,Junco do Seridó,PB,2507804,nome
+2059,Juripiranga,PB,2507903,nome
+2061,Juru,PB,2508000,nome
+2063,Lagoa,PB,2508109,nome
+2065,Lagoa de Dentro,PB,2508208,nome
+2067,Lagoa Seca,PB,2508307,nome
+2069,Lastro,PB,2508406,nome
+2071,Livramento,PB,2508505,nome
+0482,Logradouro,PB,2508554,nome
+2073,Lucena,PB,2508604,nome
+2075,Mãe d'Água,PB,2508703,nome
+2077,Malta,PB,2508802,nome
+2079,Mamanguape,PB,2508901,nome
+2081,Manaíra,PB,2509008,nome
+0484,Marcação,PB,2509057,nome
+2083,Mari,PB,2509107,nome
+0486,Marizópolis,PB,2509156,nome
+2085,Massaranduba,PB,2509206,nome
+2087,Mataraca,PB,2509305,nome
+0488,Matinhas,PB,2509339,nome
+0490,Mato Grosso,PB,2509370,nome
+0492,Maturéia,PB,2509396,nome
+2089,Mogeiro,PB,2509404,nome
+2091,Montadas,PB,2509503,nome
+2093,Monte Horebe,PB,2509602,nome
+2095,Monteiro,PB,2509701,nome
+2097,Mulungu,PB,2509800,nome
+2099,Natuba,PB,2509909,nome
+2101,Nazarezinho,PB,2510006,nome
+2103,Nova Floresta,PB,2510105,nome
+2105,Nova Olinda,PB,2510204,nome
+2107,Nova Palmeira,PB,2510303,nome
+2109,Olho d'Água,PB,2510402,nome
+2111,Olivedos,PB,2510501,nome
+2113,Ouro Velho,PB,2510600,nome
+0494,Parari,PB,2510659,nome
+2115,Passagem,PB,2510709,nome
+2117,Patos,PB,2510808,nome
+2119,Paulista,PB,2510907,nome
+2121,Pedra Branca,PB,2511004,nome
+2123,Pedra Lavrada,PB,2511103,nome
+2125,Pedras de Fogo,PB,2511202,nome
+0500,Pedro Régis,PB,2512721,nome
+2127,Piancó,PB,2511301,nome
+2129,Picuí,PB,2511400,nome
+2131,Pilar,PB,2511509,nome
+2133,Pilões,PB,2511608,nome
+2135,Pilõezinhos,PB,2511707,nome
+2137,Pirpirituba,PB,2511806,nome
+2139,Pitimbu,PB,2511905,nome
+2141,Pocinhos,PB,2512002,nome
+0496,Poço Dantas,PB,2512036,nome
+0498,Poço de José de Moura,PB,2512077,nome
+2143,Pombal,PB,2512101,nome
+2145,Prata,PB,2512200,nome
+2147,Princesa Isabel,PB,2512309,nome
+2149,Puxinanã,PB,2512408,nome
+2151,Queimadas,PB,2512507,nome
+2153,Quixabá,PB,2512606,nome
+2155,Remígio,PB,2512705,nome
+0502,Riachão,PB,2512747,nome
+0504,Riachão do Bacamarte,PB,2512754,nome
+0506,Riachão do Poço,PB,2512762,nome
+0508,Riacho de Santo Antônio,PB,2512788,nome
+2157,Riacho dos Cavalos,PB,2512804,nome
+2159,Rio Tinto,PB,2512903,nome
+2161,Salgadinho,PB,2513000,nome
+2163,Salgado de São Félix,PB,2513109,nome
+0510,Santa Cecília,PB,2513158,nome
+2165,Santa Cruz,PB,2513208,nome
+2167,Santa Helena,PB,2513307,nome
+0512,Santa Inês,PB,2513356,nome
+2169,Santa Luzia,PB,2513406,nome
+2175,Santa Rita,PB,2513703,nome
+2177,Santa Teresinha,PB,2513802,nome
+2171,Santana de Mangueira,PB,2513505,nome
+2173,Santana dos Garrotes,PB,2513604,nome
+0514,Joca Claudino,PB,2513653,nome
+0516,Santo André,PB,2513851,nome
+2179,São Bento,PB,2513901,nome
+0518,São Bentinho,PB,2513927,nome
+0522,São Domingos de Pombal,PB,2513968,nome antigo ou grafia (Fase II)
+0520,São Domingos do Cariri,PB,2513943,nome
+0524,São Francisco,PB,2513984,nome
+2181,São João do Cariri,PB,2514008,nome
+1913,São João do Rio do Peixe,PB,2500700,nome
+2183,São João do Tigre,PB,2514107,nome
+2185,São José da Lagoa Tapada,PB,2514206,nome
+2187,São José de Caiana,PB,2514305,nome
+2189,São José de Espinharas,PB,2514404,nome
+2191,São José de Piranhas,PB,2514503,nome
+0528,São José de Princesa,PB,2514552,nome
+2193,São José do Bonfim,PB,2514602,nome
+0530,São José do Brejo do Cruz,PB,2514651,nome
+2195,São José do Sabugi,PB,2514701,nome
+2197,São José dos Cordeiros,PB,2514800,nome
+0526,São José dos Ramos,PB,2514453,nome
+2199,São Mamede,PB,2514909,nome
+2201,São Miguel de Taipu,PB,2515005,nome
+2203,São Sebastião de Lagoa de Roça,PB,2515104,nome
+2205,São Sebastião do Umbuzeiro,PB,2515203,nome
+2207,Sapé,PB,2515302,nome
+2209,Seridó,PB,2515401,nome antigo ou grafia (Fase II)
+2211,Serra Branca,PB,2515500,nome
+2213,Serra da Raiz,PB,2515609,nome
+2215,Serra Grande,PB,2515708,nome
+2217,Serra Redonda,PB,2515807,nome
+2219,Serraria,PB,2515906,nome
+0532,Sertãozinho,PB,2515930,nome
+0534,Sobrado,PB,2515971,nome
+2221,Solânea,PB,2516003,nome
+2223,Soledade,PB,2516102,nome
+0536,Sossêgo,PB,2516151,nome
+2225,Sousa,PB,2516201,nome
+2227,Sumé,PB,2516300,nome
+2229,Tacima,PB,2516409,nome
+2231,Taperoá,PB,2516508,nome
+2233,Tavares,PB,2516607,nome
+2235,Teixeira,PB,2516706,nome
+0538,Tenório,PB,2516755,nome
+2237,Triunfo,PB,2516805,nome
+2239,Uiraúna,PB,2516904,nome
+2241,Umbuzeiro,PB,2517001,nome
+2243,Várzea,PB,2517100,nome
+0540,Vieirópolis,PB,2517209,nome
+2011,Vista Serrana,PB,2505501,nome
+0542,Zabelê,PB,2517407,nome
+2631,Abreu e Lima,PE,2600054,nome
+2301,Afogados da Ingazeira,PE,2600104,nome
+2303,Afrânio,PE,2600203,nome
+2305,Agrestina,PE,2600302,nome
+2307,Água Preta,PE,2600401,nome
+2309,Águas Belas,PE,2600500,nome
+2311,Alagoinha,PE,2600609,nome
+2313,Aliança,PE,2600708,nome
+2315,Altinho,PE,2600807,nome
+2317,Amaraji,PE,2600906,nome
+2319,Angelim,PE,2601003,nome
+0544,Araçoiaba,PE,2601052,nome
+2321,Araripina,PE,2601102,nome
+2323,Arcoverde,PE,2601201,nome
+2325,Barra de Guabiraba,PE,2601300,nome
+2327,Barreiros,PE,2601409,nome
+2329,Belém de Maria,PE,2601508,nome
+2331,Belém de São Francisco,PE,2601607,similaridade (Fase I)
+2333,Belo Jardim,PE,2601706,nome
+2335,Betânia,PE,2601805,nome
+2337,Bezerros,PE,2601904,nome
+2339,Bodocó,PE,2602001,nome
+2341,Bom Conselho,PE,2602100,nome
+2343,Bom Jardim,PE,2602209,nome
+2345,Bonito,PE,2602308,nome
+2347,Brejão,PE,2602407,nome
+2349,Brejinho,PE,2602506,nome
+2351,Brejo da Madre de Deus,PE,2602605,nome
+2353,Buenos Aires,PE,2602704,nome
+2355,Buíque,PE,2602803,nome
+2357,Cabo de Santo Agostinho,PE,2602902,nome
+2359,Cabrobó,PE,2603009,nome
+2361,Cachoeirinha,PE,2603108,nome
+2363,Caetés,PE,2603207,nome
+2365,Calçado,PE,2603306,nome
+2367,Calumbi,PE,2603405,nome
+2629,Camaragibe,PE,2603454,nome
+2369,Camocim de São Félix,PE,2603504,nome
+2371,Camutanga,PE,2603603,nome
+2373,Canhotinho,PE,2603702,nome
+2375,Capoeiras,PE,2603801,nome
+2377,Carnaíba,PE,2603900,nome
+2635,Carnaubeira da Penha,PE,2603926,nome
+2379,Carpina,PE,2604007,nome
+2381,Caruaru,PE,2604106,nome
+0546,Casinhas,PE,2604155,nome
+2383,Catende,PE,2604205,nome
+2385,Cedro,PE,2604304,nome
+2387,Chã de Alegria,PE,2604403,nome
+2389,Chã Grande,PE,2604502,nome
+2391,Condado,PE,2604601,nome
+2393,Correntes,PE,2604700,nome
+2395,Cortês,PE,2604809,nome
+2397,Cumaru,PE,2604908,nome
+2399,Cupira,PE,2605004,nome
+2401,Custódia,PE,2605103,nome
+2299,Dormentes,PE,2605152,nome
+2403,Escada,PE,2605202,nome
+2405,Exu,PE,2605301,nome
+2407,Feira Nova,PE,2605400,nome
+2409,Ferreiros,PE,2605509,nome
+2411,Flores,PE,2605608,nome
+2413,Floresta,PE,2605707,nome
+2415,Frei Miguelinho,PE,2605806,nome
+2417,Gameleira,PE,2605905,nome
+2419,Garanhuns,PE,2606002,nome
+2421,Glória do Goitá,PE,2606101,nome
+2423,Goiana,PE,2606200,nome
+2425,Granito,PE,2606309,nome
+2427,Gravatá,PE,2606408,nome
+2429,Iati,PE,2606507,nome
+2431,Ibimirim,PE,2606606,nome
+2433,Ibirajuba,PE,2606705,nome
+2435,Igarassu,PE,2606804,nome
+2437,Iguaraci,PE,2606903,similaridade (Fase I)
+2439,Inajá,PE,2607000,nome
+2441,Ingazeira,PE,2607109,nome
+2443,Ipojuca,PE,2607208,nome
+2445,Ipubi,PE,2607307,nome
+2447,Itacuruba,PE,2607406,nome
+2449,Itaíba,PE,2607505,nome
+2451,Ilha de Itamaracá,PE,2607604,nome
+2597,Itambé,PE,2607653,nome
+2453,Itapetim,PE,2607703,nome
+2633,Itapissuma,PE,2607752,nome
+2455,Itaquitinga,PE,2607802,nome
+2457,Jaboatão dos Guararapes,PE,2607901,nome
+0548,Jaqueira,PE,2607950,nome
+2459,Jataúba,PE,2608008,nome
+0550,Jatobá,PE,2608057,nome
+2461,João Alfredo,PE,2608107,nome
+2463,Joaquim Nabuco,PE,2608206,nome
+2295,Jucati,PE,2608255,nome
+2465,Jupi,PE,2608305,nome
+2467,Jurema,PE,2608404,nome
+2289,Lagoa do Carro,PE,2608453,nome
+2469,Lagoa do Itaenga,PE,2608503,similaridade (Fase I)
+2471,Lagoa do Ouro,PE,2608602,nome
+2473,Lagoa dos Gatos,PE,2608701,nome
+0552,Lagoa Grande,PE,2608750,nome
+2475,Lajedo,PE,2608800,nome
+2477,Limoeiro,PE,2608909,nome
+2479,Macaparana,PE,2609006,nome
+2481,Machados,PE,2609105,nome
+0554,Manari,PE,2609154,nome
+2483,Maraial,PE,2609204,nome
+2485,Mirandiba,PE,2609303,nome
+2585,Moreilândia,PE,2614303,nome
+2487,Moreno,PE,2609402,nome
+2489,Nazaré da Mata,PE,2609501,nome
+2491,Olinda,PE,2609600,nome
+2493,Orobó,PE,2609709,nome
+2495,Orocó,PE,2609808,nome
+2497,Ouricuri,PE,2609907,nome
+2499,Palmares,PE,2610004,nome
+2501,Palmeirina,PE,2610103,nome
+2503,Panelas,PE,2610202,nome
+2505,Paranatama,PE,2610301,nome
+2507,Parnamirim,PE,2610400,nome
+2509,Passira,PE,2610509,nome
+2511,Paudalho,PE,2610608,nome
+2513,Paulista,PE,2610707,nome
+2515,Pedra,PE,2610806,nome
+2517,Pesqueira,PE,2610905,nome
+2519,Petrolândia,PE,2611002,nome
+2521,Petrolina,PE,2611101,nome
+2523,Poção,PE,2611200,nome
+2525,Pombos,PE,2611309,nome
+2527,Primavera,PE,2611408,nome
+2529,Quipapá,PE,2611507,nome
+2637,Quixaba,PE,2611533,nome
+2531,Recife,PE,2611606,nome
+2533,Riacho das Almas,PE,2611705,nome
+2535,Ribeirão,PE,2611804,nome
+2537,Rio Formoso,PE,2611903,nome
+2539,Sairé,PE,2612000,nome
+2541,Salgadinho,PE,2612109,nome
+2543,Salgueiro,PE,2612208,nome
+2545,Saloá,PE,2612307,nome
+2547,Sanharó,PE,2612406,nome
+2297,Santa Cruz,PE,2612455,nome
+2639,Santa Cruz da Baixa Verde,PE,2612471,nome
+2549,Santa Cruz do Capibaribe,PE,2612505,nome
+0556,Santa Filomena,PE,2612554,nome
+2551,Santa Maria da Boa Vista,PE,2612604,nome
+2553,Santa Maria do Cambucá,PE,2612703,nome
+2555,Santa Terezinha,PE,2612802,nome
+2557,São Benedito do Sul,PE,2612901,nome
+2559,São Bento do Una,PE,2613008,nome
+2561,São Caitano,PE,2613107,nome
+2563,São João,PE,2613206,nome
+2565,São Joaquim do Monte,PE,2613305,nome
+2567,São José da Coroa Grande,PE,2613404,nome
+2569,São José do Belmonte,PE,2613503,nome
+2571,São José do Egito,PE,2613602,nome
+2573,São Lourenço da Mata,PE,2613701,nome
+2575,São Vicente Ferrer,PE,2613800,nome
+2577,Serra Talhada,PE,2613909,nome
+2579,Serrita,PE,2614006,nome
+2581,Sertânia,PE,2614105,nome
+2583,Sirinhaém,PE,2614204,nome
+2587,Solidão,PE,2614402,nome
+2589,Surubim,PE,2614501,nome
+2591,Tabira,PE,2614600,nome
+2593,Tacaimbó,PE,2614709,nome
+2595,Tacaratu,PE,2614808,nome
+0558,Tamandaré,PE,2614857,nome
+2599,Taquaritinga do Norte,PE,2615003,nome
+2601,Terezinha,PE,2615102,nome
+2603,Terra Nova,PE,2615201,nome
+2605,Timbaúba,PE,2615300,nome
+2607,Toritama,PE,2615409,nome
+2609,Tracunhaém,PE,2615508,nome
+2611,Trindade,PE,2615607,nome
+2613,Triunfo,PE,2615706,nome
+2615,Tupanatinga,PE,2615805,nome
+2617,Tuparetama,PE,2615904,nome
+2619,Venturosa,PE,2616001,nome
+2621,Verdejante,PE,2616100,nome
+2291,Vertente do Lério,PE,2616183,nome
+2623,Vertentes,PE,2616209,nome
+2625,Vicência,PE,2616308,nome
+2627,Vitória de Santo Antão,PE,2616407,nome
+2293,Xexéu,PE,2616506,nome
+0266,Acauã,PI,2200053,nome
+1001,Agricolândia,PI,2200103,nome
+1003,Água Branca,PI,2200202,nome
+9767,Alagoinha do Piauí,PI,2200251,nome
+2269,Alegrete do Piauí,PI,2200277,nome
+1005,Alto Longá,PI,2200301,nome
+1007,Altos,PI,2200400,nome
+0268,Alvorada do Gurguéia,PI,2200459,nome
+1009,Amarante,PI,2200509,nome
+1011,Angical do Piauí,PI,2200608,nome
+1013,Anísio de Abreu,PI,2200707,nome
+1015,Antônio Almeida,PI,2200806,nome
+1017,Aroazes,PI,2200905,nome
+1188,Aroeiras do Itaim,PI,2200954,nome
+1019,Arraial,PI,2201002,nome
+0270,Assunção do Piauí,PI,2201051,nome
+1021,Avelino Lopes,PI,2201101,nome
+2245,Baixa Grande do Ribeiro,PI,2201150,nome
+0272,Barra D'Alcântara,PI,2201176,nome
+1023,Barras,PI,2201200,nome
+1025,Barreiras do Piauí,PI,2201309,nome
+1027,Barro Duro,PI,2201408,nome
+1029,Batalha,PI,2201507,nome
+0274,Bela Vista do Piauí,PI,2201556,nome
+0276,Belém do Piauí,PI,2201572,nome
+1031,Beneditinos,PI,2201606,nome
+1033,Bertolínia,PI,2201705,nome
+0278,Betânia do Piauí,PI,2201739,nome
+0280,Boa Hora,PI,2201770,nome
+1035,Bocaina,PI,2201804,nome
+1037,Bom Jesus,PI,2201903,nome
+2287,Bom Princípio do Piauí,PI,2201919,nome
+2251,Bonfim do Piauí,PI,2201929,nome
+0282,Boqueirão do Piauí,PI,2201945,nome
+2283,Brasileira,PI,2201960,nome
+0284,Brejo do Piauí,PI,2201988,nome
+1039,Buriti dos Lopes,PI,2202000,nome
+1297,Buriti dos Montes,PI,2202026,nome
+1299,Cabeceiras do Piauí,PI,2202059,nome
+0286,Cajazeiras do Piauí,PI,2202075,nome
+0288,Cajueiro da Praia,PI,2202083,nome
+2271,Caldeirão Grande do Piauí,PI,2202091,nome
+1041,Campinas do Piauí,PI,2202109,nome
+0290,Campo Alegre do Fidalgo,PI,2202117,nome
+0292,Campo Grande do Piauí,PI,2202133,nome
+0294,Campo Largo do Piauí,PI,2202174,nome
+1043,Campo Maior,PI,2202208,nome
+2247,Canavieira,PI,2202251,nome
+1045,Canto do Buriti,PI,2202307,nome
+1047,Capitão de Campos,PI,2202406,nome
+0296,Capitão Gervásio Oliveira,PI,2202455,nome
+1049,Caracol,PI,2202505,nome
+0298,Caraúbas do Piauí,PI,2202539,nome
+0300,Caridade do Piauí,PI,2202554,nome
+1051,Castelo do Piauí,PI,2202604,nome
+0302,Caxingó,PI,2202653,nome
+1053,Cocal,PI,2202703,nome
+0304,Cocal de Telha,PI,2202711,nome
+0306,Cocal dos Alves,PI,2202729,nome
+0995,Coivaras,PI,2202737,nome
+2249,Colônia do Gurguéia,PI,2202752,nome
+2253,Colônia do Piauí,PI,2202778,nome
+1055,Conceição do Canindé,PI,2202802,nome
+2255,Coronel José Dias,PI,2202851,nome
+1057,Corrente,PI,2202901,nome
+1059,Cristalândia do Piauí,PI,2203008,nome
+1061,Cristino Castro,PI,2203107,nome
+1063,Curimatá,PI,2203206,nome
+0308,Currais,PI,2203230,nome
+0312,Curral Novo do Piauí,PI,2203271,nome
+0310,Curralinhos,PI,2203255,nome
+1065,Demerval Lobão,PI,2203305,nome
+1229,Dirceu Arcoverde,PI,2203354,nome
+1067,Dom Expedito Lopes,PI,2203404,nome
+1289,Dom Inocêncio,PI,2203453,nome
+1141,Domingos Mourão,PI,2203420,nome
+1069,Elesbão Veloso,PI,2203503,nome
+1071,Eliseu Martins,PI,2203602,nome
+1073,Esperantina,PI,2203701,nome
+2257,Fartura do Piauí,PI,2203750,nome
+1075,Flores do Piauí,PI,2203800,nome
+0314,Floresta do Piauí,PI,2203859,nome
+1077,Floriano,PI,2203909,nome
+1079,Francinópolis,PI,2204006,nome
+1081,Francisco Ayres,PI,2204105,nome
+0316,Francisco Macedo,PI,2204154,nome
+1083,Francisco Santos,PI,2204204,nome
+1085,Fronteiras,PI,2204303,nome
+0318,Geminiano,PI,2204352,nome
+1087,Gilbués,PI,2204402,nome
+1089,Guadalupe,PI,2204501,nome
+0320,Guaribas,PI,2204550,nome
+1091,Hugo Napoleão,PI,2204600,nome
+0322,Ilha Grande,PI,2204659,nome
+1093,Inhuma,PI,2204709,nome
+1095,Ipiranga do Piauí,PI,2204808,nome
+1097,Isaías Coelho,PI,2204907,nome
+1099,Itainópolis,PI,2205003,nome
+1101,Itaueira,PI,2205102,nome
+2273,Jacobina do Piauí,PI,2205151,nome
+1103,Jaicós,PI,2205201,nome
+0997,Jardim do Mulato,PI,2205250,nome
+0324,Jatobá do Piauí,PI,2205276,nome
+1105,Jerumenha,PI,2205300,nome
+0326,João Costa,PI,2205359,nome
+1107,Joaquim Pires,PI,2205409,nome
+0328,Joca Marques,PI,2205458,nome
+1109,José de Freitas,PI,2205508,nome
+0330,Juazeiro do Piauí,PI,2205516,nome
+0332,Júlio Borges,PI,2205524,nome
+0334,Jurema,PI,2205532,nome
+0999,Lagoa Alegre,PI,2205557,nome
+0338,Lagoa de São Francisco,PI,2205573,nome
+2259,Lagoa do Barro do Piauí,PI,2205565,nome
+0340,Lagoa do Piauí,PI,2205581,nome
+0342,Lagoa do Sítio,PI,2205599,nome
+0336,Lagoinha do Piauí,PI,2205540,nome
+1111,Landri Sales,PI,2205607,nome
+1113,Luís Correia,PI,2205706,nome
+1115,Luzilândia,PI,2205805,nome
+0344,Madeiro,PI,2205854,nome
+1117,Manoel Emídio,PI,2205904,nome
+2275,Marcolândia,PI,2205953,nome
+1119,Marcos Parente,PI,2206001,nome
+0346,Massapê do Piauí,PI,2206050,nome
+1121,Matias Olímpio,PI,2206100,nome
+1123,Miguel Alves,PI,2206209,nome
+1125,Miguel Leão,PI,2206308,nome
+0348,Milton Brandão,PI,2206357,nome
+1127,Monsenhor Gil,PI,2206407,nome
+1129,Monsenhor Hipólito,PI,2206506,nome
+1131,Monte Alegre do Piauí,PI,2206605,nome
+0350,Morro Cabeça no Tempo,PI,2206654,nome
+0352,Morro do Chapéu do Piauí,PI,2206670,nome
+0354,Murici dos Portelas,PI,2206696,nome
+1133,Nazaré do Piauí,PI,2206704,nome
+1180,Nazária,PI,2206720,nome
+0356,Nossa Senhora de Nazaré,PI,2206753,nome
+1135,Nossa Senhora dos Remédios,PI,2206803,nome
+0370,Nova Santa Rita,PI,2207959,nome
+1137,Novo Oriente do Piauí,PI,2206902,nome
+0358,Novo Santo Antônio,PI,2206951,nome
+1139,Oeiras,PI,2207009,nome
+0360,Olho D'Água do Piauí,PI,2207108,nome
+1143,Padre Marcos,PI,2207207,nome
+1145,Paes Landim,PI,2207306,nome
+0362,Pajeú do Piauí,PI,2207355,nome
+1147,Palmeira do Piauí,PI,2207405,nome
+1149,Palmeirais,PI,2207504,nome
+0364,Paquetá,PI,2207553,nome
+1151,Parnaguá,PI,2207603,nome
+1153,Parnaíba,PI,2207702,nome
+1293,Passagem Franca do Piauí,PI,2207751,nome
+2277,Patos do Piauí,PI,2207777,nome
+1104,Pau D'Arco do Piauí,PI,2207793,nome
+1155,Paulistana,PI,2207801,nome
+0366,Pavussu,PI,2207850,nome
+1157,Pedro II,PI,2207900,nome
+0368,Pedro Laurentino,PI,2207934,nome
+1159,Picos,PI,2208007,nome
+1161,Pimenteiras,PI,2208106,nome
+1163,Pio IX,PI,2208205,nome
+1165,Piracuruca,PI,2208304,nome
+1167,Piripiri,PI,2208403,nome
+1169,Porto,PI,2208502,nome
+0372,Porto Alegre do Piauí,PI,2208551,nome
+1171,Prata do Piauí,PI,2208601,nome
+2279,Queimada Nova,PI,2208650,nome
+1173,Redenção do Gurguéia,PI,2208700,nome
+1175,Regeneração,PI,2208809,nome
+0374,Riacho Frio,PI,2208858,nome
+0376,Ribeira do Piauí,PI,2208874,nome
+1177,Ribeiro Gonçalves,PI,2208908,nome
+1179,Rio Grande do Piauí,PI,2209005,nome
+1181,Santa Cruz do Piauí,PI,2209104,nome
+1295,Santa Cruz dos Milagres,PI,2209153,nome
+1183,Santa Filomena,PI,2209203,nome
+1185,Santa Luz,PI,2209302,nome
+2261,Santa Rosa do Piauí,PI,2209377,nome
+2281,Santana do Piauí,PI,2209351,nome
+1187,Santo Antônio de Lisboa,PI,2209401,nome
+0378,Santo Antônio dos Milagres,PI,2209450,nome
+1189,Santo Inácio do Piauí,PI,2209500,nome
+2263,São Braz do Piauí,PI,2209559,nome
+1191,São Félix do Piauí,PI,2209609,nome
+0380,São Francisco de Assis do Piauí,PI,2209658,nome
+1193,São Francisco do Piauí,PI,2209708,nome
+0382,São Gonçalo do Gurguéia,PI,2209757,nome
+1195,São Gonçalo do Piauí,PI,2209807,nome
+1291,São João da Canabrava,PI,2209856,nome
+0384,São João da Fronteira,PI,2209872,nome
+1197,São João da Serra,PI,2209906,nome
+0386,São João da Varjota,PI,2209955,nome
+0388,São João do Arraial,PI,2209971,nome
+1199,São João do Piauí,PI,2210003,nome
+2285,São José do Divino,PI,2210052,nome
+1201,São José do Peixe,PI,2210102,nome
+1203,São José do Piauí,PI,2210201,nome
+1205,São Julião,PI,2210300,nome
+2265,São Lourenço do Piauí,PI,2210359,nome
+0390,São Luis do Piauí,PI,2210375,nome
+0392,São Miguel da Baixa Grande,PI,2210383,nome
+0394,São Miguel do Fidalgo,PI,2210391,nome
+1207,São Miguel do Tapuio,PI,2210409,nome
+1209,São Pedro do Piauí,PI,2210508,nome
+1211,São Raimundo Nonato,PI,2210607,nome
+0396,Sebastião Barros,PI,2210623,nome
+0398,Sebastião Leal,PI,2210631,nome
+1379,Sigefredo Pacheco,PI,2210656,nome
+1213,Simões,PI,2210706,nome
+1215,Simplício Mendes,PI,2210805,nome
+1217,Socorro do Piauí,PI,2210904,nome
+0400,Sussuapara,PI,2210938,nome
+0402,Tamboril do Piauí,PI,2210953,nome
+0404,Tanque do Piauí,PI,2210979,nome
+1219,Teresina,PI,2211001,nome
+1221,União,PI,2211100,nome
+1223,Uruçuí,PI,2211209,nome
+1225,Valença do Piauí,PI,2211308,nome
+2267,Várzea Branca,PI,2211357,nome
+1227,Várzea Grande,PI,2211407,nome
+0406,Vera Mendes,PI,2211506,nome
+0408,Vila Nova do Piauí,PI,2211605,nome
+0410,Wall Ferraz,PI,2211704,nome
+7401,Abatiá,PR,4100103,nome
+7403,Adrianópolis,PR,4100202,nome
+7405,Agudos do Sul,PR,4100301,nome
+7407,Almirante Tamandaré,PR,4100400,nome
+8455,Altamira do Paraná,PR,4100459,nome
+7409,Alto Paraná,PR,4100608,nome
+7411,Alto Piquiri,PR,4100707,nome
+7951,Altônia,PR,4100509,nome
+7413,Alvorada do Sul,PR,4100806,nome
+7415,Amaporã,PR,4100905,nome
+7417,Ampére,PR,4101002,nome
+5463,Anahy,PR,4101051,nome
+7419,Andirá,PR,4101101,nome
+5509,Ângulo,PR,4101150,nome
+7421,Antonina,PR,4101200,nome
+7423,Antônio Olinto,PR,4101309,nome
+7425,Apucarana,PR,4101408,nome
+7427,Arapongas,PR,4101507,nome
+7429,Arapoti,PR,4101606,nome
+0830,Arapuã,PR,4101655,nome
+7431,Araruna,PR,4101705,nome
+7435,Araucária,PR,4101804,nome
+0832,Ariranha do Ivaí,PR,4101853,nome
+7437,Assaí,PR,4101903,nome
+7953,Assis Chateaubriand,PR,4102000,nome
+7439,Astorga,PR,4102109,nome
+7441,Atalaia,PR,4102208,nome
+7443,Balsa Nova,PR,4102307,nome
+7445,Bandeirantes,PR,4102406,nome
+7447,Barbosa Ferraz,PR,4102505,nome
+7451,Barra do Jacaré,PR,4102703,nome
+7449,Barracão,PR,4102604,nome
+0834,Bela Vista da Caroba,PR,4102752,nome
+7453,Bela Vista do Paraíso,PR,4102802,nome
+7455,Bituruna,PR,4102901,nome
+7457,Boa Esperança,PR,4103008,nome
+5471,Boa Esperança do Iguaçu,PR,4103024,nome
+0836,Boa Ventura de São Roque,PR,4103040,nome
+7981,Boa Vista da Aparecida,PR,4103057,nome
+7459,Bocaiúva do Sul,PR,4103107,nome
+0838,Bom Jesus do Sul,PR,4103156,nome
+7461,Bom Sucesso,PR,4103206,nome
+9979,Bom Sucesso do Sul,PR,4103222,nome
+7463,Borrazópolis,PR,4103305,nome
+7983,Braganey,PR,4103354,nome
+5521,Brasilândia do Sul,PR,4103370,nome
+7465,Cafeara,PR,4103404,nome
+7985,Cafelândia,PR,4103453,nome
+5491,Cafezal do Sul,PR,4103479,nome
+7467,Califórnia,PR,4103503,nome
+7469,Cambará,PR,4103602,nome
+7471,Cambé,PR,4103701,nome
+7473,Cambira,PR,4103800,nome
+7475,Campina da Lagoa,PR,4103909,nome
+0840,Campina do Simão,PR,4103958,nome
+7477,Campina Grande do Sul,PR,4104006,nome
+8475,Campo Bonito,PR,4104055,nome
+7479,Campo do Tenente,PR,4104105,nome
+7481,Campo Largo,PR,4104204,nome
+0842,Campo Magro,PR,4104253,nome
+7483,Campo Mourão,PR,4104303,nome
+7485,Cândido de Abreu,PR,4104402,nome
+5499,Candói,PR,4104428,nome
+8451,Cantagalo,PR,4104451,nome
+7487,Capanema,PR,4104501,nome
+7489,Capitão Leônidas Marques,PR,4104600,nome
+0844,Carambeí,PR,4104659,nome
+7491,Carlópolis,PR,4104709,nome
+7493,Cascavel,PR,4104808,nome
+7495,Castro,PR,4104907,nome
+7497,Catanduvas,PR,4105003,nome
+7499,Centenário do Sul,PR,4105102,nome
+7501,Cerro Azul,PR,4105201,nome
+7957,Céu Azul,PR,4105300,nome
+7503,Chopinzinho,PR,4105409,nome
+7505,Cianorte,PR,4105508,nome
+7507,Cidade Gaúcha,PR,4105607,nome
+7509,Clevelândia,PR,4105706,nome
+7513,Colombo,PR,4105805,nome
+7515,Colorado,PR,4105904,nome
+7517,Congonhinhas,PR,4106001,nome
+7519,Conselheiro Mairinck,PR,4106100,nome
+7521,Contenda,PR,4106209,nome
+7523,Corbélia,PR,4106308,nome
+7525,Cornélio Procópio,PR,4106407,nome
+0846,Coronel Domingos Soares,PR,4106456,nome
+7527,Coronel Vivida,PR,4106506,nome
+8479,Corumbataí do Sul,PR,4106555,nome
+7533,Cruz Machado,PR,4106803,nome
+5473,Cruzeiro do Iguaçu,PR,4106571,nome
+7529,Cruzeiro do Oeste,PR,4106605,nome
+7531,Cruzeiro do Sul,PR,4106704,nome
+0848,Cruzmaltina,PR,4106852,nome
+7535,Curitiba,PR,4106902,nome
+7537,Curiúva,PR,4107009,nome
+7539,Diamante do Norte,PR,4107108,nome
+5465,Diamante do Sul,PR,4107124,nome
+9915,Diamante D'Oeste,PR,4107157,nome
+7541,Dois Vizinhos,PR,4107207,nome
+8465,Douradina,PR,4107256,nome
+7543,Doutor Camargo,PR,4107306,nome
+5449,Doutor Ulysses,PR,4128633,nome
+7545,Enéas Marques,PR,4107405,nome
+7547,Engenheiro Beltrão,PR,4107504,nome
+5529,Entre Rios do Oeste,PR,4107538,nome
+0850,Esperança Nova,PR,4107520,nome
+0852,Espigão Alto do Iguaçu,PR,4107546,nome
+5511,Farol,PR,4107553,nome
+7549,Faxinal,PR,4107603,nome
+9983,Fazenda Rio Grande,PR,4107652,nome
+7551,Fênix,PR,4107702,nome
+0854,Fernandes Pinheiro,PR,4107736,nome
+8457,Figueira,PR,4107751,nome
+5475,Flor da Serra do Sul,PR,4107850,nome
+7553,Floraí,PR,4107801,nome
+7555,Floresta,PR,4107900,nome
+7557,Florestópolis,PR,4108007,nome
+7559,Flórida,PR,4108106,nome
+7561,Formosa do Oeste,PR,4108205,nome
+7563,Foz do Iguaçu,PR,4108304,nome
+0856,Foz do Jordão,PR,4108452,nome
+7977,Francisco Alves,PR,4108320,nome
+7565,Francisco Beltrão,PR,4108403,nome
+7567,General Carneiro,PR,4108502,nome
+9947,Godoy Moreira,PR,4108551,nome
+7569,Goioerê,PR,4108601,nome
+0858,Goioxim,PR,4108650,nome
+7959,Grandes Rios,PR,4108700,nome
+7571,Guaíra,PR,4108809,nome
+7573,Guairaçá,PR,4108908,nome
+0860,Guamiranga,PR,4108957,nome
+7575,Guapirama,PR,4109005,nome
+7577,Guaporema,PR,4109104,nome
+7579,Guaraci,PR,4109203,nome
+7581,Guaraniaçu,PR,4109302,nome
+7583,Guarapuava,PR,4109401,nome
+7585,Guaraqueçaba,PR,4109500,nome
+7587,Guaratuba,PR,4109609,nome
+9981,Honório Serpa,PR,4109658,nome
+7589,Ibaiti,PR,4109708,nome
+9949,Ibema,PR,4109757,nome
+7591,Ibiporã,PR,4109807,nome
+7593,Icaraíma,PR,4109906,nome
+7595,Iguaraçu,PR,4110003,nome
+5467,Iguatu,PR,4110052,nome
+0862,Imbaú,PR,4110078,nome
+7597,Imbituva,PR,4110102,nome
+7599,Inácio Martins,PR,4110201,nome
+7601,Inajá,PR,4110300,nome
+7961,Indianópolis,PR,4110409,nome
+7603,Ipiranga,PR,4110508,nome
+7605,Iporã,PR,4110607,nome
+5485,Iracema do Oeste,PR,4110656,nome
+7607,Irati,PR,4110706,nome
+7609,Iretama,PR,4110805,nome
+7611,Itaguajé,PR,4110904,nome
+5525,Itaipulândia,PR,4110953,nome
+7613,Itambaracá,PR,4111001,nome
+7615,Itambé,PR,4111100,nome
+7617,Itapejara d'Oeste,PR,4111209,nome
+5451,Itaperuçu,PR,4111258,nome
+7619,Itaúna do Sul,PR,4111308,nome
+7621,Ivaí,PR,4111407,nome
+7623,Ivaiporã,PR,4111506,nome
+9955,Ivaté,PR,4111555,nome
+7625,Ivatuba,PR,4111605,nome
+7627,Jaboti,PR,4111704,nome
+7629,Jacarezinho,PR,4111803,nome
+7631,Jaguapitã,PR,4111902,nome
+7633,Jaguariaíva,PR,4112009,nome
+7635,Jandaia do Sul,PR,4112108,nome
+7637,Janiópolis,PR,4112207,nome
+7639,Japira,PR,4112306,nome
+7641,Japurá,PR,4112405,nome
+7643,Jardim Alegre,PR,4112504,nome
+7645,Jardim Olinda,PR,4112603,nome
+7647,Jataizinho,PR,4112702,nome
+7997,Jesuítas,PR,4112751,nome
+7649,Joaquim Távora,PR,4112801,nome
+7651,Jundiaí do Sul,PR,4112900,nome
+8463,Juranda,PR,4112959,nome
+7653,Jussara,PR,4113007,nome
+7655,Kaloré,PR,4113106,nome
+7657,Lapa,PR,4113205,nome
+5501,Laranjal,PR,4113254,nome
+7659,Laranjeiras do Sul,PR,4113304,nome
+7661,Leópolis,PR,4113403,nome
+5507,Lidianópolis,PR,4113429,nome
+9959,Lindoeste,PR,4113452,nome
+7663,Loanda,PR,4113502,nome
+7665,Lobato,PR,4113601,nome
+7667,Londrina,PR,4113700,nome
+8481,Luiziana,PR,4113734,nome
+8459,Lunardelli,PR,4113759,nome
+7669,Lupionópolis,PR,4113809,nome
+7671,Mallet,PR,4113908,nome
+7673,Mamborê,PR,4114005,nome
+7675,Mandaguaçu,PR,4114104,nome
+7677,Mandaguari,PR,4114203,nome
+7679,Mandirituba,PR,4114302,nome
+0864,Manfrinópolis,PR,4114351,nome
+7511,Mangueirinha,PR,4114401,nome
+7681,Manoel Ribas,PR,4114500,nome
+7683,Marechal Cândido Rondon,PR,4114609,nome
+7685,Maria Helena,PR,4114708,nome
+7687,Marialva,PR,4114807,nome
+7433,Marilândia do Sul,PR,4114906,nome
+7975,Marilena,PR,4115002,nome
+7689,Mariluz,PR,4115101,nome
+7691,Maringá,PR,4115200,nome
+7693,Mariópolis,PR,4115309,nome
+5487,Maripá,PR,4115358,nome
+7695,Marmeleiro,PR,4115408,nome
+0866,Marquinho,PR,4115457,nome
+7697,Marumbi,PR,4115507,nome
+7699,Matelândia,PR,4115606,nome
+7963,Matinhos,PR,4115705,nome
+5503,Mato Rico,PR,4115739,nome
+5459,Mauá da Serra,PR,4115754,nome
+7701,Medianeira,PR,4115804,nome
+5531,Mercedes,PR,4115853,nome
+7703,Mirador,PR,4115903,nome
+7705,Miraselva,PR,4116000,nome
+8469,Missal,PR,4116059,nome
+7707,Moreira Sales,PR,4116109,nome
+7709,Morretes,PR,4116208,nome
+7711,Munhoz de Melo,PR,4116307,nome
+7713,Nossa Senhora das Graças,PR,4116406,nome
+7715,Nova Aliança do Ivaí,PR,4116505,nome
+7717,Nova América da Colina,PR,4116604,nome
+7965,Nova Aurora,PR,4116703,nome
+7719,Nova Cantu,PR,4116802,nome
+7721,Nova Esperança,PR,4116901,nome
+5477,Nova Esperança do Sudoeste,PR,4116950,nome
+7723,Nova Fátima,PR,4117008,nome
+5479,Nova Laranjeiras,PR,4117057,nome
+7725,Nova Londrina,PR,4117107,nome
+7967,Nova Olímpia,PR,4117206,nome
+7995,Nova Prata do Iguaçu,PR,4117255,nome
+5457,Nova Santa Bárbara,PR,4117214,nome
+7979,Nova Santa Rosa,PR,4117222,nome
+9913,Nova Tebas,PR,4117271,nome
+5517,Novo Itacolomi,PR,4117297,nome
+7727,Ortigueira,PR,4117305,nome
+7729,Ourizona,PR,4117404,nome
+9965,Ouro Verde do Oeste,PR,4117453,nome
+7731,Paiçandu,PR,4117503,nome
+7733,Palmas,PR,4117602,nome
+7735,Palmeira,PR,4117701,nome
+7737,Palmital,PR,4117800,nome
+7739,Palotina,PR,4117909,nome
+7741,Paraíso do Norte,PR,4118006,nome
+7743,Paranacity,PR,4118105,nome
+7745,Paranaguá,PR,4118204,nome
+7747,Paranapoema,PR,4118303,nome
+7749,Paranavaí,PR,4118402,nome
+5533,Pato Bragado,PR,4118451,nome
+7751,Pato Branco,PR,4118501,nome
+7753,Paula Freitas,PR,4118600,nome
+7755,Paulo Frontin,PR,4118709,nome
+7757,Peabiru,PR,4118808,nome
+0868,Perobal,PR,4118857,nome
+7969,Pérola,PR,4118907,nome
+7759,Pérola d'Oeste,PR,4119004,nome
+7761,Piên,PR,4119103,nome
+5453,Pinhais,PR,4119152,nome
+5495,Pinhal de São Bento,PR,4119251,nome
+7763,Pinhalão,PR,4119202,nome
+7765,Pinhão,PR,4119301,nome
+7767,Piraí do Sul,PR,4119400,nome
+7769,Piraquara,PR,4119509,nome
+7771,Pitanga,PR,4119608,nome
+5461,Pitangueiras,PR,4119657,nome
+7773,Planaltina do Paraná,PR,4119707,nome
+7775,Planalto,PR,4119806,nome
+7777,Ponta Grossa,PR,4119905,nome
+0870,Pontal do Paraná,PR,4119954,nome
+7779,Porecatu,PR,4120002,nome
+7781,Porto Amazonas,PR,4120101,nome
+0872,Porto Barreiro,PR,4120150,nome
+7783,Porto Rico,PR,4120200,nome
+7785,Porto Vitória,PR,4120309,nome
+0874,Prado Ferreira,PR,4120333,nome
+7991,Pranchita,PR,4120358,nome
+7787,Presidente Castelo Branco,PR,4120408,nome
+7789,Primeiro de Maio,PR,4120507,nome
+7791,Prudentópolis,PR,4120606,nome
+0876,Quarto Centenário,PR,4120655,nome
+7793,Quatiguá,PR,4120705,nome
+7795,Quatro Barras,PR,4120804,nome
+5535,Quatro Pontes,PR,4120853,nome
+7955,Quedas do Iguaçu,PR,4120903,nome
+7797,Querência do Norte,PR,4121000,nome
+7799,Quinta do Sol,PR,4121109,nome
+7801,Quitandinha,PR,4121208,nome
+5527,Ramilândia,PR,4121257,nome
+7803,Rancho Alegre,PR,4121307,nome
+5513,Rancho Alegre D'Oeste,PR,4121356,nome
+7805,Realeza,PR,4121406,nome
+7807,Rebouças,PR,4121505,nome
+7809,Renascença,PR,4121604,nome
+7811,Reserva,PR,4121703,nome
+0878,Reserva do Iguaçu,PR,4121752,nome
+7813,Ribeirão Claro,PR,4121802,nome
+7815,Ribeirão do Pinhal,PR,4121901,nome
+7817,Rio Azul,PR,4122008,nome
+7819,Rio Bom,PR,4122107,nome
+5481,Rio Bonito do Iguaçu,PR,4122156,nome
+0880,Rio Branco do Ivaí,PR,4122172,nome
+7821,Rio Branco do Sul,PR,4122206,nome
+7823,Rio Negro,PR,4122305,nome
+7825,Rolândia,PR,4122404,nome
+7827,Roncador,PR,4122503,nome
+7829,Rondon,PR,4122602,nome
+8473,Rosário do Ivaí,PR,4122651,nome
+7831,Sabáudia,PR,4122701,nome
+7833,Salgado Filho,PR,4122800,nome
+7835,Salto do Itararé,PR,4122909,nome
+7837,Salto do Lontra,PR,4123006,nome
+7839,Santa Amélia,PR,4123105,nome
+7841,Santa Cecília do Pavão,PR,4123204,nome
+7843,Santa Cruz de Monte Castelo,PR,4123303,nome
+7845,Santa Fé,PR,4123402,nome
+7971,Santa Helena,PR,4123501,nome
+7847,Santa Inês,PR,4123600,nome
+7849,Santa Isabel do Ivaí,PR,4123709,nome
+7851,Santa Izabel do Oeste,PR,4123808,nome
+5469,Santa Lúcia,PR,4123824,nome
+5505,Santa Maria do Oeste,PR,4123857,nome
+7853,Santa Mariana,PR,4123907,nome
+5519,Santa Mônica,PR,4123956,nome
+9969,Santa Tereza do Oeste,PR,4124020,nome
+8467,Santa Terezinha de Itaipu,PR,4124053,nome
+7855,Santana do Itararé,PR,4124004,nome
+7859,Santo Antônio da Platina,PR,4124103,nome
+7861,Santo Antônio do Caiuá,PR,4124202,nome
+7863,Santo Antônio do Paraíso,PR,4124301,nome
+7857,Santo Antônio do Sudoeste,PR,4124400,nome
+7865,Santo Inácio,PR,4124509,nome
+7867,São Carlos do Ivaí,PR,4124608,nome
+7869,São Jerônimo da Serra,PR,4124707,nome
+7871,São João,PR,4124806,nome
+7873,São João do Caiuá,PR,4124905,nome
+7875,São João do Ivaí,PR,4125001,nome
+7877,São João do Triunfo,PR,4125100,nome
+7879,São Jorge do Ivaí,PR,4125308,nome
+7999,São Jorge do Patrocínio,PR,4125357,nome
+7881,São Jorge d'Oeste,PR,4125209,nome
+7883,São José da Boa Vista,PR,4125407,nome
+8471,São José das Palmeiras,PR,4125456,nome
+7885,São José dos Pinhais,PR,4125506,nome
+5515,São Manoel do Paraná,PR,4125555,nome
+7887,São Mateus do Sul,PR,4125605,nome
+7889,São Miguel do Iguaçu,PR,4125704,nome
+5489,São Pedro do Iguaçu,PR,4125753,nome
+7891,São Pedro do Ivaí,PR,4125803,nome
+7893,São Pedro do Paraná,PR,4125902,nome
+7895,São Sebastião da Amoreira,PR,4126009,nome
+7897,São Tomé,PR,4126108,nome
+7899,Sapopema,PR,4126207,nome
+8461,Sarandi,PR,4126256,nome
+5493,Saudade do Iguaçu,PR,4126272,nome
+7901,Sengés,PR,4126306,nome
+0882,Serranópolis do Iguaçu,PR,4126355,nome
+7903,Sertaneja,PR,4126405,nome
+7905,Sertanópolis,PR,4126504,nome
+7907,Siqueira Campos,PR,4126603,nome
+8477,Sulina,PR,4126652,nome
+0884,Tamarana,PR,4126678,nome
+7909,Tamboara,PR,4126702,nome
+7911,Tapejara,PR,4126801,nome
+7973,Tapira,PR,4126900,nome
+7913,Teixeira Soares,PR,4127007,nome
+7915,Telêmaco Borba,PR,4127106,nome
+7917,Terra Boa,PR,4127205,nome
+7919,Terra Rica,PR,4127304,nome
+7921,Terra Roxa,PR,4127403,nome
+7923,Tibagi,PR,4127502,nome
+7925,Tijucas do Sul,PR,4127601,nome
+7927,Toledo,PR,4127700,nome
+7929,Tomazina,PR,4127809,nome
+7987,Três Barras do Paraná,PR,4127858,nome
+5455,Tunas do Paraná,PR,4127882,nome
+7931,Tuneiras do Oeste,PR,4127908,nome
+7993,Tupãssi,PR,4127957,nome
+8453,Turvo,PR,4127965,nome
+7933,Ubiratã,PR,4128005,nome
+7935,Umuarama,PR,4128104,nome
+7937,União da Vitória,PR,4128203,nome
+7939,Uniflor,PR,4128302,nome
+7941,Uraí,PR,4128401,nome
+5497,Ventania,PR,4128534,nome
+7989,Vera Cruz do Oeste,PR,4128559,nome
+7945,Verê,PR,4128609,nome
+5523,Alto Paraíso,PR,4128625,nome
+5483,Virmond,PR,4128658,nome
+7947,Vitorino,PR,4128708,nome
+7943,Wenceslau Braz,PR,4128500,nome
+7949,Xambrê,PR,4128807,nome
+5801,Angra dos Reis,RJ,3300100,nome
+2919,Aperibé,RJ,3300159,nome
+5803,Araruama,RJ,3300209,nome
+2925,Areal,RJ,3300225,nome
+0770,Armação dos Búzios,RJ,3300233,nome
+5927,Arraial do Cabo,RJ,3300258,nome
+5805,Barra do Piraí,RJ,3300308,nome
+5807,Barra Mansa,RJ,3300407,nome
+2909,Belford Roxo,RJ,3300456,nome
+5809,Bom Jardim,RJ,3300506,nome
+5811,Bom Jesus do Itabapoana,RJ,3300605,nome
+5813,Cabo Frio,RJ,3300704,nome
+5815,Cachoeiras de Macacu,RJ,3300803,nome
+5817,Cambuci,RJ,3300902,nome
+5819,Campos dos Goytacazes,RJ,3301009,nome
+5821,Cantagalo,RJ,3301108,nome
+0772,Carapebus,RJ,3300936,nome
+2915,Cardoso Moreira,RJ,3301157,nome
+5823,Carmo,RJ,3301207,nome
+5825,Casimiro de Abreu,RJ,3301306,nome
+2927,Comendador Levy Gasparian,RJ,3300951,nome
+5827,Conceição de Macabu,RJ,3301405,nome
+5829,Cordeiro,RJ,3301504,nome
+5831,Duas Barras,RJ,3301603,nome
+5833,Duque de Caxias,RJ,3301702,nome
+5835,Engenheiro Paulo de Frontin,RJ,3301801,nome
+2907,Guapimirim,RJ,3301850,nome
+0774,Iguaba Grande,RJ,3301876,nome
+5837,Itaboraí,RJ,3301900,nome
+5839,Itaguaí,RJ,3302007,nome
+5929,Italva,RJ,3302056,nome
+5841,Itaocara,RJ,3302106,nome
+5843,Itaperuna,RJ,3302205,nome
+6003,Itatiaia,RJ,3302254,nome
+2913,Japeri,RJ,3302270,nome
+5845,Laje do Muriaé,RJ,3302304,nome
+5847,Macaé,RJ,3302403,nome
+0776,Macuco,RJ,3302452,nome
+5849,Magé,RJ,3302502,nome
+5851,Mangaratiba,RJ,3302601,nome
+5853,Maricá,RJ,3302700,nome
+5855,Mendes,RJ,3302809,nome
+1116,Mesquita,RJ,3302858,nome
+5857,Miguel Pereira,RJ,3302908,nome
+5859,Miracema,RJ,3303005,nome
+5861,Natividade,RJ,3303104,nome
+5863,Nilópolis,RJ,3303203,nome
+5865,Niterói,RJ,3303302,nome
+5867,Nova Friburgo,RJ,3303401,nome
+5869,Nova Iguaçu,RJ,3303500,nome
+5871,Paracambi,RJ,3303609,nome
+5873,Paraíba do Sul,RJ,3303708,nome
+5875,Parati,RJ,3303807,nome antigo ou grafia (Fase II)
+6005,Paty do Alferes,RJ,3303856,nome
+5877,Petrópolis,RJ,3303906,nome
+0778,Pinheiral,RJ,3303955,nome
+5879,Piraí,RJ,3304003,nome
+5881,Porciúncula,RJ,3304102,nome
+0780,Porto Real,RJ,3304110,nome
+2923,Quatis,RJ,3304128,nome
+2911,Queimados,RJ,3304144,nome
+6007,Quissamã,RJ,3304151,nome
+5883,Resende,RJ,3304201,nome
+5885,Rio Bonito,RJ,3304300,nome
+5887,Rio Claro,RJ,3304409,nome
+5889,Rio das Flores,RJ,3304508,nome
+2921,Rio das Ostras,RJ,3304524,nome
+6001,Rio de Janeiro,RJ,3304557,nome
+5891,Santa Maria Madalena,RJ,3304607,nome
+5893,Santo Antônio de Pádua,RJ,3304706,nome
+5895,São Fidélis,RJ,3304805,nome
+0782,São Francisco de Itabapoana,RJ,3304755,nome
+5897,São Gonçalo,RJ,3304904,nome
+5899,São João da Barra,RJ,3305000,nome
+5901,São João de Meriti,RJ,3305109,nome
+0784,São José de Ubá,RJ,3305133,nome
+6009,São José do Vale do Rio Preto,RJ,3305158,nome
+5903,São Pedro da Aldeia,RJ,3305208,nome
+5905,São Sebastião do Alto,RJ,3305307,nome
+5907,Sapucaia,RJ,3305406,nome
+5909,Saquarema,RJ,3305505,nome
+0786,Seropédica,RJ,3305554,nome
+5911,Silva Jardim,RJ,3305604,nome
+5913,Sumidouro,RJ,3305703,nome
+0788,Tanguá,RJ,3305752,nome
+5915,Teresópolis,RJ,3305802,nome
+5917,Trajano de Morais,RJ,3305901,similaridade (Fase I)
+5919,Três Rios,RJ,3306008,nome
+5921,Valença,RJ,3306107,nome
+2917,Varre-Sai,RJ,3306156,nome
+5923,Vassouras,RJ,3306206,nome
+5925,Volta Redonda,RJ,3306305,nome
+1601,Acari,RN,2400109,nome
+1603,Açu,RN,2400208,nome antigo ou grafia (Fase II)
+1605,Afonso Bezerra,RN,2400307,nome
+1607,Água Nova,RN,2400406,nome
+1609,Alexandria,RN,2400505,nome
+1611,Almino Afonso,RN,2400604,nome
+1613,Alto do Rodrigues,RN,2400703,nome
+1615,Angicos,RN,2400802,nome
+1617,Antônio Martins,RN,2400901,nome
+1619,Apodi,RN,2401008,nome
+1621,Areia Branca,RN,2401107,nome
+1623,Arês,RN,2401206,nome antigo ou grafia (Fase II)
+1625,Augusto Severo,RN,2401305,nome antigo ou grafia (Fase II)
+1627,Baía Formosa,RN,2401404,nome
+3003,Baraúna,RN,2401453,nome
+1629,Barcelona,RN,2401503,nome
+1631,Bento Fernandes,RN,2401602,nome
+0412,Bodó,RN,2401651,nome
+1633,Bom Jesus,RN,2401701,nome
+1635,Brejinho,RN,2401800,nome
+0414,Caiçara do Norte,RN,2401859,nome
+1637,Caiçara do Rio do Vento,RN,2401909,nome
+1639,Caicó,RN,2402006,nome
+1641,Campo Redondo,RN,2402105,nome
+1643,Canguaretama,RN,2402204,nome
+1645,Caraúbas,RN,2402303,nome
+1647,Carnaúba dos Dantas,RN,2402402,nome
+1649,Carnaubais,RN,2402501,nome
+1651,Ceará-Mirim,RN,2402600,nome
+1653,Cerro Corá,RN,2402709,nome
+1655,Coronel Ezequiel,RN,2402808,nome
+1657,Coronel João Pessoa,RN,2402907,nome
+1659,Cruzeta,RN,2403004,nome
+1661,Currais Novos,RN,2403103,nome
+1663,Doutor Severiano,RN,2403202,nome
+1665,Encanto,RN,2403301,nome
+1667,Equador,RN,2403400,nome
+1669,Espírito Santo,RN,2403509,nome
+1671,Extremoz,RN,2403608,nome
+1673,Felipe Guerra,RN,2403707,nome
+0416,Fernando Pedroza,RN,2403756,nome
+1675,Florânia,RN,2403806,nome
+1677,Francisco Dantas,RN,2403905,nome
+1751,Frutuoso Gomes,RN,2404002,nome
+1679,Galinhos,RN,2404101,nome
+1681,Goianinha,RN,2404200,nome
+1683,Governador Dix-Sept Rosado,RN,2404309,nome
+1685,Grossos,RN,2404408,nome
+1687,Guamaré,RN,2404507,nome
+1689,Ielmo Marinho,RN,2404606,nome
+1691,Ipanguaçu,RN,2404705,nome
+1693,Ipueira,RN,2404804,nome
+0418,Itajá,RN,2404853,nome
+1695,Itaú,RN,2404903,nome
+1697,Jaçanã,RN,2405009,nome
+1699,Jandaíra,RN,2405108,nome
+1701,Janduís,RN,2405207,nome
+1703,Januário Cicco,RN,2405306,nome
+1705,Japi,RN,2405405,nome
+1707,Jardim de Angicos,RN,2405504,nome
+1709,Jardim de Piranhas,RN,2405603,nome
+1711,Jardim do Seridó,RN,2405702,nome
+1713,João Câmara,RN,2405801,nome
+1715,João Dias,RN,2405900,nome
+1717,José da Penha,RN,2406007,nome
+1719,Jucurutu,RN,2406106,nome
+1108,Jundiá,RN,2406155,nome
+1723,Lagoa d'Anta,RN,2406205,nome
+1725,Lagoa de Pedras,RN,2406304,nome
+1727,Lagoa de Velhos,RN,2406403,nome
+1729,Lagoa Nova,RN,2406502,nome
+1731,Lagoa Salgada,RN,2406601,nome
+1733,Lajes,RN,2406700,nome
+1735,Lajes Pintadas,RN,2406809,nome
+1737,Lucrécia,RN,2406908,nome
+1739,Luís Gomes,RN,2407005,nome
+1741,Macaíba,RN,2407104,nome
+1743,Macau,RN,2407203,nome
+0420,Major Sales,RN,2407252,nome
+1745,Marcelino Vieira,RN,2407302,nome
+1747,Martins,RN,2407401,nome
+1749,Maxaranguape,RN,2407500,nome
+1721,Messias Targino,RN,2407609,nome
+1753,Montanhas,RN,2407708,nome
+1755,Monte Alegre,RN,2407807,nome
+1757,Monte das Gameleiras,RN,2407906,nome
+1759,Mossoró,RN,2408003,nome
+1761,Natal,RN,2408102,nome
+1763,Nísia Floresta,RN,2408201,nome
+1765,Nova Cruz,RN,2408300,nome
+1767,Olho-d'Água do Borges,RN,2408409,nome
+1769,Ouro Branco,RN,2408508,nome
+1771,Paraná,RN,2408607,nome
+1773,Paraú,RN,2408706,nome
+1775,Parazinho,RN,2408805,nome
+1777,Parelhas,RN,2408904,nome
+1779,Parnamirim,RN,2403251,nome
+1781,Passa e Fica,RN,2409100,nome
+1783,Passagem,RN,2409209,nome
+1785,Patu,RN,2409308,nome
+1787,Pau dos Ferros,RN,2409407,nome
+1789,Pedra Grande,RN,2409506,nome
+1791,Pedra Preta,RN,2409605,nome
+1793,Pedro Avelino,RN,2409704,nome
+1795,Pedro Velho,RN,2409803,nome
+1797,Pendências,RN,2409902,nome
+1799,Pilões,RN,2410009,nome
+1801,Poço Branco,RN,2410108,nome
+1803,Portalegre,RN,2410207,nome
+0426,Porto do Mangue,RN,2410256,nome
+1805,Presidente Juscelino,RN,2410306,nome antigo ou grafia (Fase II)
+1807,Pureza,RN,2410405,nome
+1809,Rafael Fernandes,RN,2410504,nome
+1893,Rafael Godeiro,RN,2410603,nome
+1811,Riacho da Cruz,RN,2410702,nome
+1813,Riacho de Santana,RN,2410801,nome
+1815,Riachuelo,RN,2410900,nome
+0422,Rio do Fogo,RN,2408953,nome
+1817,Rodolfo Fernandes,RN,2411007,nome
+1819,Ruy Barbosa,RN,2411106,nome
+1823,Santa Cruz,RN,2411205,nome
+0424,Santa Maria,RN,2409332,nome
+1827,Santana do Matos,RN,2411403,nome
+1825,Santana do Seridó,RN,2411429,nome
+1829,Santo Antônio,RN,2411502,nome
+1831,São Bento do Norte,RN,2411601,nome
+1833,São Bento do Trairí,RN,2411700,nome
+1835,São Fernando,RN,2411809,nome
+1821,São Francisco do Oeste,RN,2411908,nome
+1837,São Gonçalo do Amarante,RN,2412005,nome
+1839,São João do Sabugi,RN,2412104,nome
+1841,São José de Mipibu,RN,2412203,nome
+1843,São José do Campestre,RN,2412302,nome
+1845,São José do Seridó,RN,2412401,nome
+1847,São Miguel,RN,2412500,nome
+0430,São Miguel do Gostoso,RN,2412559,nome
+1849,São Paulo do Potengi,RN,2412609,nome
+1851,São Pedro,RN,2412708,nome
+1853,São Rafael,RN,2412807,nome
+1855,São Tomé,RN,2412906,nome
+1857,São Vicente,RN,2413003,nome
+1859,Senador Elói de Souza,RN,2413102,nome
+1861,Senador Georgino Avelino,RN,2413201,nome
+1863,Serra de São Bento,RN,2413300,nome
+1927,Serra do Mel,RN,2413359,nome
+1865,Serra Negra do Norte,RN,2413409,nome
+1867,Serrinha,RN,2413508,nome
+0432,Serrinha dos Pintos,RN,2413557,nome
+1869,Severiano Melo,RN,2413607,nome
+1871,Sítio Novo,RN,2413706,nome
+1873,Taboleiro Grande,RN,2413805,nome
+1875,Taipu,RN,2413904,nome
+1877,Tangará,RN,2414001,nome
+1879,Tenente Ananias,RN,2414100,nome
+0434,Tenente Laurentino Cruz,RN,2414159,nome
+0428,Tibau,RN,2411056,nome
+1881,Tibau do Sul,RN,2414209,nome
+1883,Timbaúba dos Batistas,RN,2414308,nome
+1885,Touros,RN,2414407,nome
+0436,Triunfo Potiguar,RN,2414456,nome
+1887,Umarizal,RN,2414506,nome
+1889,Upanema,RN,2414605,nome
+1891,Várzea,RN,2414704,nome
+0438,Venha-Ver,RN,2414753,nome
+1895,Vera Cruz,RN,2414803,nome
+1897,Viçosa,RN,2414902,nome
+1899,Vila Flor,RN,2415008,nome
+0033,Alta Floresta D'Oeste,RO,1100015,nome
+0002,Alto Alegre dos Parecis,RO,1100379,nome
+0675,Alto Paraíso,RO,1100403,nome
+0035,Alvorada D'Oeste,RO,1100346,nome
+0007,Ariquemes,RO,1100023,nome
+0004,Buritis,RO,1100452,nome
+0037,Cabixi,RO,1100031,nome
+0677,Cacaulândia,RO,1100601,nome
+0009,Cacoal,RO,1100049,nome
+0679,Campo Novo de Rondônia,RO,1100700,nome
+0681,Candeias do Jamari,RO,1100809,nome
+0691,Castanheiras,RO,1100908,nome
+0027,Cerejeiras,RO,1100056,nome
+0006,Chupinguaia,RO,1100924,nome
+0023,Colorado do Oeste,RO,1100064,nome
+0981,Corumbiara,RO,1100072,nome
+0021,Costa Marques,RO,1100080,nome
+0008,Cujubim,RO,1100940,nome
+0025,Espigão D'Oeste,RO,1100098,nome
+0693,Governador Jorge Teixeira,RO,1101005,nome
+0001,Guajará-Mirim,RO,1100106,nome
+0683,Itapuã do Oeste,RO,1101104,nome
+0015,Jaru,RO,1100114,nome
+0005,Ji-Paraná,RO,1100122,nome
+0039,Machadinho D'Oeste,RO,1100130,nome
+0695,Ministro Andreazza,RO,1101203,nome
+0697,Mirante da Serra,RO,1101302,nome
+0685,Monte Negro,RO,1101401,nome
+0041,Nova Brasilândia D'Oeste,RO,1100148,nome
+0047,Nova Mamoré,RO,1100338,nome
+0010,Nova União,RO,1101435,nome
+0689,Novo Horizonte do Oeste,RO,1100502,nome
+0017,Ouro Preto do Oeste,RO,1100155,nome
+0012,Parecis,RO,1101450,nome
+0011,Pimenta Bueno,RO,1100189,nome
+0014,Pimenteiras do Oeste,RO,1101468,nome
+0003,Porto Velho,RO,1100205,nome
+0019,Presidente Médici,RO,1100254,nome
+0016,Primavera de Rondônia,RO,1101476,nome
+0687,Rio Crespo,RO,1100262,nome
+0029,Rolim de Moura,RO,1100288,nome
+0043,Santa Luzia D'Oeste,RO,1100296,nome
+0018,São Felipe D'Oeste,RO,1101484,nome
+0020,São Francisco do Guaporé,RO,1101492,nome
+0045,São Miguel do Guaporé,RO,1100320,nome
+0699,Seringueiras,RO,1101500,nome
+0022,Teixeirópolis,RO,1101559,nome
+0975,Theobroma,RO,1101609,nome
+0977,Urupá,RO,1101708,nome
+0024,Vale do Anari,RO,1101757,nome
+0979,Vale do Paraíso,RO,1101807,nome
+0013,Vilhena,RO,1100304,nome
+0305,Alto Alegre,RR,1400050,nome
+0026,Amajari,RR,1400027,nome
+0301,Boa Vista,RR,1400100,nome
+0307,Bonfim,RR,1400159,nome
+0028,Cantá,RR,1400175,nome
+0303,Caracaraí,RR,1400209,nome
+0030,Caroebe,RR,1400233,nome
+0032,Iracema,RR,1400282,nome
+0309,Mucajaí,RR,1400308,nome
+0311,Normandia,RR,1400407,nome
+0034,Pacaraima,RR,1400456,nome
+0036,Rorainópolis,RR,1400472,nome
+0313,São João da Baliza,RR,1400506,nome
+0315,São Luiz,RR,1400605,nome antigo ou grafia (Fase II)
+0038,Uiramutã,RR,1400704,nome
+1118,Aceguá,RS,4300034,nome
+8499,Água Santa,RS,4300059,nome
+8501,Agudo,RS,4300109,nome
+8503,Ajuricaba,RS,4300208,nome
+8505,Alecrim,RS,4300307,nome
+8507,Alegrete,RS,4300406,nome
+8497,Alegria,RS,4300455,nome
+1120,Almirante Tamandaré do Sul,RS,4300471,nome
+8509,Alpestre,RS,4300505,nome
+8495,Alto Alegre,RS,4300554,nome
+6045,Alto Feliz,RS,4300570,nome
+8511,Alvorada,RS,4300604,nome
+8493,Amaral Ferrador,RS,4300638,nome
+5969,Ametista do Sul,RS,4300646,nome
+8491,André da Rocha,RS,4300661,nome
+8513,Anta Gorda,RS,4300703,nome
+8515,Antônio Prado,RS,4300802,nome
+5779,Arambaré,RS,4300851,nome
+0952,Araricá,RS,4300877,nome
+8517,Aratiba,RS,4300901,nome
+8519,Arroio do Meio,RS,4301008,nome
+1122,Arroio do Padre,RS,4301073,nome
+8489,Arroio do Sal,RS,4301057,nome
+8523,Arroio do Tigre,RS,4301206,nome
+8521,Arroio dos Ratos,RS,4301107,nome
+8525,Arroio Grande,RS,4301305,nome
+8527,Arvorezinha,RS,4301404,nome
+8529,Augusto Pestana,RS,4301503,nome
+8487,Áurea,RS,4301552,nome
+8531,Bagé,RS,4301602,nome
+0954,Balneário Pinhal,RS,4301636,nome
+8485,Barão,RS,4301651,nome
+8533,Barão de Cotegipe,RS,4301701,nome
+5771,Barão do Triunfo,RS,4301750,nome
+6069,Barra do Guarita,RS,4301859,nome
+0956,Barra do Quaraí,RS,4301875,nome
+8537,Barra do Ribeiro,RS,4301909,nome
+5959,Barra do Rio Azul,RS,4301925,nome
+5943,Barra Funda,RS,4301958,nome
+8535,Barracão,RS,4301800,nome
+8539,Barros Cassal,RS,4302006,nome
+0958,Benjamin Constant do Sul,RS,4302055,nome
+8541,Bento Gonçalves,RS,4302105,nome
+5981,Boa Vista das Missões,RS,4302154,nome
+8543,Boa Vista do Buricá,RS,4302204,nome
+1124,Boa Vista do Cadeado,RS,4302220,nome
+1126,Boa Vista do Incra,RS,4302238,nome
+0960,Boa Vista do Sul,RS,4302253,nome
+8545,Bom Jesus,RS,4302303,nome
+9823,Bom Princípio,RS,4302352,nome
+6071,Bom Progresso,RS,4302378,nome
+8547,Bom Retiro do Sul,RS,4302402,nome
+8483,Boqueirão do Leão,RS,4302451,nome
+8549,Bossoroca,RS,4302501,nome
+1128,Bozano,RS,4302584,nome
+8551,Braga,RS,4302600,nome
+8449,Brochier,RS,4302659,nome
+8553,Butiá,RS,4302709,nome
+8555,Caçapava do Sul,RS,4302808,nome
+8557,Cacequi,RS,4302907,nome
+8559,Cachoeira do Sul,RS,4303004,nome
+8561,Cachoeirinha,RS,4303103,nome
+8563,Cacique Doble,RS,4303202,nome
+8565,Caibaté,RS,4303301,nome
+8567,Caiçara,RS,4303400,nome
+8569,Camaquã,RS,4303509,nome
+8447,Camargo,RS,4303558,nome
+8571,Cambará do Sul,RS,4303608,nome
+6013,Campestre da Serra,RS,4303673,nome
+8573,Campina das Missões,RS,4303707,nome
+8575,Campinas do Sul,RS,4303806,nome
+8577,Campo Bom,RS,4303905,nome
+8579,Campo Novo,RS,4304002,nome
+8445,Campos Borges,RS,4304101,nome
+8581,Candelária,RS,4304200,nome
+8583,Cândido Godói,RS,4304309,nome
+6083,Candiota,RS,4304358,nome
+8585,Canela,RS,4304408,nome
+8587,Canguçu,RS,4304507,nome
+8589,Canoas,RS,4304606,nome
+1130,Canudos do Vale,RS,4304614,nome
+1132,Capão Bonito do Sul,RS,4304622,nome
+8915,Capão da Canoa,RS,4304630,nome
+1134,Capão do Cipó,RS,4304655,nome
+8973,Capão do Leão,RS,4304663,nome
+8443,Capela de Santana,RS,4304689,nome
+6025,Capitão,RS,4304697,nome
+0962,Capivari do Sul,RS,4304671,nome
+0964,Caraá,RS,4304713,nome
+8591,Carazinho,RS,4304705,nome
+8593,Carlos Barbosa,RS,4304804,nome
+5961,Carlos Gomes,RS,4304853,nome
+8595,Casca,RS,4304903,nome
+8441,Caseiros,RS,4304952,nome
+8597,Catuípe,RS,4305009,nome
+8599,Caxias do Sul,RS,4305108,nome
+5963,Centenário,RS,4305116,nome
+0966,Cerrito,RS,4305124,nome
+8439,Cerro Branco,RS,4305132,nome
+8437,Cerro Grande,RS,4305157,nome
+8435,Cerro Grande do Sul,RS,4305173,nome
+8601,Cerro Largo,RS,4305207,nome
+8603,Chapada,RS,4305306,nome
+8693,Charqueadas,RS,4305355,nome
+5965,Charrua,RS,4305371,nome
+8605,Chiapetta,RS,4305405,nome
+0968,Chuí,RS,4305439,nome
+0970,Chuvisca,RS,4305447,nome
+8433,Cidreira,RS,4305454,nome
+8607,Ciríaco,RS,4305504,nome
+6029,Colinas,RS,4305587,nome
+8609,Colorado,RS,4305603,nome
+8611,Condor,RS,4305702,nome
+8613,Constantina,RS,4305801,nome
+1136,Coqueiro Baixo,RS,4305835,nome
+5945,Coqueiros do Sul,RS,4305850,nome
+6055,Coronel Barros,RS,4305871,nome
+8615,Coronel Bicaco,RS,4305900,nome
+1138,Coronel Pilar,RS,4305934,nome
+8977,Cotiporã,RS,4305959,nome
+5797,Coxilha,RS,4305975,nome
+8617,Crissiumal,RS,4306007,nome
+8431,Cristal,RS,4306056,nome
+0972,Cristal do Sul,RS,4306072,nome
+8619,Cruz Alta,RS,4306106,nome
+1140,Cruzaltense,RS,4306130,nome
+8621,Cruzeiro do Sul,RS,4306205,nome
+8623,David Canabarro,RS,4306304,nome
+6073,Derrubadas,RS,4306320,nome
+8429,Dezesseis de Novembro,RS,4306353,nome
+0974,Dilermando de Aguiar,RS,4306379,nome
+8625,Dois Irmãos,RS,4306403,nome
+5971,Dois Irmãos das Missões,RS,4306429,nome
+8427,Dois Lajeados,RS,4306452,nome
+8627,Dom Feliciano,RS,4306502,nome
+8629,Dom Pedrito,RS,4306601,nome
+0976,Dom Pedro de Alcântara,RS,4306551,nome
+8631,Dona Francisca,RS,4306700,nome
+8425,Doutor Maurício Cardoso,RS,4306734,nome
+0978,Doutor Ricardo,RS,4306759,nome
+8423,Eldorado do Sul,RS,4306767,nome
+8633,Encantado,RS,4306809,nome
+8635,Encruzilhada do Sul,RS,4306908,nome
+5947,Engenho Velho,RS,4306924,nome
+8421,Entre Rios do Sul,RS,4306957,nome
+8419,Entre-Ijuís,RS,4306932,nome
+8417,Erebango,RS,4306973,nome
+8637,Erechim,RS,4307005,nome
+8415,Ernestina,RS,4307054,nome
+8641,Erval Grande,RS,4307203,nome
+8643,Erval Seco,RS,4307302,nome
+8645,Esmeralda,RS,4307401,nome
+0980,Esperança do Sul,RS,4307450,nome
+8647,Espumoso,RS,4307500,nome
+7301,Estação,RS,4307559,nome
+8649,Estância Velha,RS,4307609,nome
+8651,Esteio,RS,4307708,nome
+8653,Estrela,RS,4307807,nome
+0982,Estrela Velha,RS,4307815,nome
+8413,Eugênio de Castro,RS,4307831,nome
+8411,Fagundes Varela,RS,4307864,nome
+8655,Farroupilha,RS,4307906,nome
+8657,Faxinal do Soturno,RS,4308003,nome
+8409,Faxinalzinho,RS,4308052,nome
+0984,Fazenda Vilanova,RS,4308078,nome
+8659,Feliz,RS,4308102,nome
+8661,Flores da Cunha,RS,4308201,nome
+0986,Floriano Peixoto,RS,4308250,nome
+8663,Fontoura Xavier,RS,4308300,nome
+8665,Formigueiro,RS,4308409,nome
+1142,Forquetinha,RS,4308433,nome
+9827,Fortaleza dos Valos,RS,4308458,nome
+8667,Frederico Westphalen,RS,4308508,nome
+8669,Garibaldi,RS,4308607,nome
+6081,Garruchos,RS,4308656,nome
+8671,Gaurama,RS,4308706,nome
+8673,General Câmara,RS,4308805,nome
+5799,Gentil,RS,4308854,nome
+8677,Getúlio Vargas,RS,4308904,nome
+8679,Giruá,RS,4309001,nome
+8407,Glorinha,RS,4309050,nome
+8681,Gramado,RS,4309100,nome
+5949,Gramado dos Loureiros,RS,4309126,nome
+5763,Gramado Xavier,RS,4309159,nome
+8683,Gravataí,RS,4309209,nome
+8405,Guabiju,RS,4309258,nome
+8685,Guaíba,RS,4309308,nome
+8687,Guaporé,RS,4309407,nome
+8689,Guarani das Missões,RS,4309506,nome
+8403,Harmonia,RS,4309555,nome
+8639,Herval,RS,4307104,nome
+0988,Herveiras,RS,4309571,nome
+8691,Horizontina,RS,4309605,nome
+6085,Hulha Negra,RS,4309654,nome
+8695,Humaitá,RS,4309704,nome
+8401,Ibarama,RS,4309753,nome
+8697,Ibiaçá,RS,4309803,nome
+8699,Ibiraiaras,RS,4309902,nome
+7299,Ibirapuitã,RS,4309951,nome
+8701,Ibirubá,RS,4310009,nome
+8703,Igrejinha,RS,4310108,nome
+8705,Ijuí,RS,4310207,nome
+8707,Ilópolis,RS,4310306,nome
+7297,Imbé,RS,4310330,nome
+7295,Imigrante,RS,4310363,nome
+8709,Independência,RS,4310405,nome
+6051,Inhacorá,RS,4310413,nome
+8399,Ipê,RS,4310439,nome
+7399,Ipiranga do Sul,RS,4310462,nome
+8711,Iraí,RS,4310504,nome
+0990,Itaara,RS,4310538,nome
+7397,Itacurubi,RS,4310553,nome
+6027,Itapuca,RS,4310579,nome
+8713,Itaqui,RS,4310603,nome
+1144,Itati,RS,4310652,nome
+8715,Itatiba do Sul,RS,4310702,nome
+7395,Ivorá,RS,4310751,nome
+8717,Ivoti,RS,4310801,nome
+7393,Jaboticaba,RS,4310850,nome
+1146,Jacuizinho,RS,4310876,nome
+8719,Jacutinga,RS,4310900,nome
+8721,Jaguarão,RS,4311007,nome
+8723,Jaguari,RS,4311106,nome
+7391,Jaquirana,RS,4311122,nome
+0992,Jari,RS,4311130,nome
+9829,Jóia,RS,4311155,nome
+8725,Júlio de Castilhos,RS,4311205,nome
+1148,Lagoa Bonita do Sul,RS,4311239,nome
+5951,Lagoa dos Três Cantos,RS,4311270,nome
+8727,Lagoa Vermelha,RS,4311304,nome
+7389,Lagoão,RS,4311254,nome
+8729,Lajeado,RS,4311403,nome
+5983,Lajeado do Bugre,RS,4311429,nome
+8731,Lavras do Sul,RS,4311502,nome
+8733,Liberato Salzano,RS,4311601,nome
+6017,Lindolfo Collor,RS,4311627,nome
+6047,Linha Nova,RS,4311643,nome
+0994,Maçambara,RS,4311718,nome
+8735,Machadinho,RS,4311700,nome
+0996,Mampituba,RS,4311734,nome
+6079,Manoel Viana,RS,4311759,nome
+5783,Maquiné,RS,4311775,nome
+6039,Maratá,RS,4311791,nome
+8737,Marau,RS,4311809,nome
+8739,Marcelino Ramos,RS,4311908,nome
+5759,Mariana Pimentel,RS,4311981,nome
+8741,Mariano Moro,RS,4312005,nome
+0998,Marques de Souza,RS,4312054,nome
+8743,Mata,RS,4312104,nome
+5931,Mato Castelhano,RS,4312138,nome
+6031,Mato Leitão,RS,4312153,nome
+1150,Mato Queimado,RS,4312179,nome
+8745,Maximiliano de Almeida,RS,4312203,nome
+5773,Minas do Leão,RS,4312252,nome
+8747,Miraguaí,RS,4312302,nome
+7387,Montauri,RS,4312351,nome
+1000,Monte Alegre dos Campos,RS,4312377,nome
+5993,Monte Belo do Sul,RS,4312385,nome
+8749,Montenegro,RS,4312401,nome
+5933,Mormaço,RS,4312427,nome
+5775,Morrinhos do Sul,RS,4312443,nome
+7385,Morro Redondo,RS,4312450,nome
+6019,Morro Reuter,RS,4312476,nome
+8751,Mostardas,RS,4312500,nome
+8753,Muçum,RS,4312609,nome
+1002,Muitos Capões,RS,4312617,nome
+5935,Muliterno,RS,4312625,nome
+8755,Não-Me-Toque,RS,4312658,nome
+5937,Nicolau Vergueiro,RS,4312674,nome
+8757,Nonoai,RS,4312708,nome
+7383,Nova Alvorada,RS,4312757,nome
+8759,Nova Araçá,RS,4312807,nome
+8761,Nova Bassano,RS,4312906,nome
+5953,Nova Boa Vista,RS,4312955,nome
+8763,Nova Bréscia,RS,4313003,nome
+1004,Nova Candelária,RS,4313011,nome
+7381,Nova Esperança do Sul,RS,4313037,nome
+7379,Nova Hartz,RS,4313060,nome
+5991,Nova Pádua,RS,4313086,nome
+8765,Nova Palma,RS,4313102,nome
+8767,Nova Petrópolis,RS,4313201,nome
+8769,Nova Prata,RS,4313300,nome
+1006,Nova Ramada,RS,4313334,nome
+7377,Nova Roma do Sul,RS,4313359,nome
+5757,Nova Santa Rita,RS,4313375,nome
+5985,Novo Barreiro,RS,4313490,nome
+1008,Novo Cabrais,RS,4313391,nome
+8771,Novo Hamburgo,RS,4313409,nome
+6057,Novo Machado,RS,4313425,nome
+5973,Novo Tiradentes,RS,4313441,nome
+1152,Novo Xingu,RS,4313466,nome
+8773,Osório,RS,4313508,nome
+8775,Paim Filho,RS,4313607,nome
+8967,Palmares do Sul,RS,4313656,nome
+8777,Palmeira das Missões,RS,4313706,nome
+8779,Palmitinho,RS,4313805,nome
+8781,Panambi,RS,4313904,nome
+7375,Pantano Grande,RS,4313953,nome
+8783,Paraí,RS,4314001,nome
+7373,Paraíso do Sul,RS,4314027,nome
+6041,Pareci Novo,RS,4314035,nome
+9825,Parobé,RS,4314050,nome
+1010,Passa Sete,RS,4314068,nome
+5765,Passo do Sobrado,RS,4314076,nome
+8785,Passo Fundo,RS,4314100,nome
+1154,Paulo Bento,RS,4314134,nome
+7371,Paverama,RS,4314159,nome
+1156,Pedras Altas,RS,4314175,nome
+8787,Pedro Osório,RS,4314209,nome
+8789,Pejuçara,RS,4314308,nome
+8791,Pelotas,RS,4314407,nome
+6021,Picada Café,RS,4314423,nome
+7369,Pinhal,RS,4314456,nome
+1158,Pinhal da Serra,RS,4314464,nome
+5787,Pinhal Grande,RS,4314472,nome
+5975,Pinheirinho do Vale,RS,4314498,nome
+8793,Pinheiro Machado,RS,4314506,nome
+1160,Pinto Bandeira,RS,4314548,nome
+7367,Pirapó,RS,4314555,nome
+8795,Piratini,RS,4314605,nome
+8797,Planalto,RS,4314704,nome
+7365,Poço das Antas,RS,4314753,nome
+5939,Pontão,RS,4314779,nome
+5967,Ponte Preta,RS,4314787,nome
+8799,Portão,RS,4314803,nome
+8801,Porto Alegre,RS,4314902,nome
+8803,Porto Lucena,RS,4315008,nome
+6065,Porto Mauá,RS,4315057,nome
+6067,Porto Vera Cruz,RS,4315073,nome
+8805,Porto Xavier,RS,4315107,nome
+7363,Pouso Novo,RS,4315131,nome
+6023,Presidente Lucena,RS,4315149,nome
+7361,Progresso,RS,4315156,nome
+7359,Protásio Alves,RS,4315172,nome
+8807,Putinga,RS,4315206,nome
+8809,Quaraí,RS,4315305,nome
+1162,Quatro Irmãos,RS,4315313,nome
+5789,Quevedos,RS,4315321,nome
+7357,Quinze de Novembro,RS,4315354,nome
+8811,Redentora,RS,4315404,nome
+7355,Relvado,RS,4315453,nome
+8813,Restinga Seca,RS,4315503,nome
+5955,Rio dos Índios,RS,4315552,nome
+8815,Rio Grande,RS,4315602,nome
+8817,Rio Pardo,RS,4315701,nome
+7353,Riozinho,RS,4315750,nome
+8819,Roca Sales,RS,4315800,nome
+8821,Rodeio Bonito,RS,4315909,nome
+1164,Rolador,RS,4315958,nome
+8823,Rolante,RS,4316006,nome
+8825,Ronda Alta,RS,4316105,nome
+8827,Rondinha,RS,4316204,nome
+8829,Roque Gonzales,RS,4316303,nome
+8831,Rosário do Sul,RS,4316402,nome
+5987,Sagrada Família,RS,4316428,nome
+7339,Saldanha Marinho,RS,4316436,nome
+8975,Salto do Jacuí,RS,4316451,nome
+6061,Salvador das Missões,RS,4316477,nome
+8833,Salvador do Sul,RS,4316501,nome
+8835,Sananduva,RS,4316600,nome
+8837,Santa Bárbara do Sul,RS,4316709,nome
+1166,Santa Cecília do Sul,RS,4316733,nome
+6033,Santa Clara do Sul,RS,4316758,nome
+8839,Santa Cruz do Sul,RS,4316808,nome
+1168,Santa Margarida do Sul,RS,4316972,nome
+8841,Santa Maria,RS,4316907,nome
+7337,Santa Maria do Herval,RS,4316956,nome
+8847,Santa Rosa,RS,4317202,nome
+5995,Santa Tereza,RS,4317251,nome
+8849,Santa Vitória do Palmar,RS,4317301,nome
+8843,Santana da Boa Vista,RS,4317004,nome
+8845,Santana do Livramento,RS,4317103,nome antigo ou grafia (Fase II)
+8851,Santiago,RS,4317400,nome
+8853,Santo Ângelo,RS,4317509,nome
+8855,Santo Antônio da Patrulha,RS,4317608,nome
+8857,Santo Antônio das Missões,RS,4317707,nome
+5941,Santo Antônio do Palma,RS,4317558,nome
+5957,Santo Antônio do Planalto,RS,4317756,nome
+8859,Santo Augusto,RS,4317806,nome
+8861,Santo Cristo,RS,4317905,nome
+5977,Santo Expedito do Sul,RS,4317954,nome
+8863,São Borja,RS,4318002,nome
+7351,São Domingos do Sul,RS,4318051,nome
+8865,São Francisco de Assis,RS,4318101,nome
+8867,São Francisco de Paula,RS,4318200,nome
+8869,São Gabriel,RS,4318309,nome
+8871,São Jerônimo,RS,4318408,nome
+7349,São João da Urtiga,RS,4318424,nome
+5791,São João do Polêsine,RS,4318432,nome
+7347,São Jorge,RS,4318440,nome
+5989,São José das Missões,RS,4318457,nome
+7345,São José do Herval,RS,4318465,nome
+7343,São José do Hortêncio,RS,4318481,nome
+6059,São José do Inhacorá,RS,4318499,nome
+8873,São José do Norte,RS,4318507,nome
+8875,São José do Ouro,RS,4318606,nome
+1170,São José do Sul,RS,4318614,nome
+6015,São José dos Ausentes,RS,4318622,nome
+8877,São Leopoldo,RS,4318705,nome
+8879,São Lourenço do Sul,RS,4318804,nome
+8881,São Luiz Gonzaga,RS,4318903,nome
+8883,São Marcos,RS,4319000,nome
+8885,São Martinho,RS,4319109,nome
+5793,São Martinho da Serra,RS,4319125,nome
+7341,São Miguel das Missões,RS,4319158,nome
+8887,São Nicolau,RS,4319208,nome
+8889,São Paulo das Missões,RS,4319307,nome
+6043,São Pedro da Serra,RS,4319356,nome
+1172,São Pedro das Missões,RS,4319364,nome
+6063,São Pedro do Butiá,RS,4319372,nome
+8891,São Pedro do Sul,RS,4319406,nome
+8893,São Sebastião do Caí,RS,4319505,nome
+8895,São Sepé,RS,4319604,nome
+8897,São Valentim,RS,4319703,nome
+5997,São Valentim do Sul,RS,4319711,nome
+6075,São Valério do Sul,RS,4319737,nome
+7293,São Vendelino,RS,4319752,nome
+8675,São Vicente do Sul,RS,4319802,nome
+8899,Sapiranga,RS,4319901,nome
+8901,Sapucaia do Sul,RS,4320008,nome
+8903,Sarandi,RS,4320107,nome
+8905,Seberi,RS,4320206,nome
+7335,Sede Nova,RS,4320230,nome
+7317,Segredo,RS,4320263,nome
+8907,Selbach,RS,4320305,nome
+1012,Senador Salgado Filho,RS,4320321,nome
+5781,Sentinela do Sul,RS,4320354,nome
+8909,Serafina Corrêa,RS,4320404,nome
+6035,Sério,RS,4320453,nome
+8911,Sertão,RS,4320503,nome
+5761,Sertão Santana,RS,4320552,nome
+1014,Sete de Setembro,RS,4320578,nome
+8913,Severiano de Almeida,RS,4320602,nome
+7315,Silveira Martins,RS,4320651,nome
+5767,Sinimbu,RS,4320677,nome
+8917,Sobradinho,RS,4320701,nome
+8919,Soledade,RS,4320800,nome
+1016,Tabaí,RS,4320859,nome
+8921,Tapejara,RS,4320909,nome
+8923,Tapera,RS,4321006,nome
+8925,Tapes,RS,4321105,nome
+8927,Taquara,RS,4321204,nome
+8929,Taquari,RS,4321303,nome
+7313,Taquaruçu do Sul,RS,4321329,nome
+8971,Tavares,RS,4321352,nome
+8931,Tenente Portela,RS,4321402,nome
+7333,Terra de Areia,RS,4321436,nome
+9821,Teutônia,RS,4321451,nome
+1174,Tio Hugo,RS,4321469,nome
+6077,Tiradentes do Sul,RS,4321477,nome
+1018,Toropi,RS,4321493,nome
+8933,Torres,RS,4321501,nome
+8935,Tramandaí,RS,4321600,nome
+6037,Travesseiro,RS,4321626,nome
+7331,Três Arroios,RS,4321634,nome
+7329,Três Cachoeiras,RS,4321667,nome
+8937,Três Coroas,RS,4321709,nome
+8939,Três de Maio,RS,4321808,nome
+5777,Três Forquilhas,RS,4321832,nome
+7327,Três Palmeiras,RS,4321857,nome
+8941,Três Passos,RS,4321907,nome
+7325,Trindade do Sul,RS,4321956,nome
+8943,Triunfo,RS,4322004,nome
+8945,Tucunduva,RS,4322103,nome
+7323,Tunas,RS,4322152,nome
+5979,Tupanci do Sul,RS,4322186,nome
+8947,Tupanciretã,RS,4322202,nome
+7321,Tupandi,RS,4322251,nome
+8949,Tuparendi,RS,4322301,nome
+1020,Turuçu,RS,4322327,nome
+1022,Ubiretama,RS,4322343,nome
+5999,União da Serra,RS,4322350,nome
+1024,Unistalda,RS,4322376,nome
+8951,Uruguaiana,RS,4322400,nome
+8953,Vacaria,RS,4322509,nome
+5769,Vale do Sol,RS,4322533,nome
+6049,Vale Real,RS,4322541,nome
+1026,Vale Verde,RS,4322525,nome
+7319,Vanini,RS,4322558,nome
+8955,Venâncio Aires,RS,4322608,nome
+8957,Vera Cruz,RS,4322707,nome
+8959,Veranópolis,RS,4322806,nome
+1028,Vespasiano Correa,RS,4322855,nome
+8961,Viadutos,RS,4322905,nome
+8963,Viamão,RS,4323002,nome
+8965,Vicente Dutra,RS,4323101,nome
+8969,Victor Graeff,RS,4323200,nome
+7311,Vila Flores,RS,4323309,nome
+1030,Vila Lângaro,RS,4323358,nome
+7309,Vila Maria,RS,4323408,nome
+5795,Vila Nova do Sul,RS,4323457,nome
+7307,Vista Alegre,RS,4323507,nome
+7305,Vista Alegre do Prata,RS,4323606,nome
+7303,Vista Gaúcha,RS,4323705,nome
+6053,Vitória das Missões,RS,4323754,nome
+1176,Westfalia,RS,4323770,nome
+5785,Xangri-lá,RS,4323804,nome
+9939,Abdon Batista,SC,4200051,nome
+8001,Abelardo Luz,SC,4200101,nome
+8003,Agrolândia,SC,4200200,nome
+8005,Agronômica,SC,4200309,nome
+8007,Água Doce,SC,4200408,nome
+8009,Águas de Chapecó,SC,4200507,nome
+5577,Águas Frias,SC,4200556,nome
+8011,Águas Mornas,SC,4200606,nome
+8013,Alfredo Wagner,SC,4200705,nome
+0886,Alto Bela Vista,SC,4200754,nome
+8015,Anchieta,SC,4200804,nome
+8017,Angelina,SC,4200903,nome
+8019,Anita Garibaldi,SC,4201000,nome
+8021,Anitápolis,SC,4201109,nome
+8023,Antônio Carlos,SC,4201208,nome
+9941,Apiúna,SC,4201257,nome
+5597,Arabutã,SC,4201273,nome
+8025,Araquari,SC,4201307,nome
+8027,Araranguá,SC,4201406,nome
+8029,Armazém,SC,4201505,nome
+8031,Arroio Trinta,SC,4201604,nome
+5599,Arvoredo,SC,4201653,nome
+8033,Ascurra,SC,4201703,nome
+8035,Atalanta,SC,4201802,nome
+8037,Aurora,SC,4201901,nome
+0888,Balneário Arroio do Silva,SC,4201950,nome
+5549,Balneário Barra do Sul,SC,4202057,nome
+8039,Balneário Camboriú,SC,4202008,nome
+0890,Balneário Gaivota,SC,4202073,nome
+1192,Balneário Rincão,SC,4220000,nome
+0892,Bandeirante,SC,4202081,nome
+0894,Barra Bonita,SC,4202099,nome
+8041,Barra Velha,SC,4202107,nome
+0896,Bela Vista do Toldo,SC,4202131,nome
+5745,Belmonte,SC,4202156,nome
+8043,Benedito Novo,SC,4202206,nome
+8045,Biguaçu,SC,4202305,nome
+8047,Blumenau,SC,4202404,nome
+0898,Bocaina do Sul,SC,4202438,nome
+8389,Bom Jardim da Serra,SC,4202503,nome
+0900,Bom Jesus,SC,4202537,nome
+0902,Bom Jesus do Oeste,SC,4202578,nome
+8049,Bom Retiro,SC,4202602,nome
+5537,Bombinhas,SC,4202453,nome
+8051,Botuverá,SC,4202701,nome
+8053,Braço do Norte,SC,4202800,nome
+5557,Braço do Trombudo,SC,4202859,nome
+0904,Brunópolis,SC,4202875,nome
+8055,Brusque,SC,4202909,nome
+8057,Caçador,SC,4203006,nome
+8059,Caibi,SC,4203105,nome
+5553,Calmon,SC,4203154,nome
+8061,Camboriú,SC,4203204,nome
+8063,Campo Alegre,SC,4203303,nome
+8065,Campo Belo do Sul,SC,4203402,nome
+8067,Campo Erê,SC,4203501,nome
+8069,Campos Novos,SC,4203600,nome
+8071,Canelinha,SC,4203709,nome
+8073,Canoinhas,SC,4203808,nome
+0906,Capão Alto,SC,4203253,nome
+8075,Capinzal,SC,4203907,nome
+5545,Capivari de Baixo,SC,4203956,nome
+8077,Catanduvas,SC,4204004,nome
+8079,Caxambu do Sul,SC,4204103,nome
+9943,Celso Ramos,SC,4204152,nome
+5567,Cerro Negro,SC,4204178,nome
+0908,Chapadão do Lageado,SC,4204194,nome
+8081,Chapecó,SC,4204202,nome
+5543,Cocal do Sul,SC,4204251,nome
+8083,Concórdia,SC,4204301,nome
+5579,Cordilheira Alta,SC,4204350,nome
+8085,Coronel Freitas,SC,4204400,nome
+5735,Coronel Martins,SC,4204459,nome
+8395,Correia Pinto,SC,4204558,nome
+8087,Corupá,SC,4204509,nome
+8089,Criciúma,SC,4204608,nome
+8091,Cunha Porã,SC,4204707,nome
+0910,Cunhataí,SC,4204756,nome
+8093,Curitibanos,SC,4204806,nome
+8095,Descanso,SC,4204905,nome
+8097,Dionísio Cerqueira,SC,4205001,nome
+8099,Dona Emma,SC,4205100,nome
+9945,Doutor Pedrinho,SC,4205159,nome
+0912,Entre Rios,SC,4205175,nome
+0914,Ermo,SC,4205191,nome
+8101,Erval Velho,SC,4205209,nome
+8103,Faxinal dos Guedes,SC,4205308,nome
+0916,Flor do Sertão,SC,4205357,nome
+8105,Florianópolis,SC,4205407,nome
+5581,Formosa do Sul,SC,4205431,nome
+0973,Forquilhinha,SC,4205456,nome
+8107,Fraiburgo,SC,4205506,nome
+0918,Frei Rogério,SC,4205555,nome
+8109,Galvão,SC,4205605,nome
+8113,Garopaba,SC,4205704,nome
+8115,Garuva,SC,4205803,nome
+8117,Gaspar,SC,4205902,nome
+8111,Governador Celso Ramos,SC,4206009,nome
+8119,Grão Pará,SC,4206108,nome
+8121,Gravatal,SC,4206207,nome
+8123,Guabiruba,SC,4206306,nome
+8125,Guaraciaba,SC,4206405,nome
+8127,Guaramirim,SC,4206504,nome
+8129,Guarujá do Sul,SC,4206603,nome
+5583,Guatambú,SC,4206652,nome
+8131,Herval d'Oeste,SC,4206702,nome
+0920,Ibiam,SC,4206751,nome
+8133,Ibicaré,SC,4206801,nome
+8135,Ibirama,SC,4206900,nome
+8137,Içara,SC,4207007,nome
+8139,Ilhota,SC,4207106,nome
+8141,Imaruí,SC,4207205,nome
+8143,Imbituba,SC,4207304,nome
+8145,Imbuia,SC,4207403,nome
+8147,Indaial,SC,4207502,nome
+0922,Iomerê,SC,4207577,nome
+8149,Ipira,SC,4207601,nome
+9951,Iporã do Oeste,SC,4207650,nome
+5737,Ipuaçu,SC,4207684,nome
+8151,Ipumirim,SC,4207700,nome
+9953,Iraceminha,SC,4207759,nome
+8153,Irani,SC,4207809,nome
+5585,Irati,SC,4207858,nome
+8155,Irineópolis,SC,4207908,nome
+8157,Itá,SC,4208005,nome
+8159,Itaiópolis,SC,4208104,nome
+8161,Itajaí,SC,4208203,nome
+8163,Itapema,SC,4208302,nome
+8165,Itapiranga,SC,4208401,nome
+9985,Itapoá,SC,4208450,nome
+8167,Ituporanga,SC,4208500,nome
+8169,Jaborá,SC,4208609,nome
+8171,Jacinto Machado,SC,4208708,nome
+8173,Jaguaruna,SC,4208807,nome
+8175,Jaraguá do Sul,SC,4208906,nome
+5587,Jardinópolis,SC,4208955,nome
+8177,Joaçaba,SC,4209003,nome
+8179,Joinville,SC,4209102,nome
+9957,José Boiteux,SC,4209151,nome
+0924,Jupiá,SC,4209177,nome
+8181,Lacerdópolis,SC,4209201,nome
+8183,Lages,SC,4209300,nome
+8185,Laguna,SC,4209409,nome
+5739,Lajeado Grande,SC,4209458,nome
+8187,Laurentino,SC,4209508,nome
+8189,Lauro Muller,SC,4209607,nome
+8191,Lebon Régis,SC,4209706,nome
+8193,Leoberto Leal,SC,4209805,nome
+9961,Lindóia do Sul,SC,4209854,nome
+8195,Lontras,SC,4209904,nome
+8197,Luiz Alves,SC,4210001,nome
+0926,Luzerna,SC,4210035,nome
+5575,Macieira,SC,4210050,nome
+8199,Mafra,SC,4210100,nome
+8201,Major Gercino,SC,4210209,nome
+8203,Major Vieira,SC,4210308,nome
+8391,Maracajá,SC,4210407,nome
+8205,Maravilha,SC,4210506,nome
+9963,Marema,SC,4210555,nome
+8207,Massaranduba,SC,4210605,nome
+8209,Matos Costa,SC,4210704,nome
+8211,Meleiro,SC,4210803,nome
+5559,Mirim Doce,SC,4210852,nome
+8213,Modelo,SC,4210902,nome
+8215,Mondaí,SC,4211009,nome
+5561,Monte Carlo,SC,4211058,nome
+8217,Monte Castelo,SC,4211108,nome
+8219,Morro da Fumaça,SC,4211207,nome
+5539,Morro Grande,SC,4211256,nome
+8221,Navegantes,SC,4211306,nome
+8223,Nova Erechim,SC,4211405,nome
+5589,Nova Itaberaba,SC,4211454,nome
+8225,Nova Trento,SC,4211504,nome
+8227,Nova Veneza,SC,4211603,nome
+5591,Novo Horizonte,SC,4211652,nome
+8229,Orleans,SC,4211702,nome
+8397,Otacílio Costa,SC,4211751,nome
+8231,Ouro,SC,4211801,nome
+5741,Ouro Verde,SC,4211850,nome
+0928,Paial,SC,4211876,nome
+0930,Painel,SC,4211892,nome
+8233,Palhoça,SC,4211900,nome
+8235,Palma Sola,SC,4212007,nome
+0932,Palmeira,SC,4212056,nome
+8237,Palmitos,SC,4212106,nome
+8239,Papanduva,SC,4212205,nome
+5747,Paraíso,SC,4212239,nome
+5541,Passo de Torres,SC,4212254,nome
+5743,Passos Maia,SC,4212270,nome
+8241,Paulo Lopes,SC,4212304,nome
+8243,Pedras Grandes,SC,4212403,nome
+8245,Penha,SC,4212502,nome
+8247,Peritiba,SC,4212601,nome
+1194,Pescaria Brava,SC,4212650,nome
+8249,Petrolândia,SC,4212700,nome
+8251,Balneário Piçarras,SC,4212809,nome
+8253,Pinhalzinho,SC,4212908,nome
+8255,Pinheiro Preto,SC,4213005,nome
+8257,Piratuba,SC,4213104,nome
+5593,Planalto Alegre,SC,4213153,nome
+8259,Pomerode,SC,4213203,nome
+8261,Ponte Alta,SC,4213302,nome
+5569,Ponte Alta do Norte,SC,4213351,nome
+8263,Ponte Serrada,SC,4213401,nome
+8265,Porto Belo,SC,4213500,nome
+8267,Porto União,SC,4213609,nome
+8269,Pouso Redondo,SC,4213708,nome
+8271,Praia Grande,SC,4213807,nome
+8273,Presidente Castello Branco,SC,4213906,nome
+8275,Presidente Getúlio,SC,4214003,nome
+8277,Presidente Nereu,SC,4214102,nome
+0934,Princesa,SC,4214151,nome
+8279,Quilombo,SC,4214201,nome
+8281,Rancho Queimado,SC,4214300,nome
+8283,Rio das Antas,SC,4214409,nome
+8285,Rio do Campo,SC,4214508,nome
+8287,Rio do Oeste,SC,4214607,nome
+8291,Rio do Sul,SC,4214805,nome
+8289,Rio dos Cedros,SC,4214706,nome
+8293,Rio Fortuna,SC,4214904,nome
+8295,Rio Negrinho,SC,4215000,nome
+5571,Rio Rufino,SC,4215059,nome
+5749,Riqueza,SC,4215075,nome
+8297,Rodeio,SC,4215109,nome
+8299,Romelândia,SC,4215208,nome
+8301,Salete,SC,4215307,nome
+0936,Saltinho,SC,4215356,nome
+8303,Salto Veloso,SC,4215406,nome
+5547,Sangão,SC,4215455,nome
+8305,Santa Cecília,SC,4215505,nome
+5751,Santa Helena,SC,4215554,nome
+8307,Santa Rosa de Lima,SC,4215604,nome
+9967,Santa Rosa do Sul,SC,4215653,nome
+5555,Santa Terezinha,SC,4215679,nome
+0938,Santa Terezinha do Progresso,SC,4215687,nome
+0940,Santiago do Sul,SC,4215695,nome
+8309,Santo Amaro da Imperatriz,SC,4215703,nome
+8311,São Bento do Sul,SC,4215802,nome
+0942,São Bernardino,SC,4215752,nome
+8313,São Bonifácio,SC,4215901,nome
+8315,São Carlos,SC,4216008,nome
+5573,São Cristovão do Sul,SC,4216057,nome
+8317,São Domingos,SC,4216107,nome
+8319,São Francisco do Sul,SC,4216206,nome
+8321,São João Batista,SC,4216305,nome
+5551,São João do Itaperiú,SC,4216354,nome
+5753,São João do Oeste,SC,4216255,nome
+8323,São João do Sul,SC,4216404,nome
+8325,São Joaquim,SC,4216503,nome
+8327,São José,SC,4216602,nome
+8329,São José do Cedro,SC,4216701,nome
+8331,São José do Cerrito,SC,4216800,nome
+8333,São Lourenço do Oeste,SC,4216909,nome
+8335,São Ludgero,SC,4217006,nome
+8337,São Martinho,SC,4217105,nome
+5755,São Miguel da Boa Vista,SC,4217154,nome
+8339,São Miguel do Oeste,SC,4217204,nome
+0944,São Pedro de Alcântara,SC,4217253,nome
+8341,Saudades,SC,4217303,nome
+8343,Schroeder,SC,4217402,nome
+8345,Seara,SC,4217501,nome
+9989,Serra Alta,SC,4217550,nome
+8347,Siderópolis,SC,4217600,nome
+8349,Sombrio,SC,4217709,nome
+5595,Sul Brasil,SC,4217758,nome
+8351,Taió,SC,4217808,nome
+8353,Tangará,SC,4217907,nome
+0946,Tigrinhos,SC,4217956,nome
+8355,Tijucas,SC,4218004,nome
+8393,Timbé do Sul,SC,4218103,nome
+8357,Timbó,SC,4218202,nome
+9971,Timbó Grande,SC,4218251,nome
+8359,Três Barras,SC,4218301,nome
+0948,Treviso,SC,4218350,nome
+8361,Treze de Maio,SC,4218400,nome
+8363,Treze Tílias,SC,4218509,nome
+8365,Trombudo Central,SC,4218608,nome
+8367,Tubarão,SC,4218707,nome
+9991,Tunápolis,SC,4218756,nome
+8369,Turvo,SC,4218806,nome
+9973,União do Oeste,SC,4218855,nome
+8371,Urubici,SC,4218905,nome
+9975,Urupema,SC,4218954,nome
+8373,Urussanga,SC,4219002,nome
+8375,Vargeão,SC,4219101,nome
+5563,Vargem,SC,4219150,nome
+5565,Vargem Bonita,SC,4219176,nome
+8377,Vidal Ramos,SC,4219200,nome
+8379,Videira,SC,4219309,nome
+9977,Vitor Meireles,SC,4219358,nome
+8381,Witmarsum,SC,4219408,nome
+8383,Xanxerê,SC,4219507,nome
+8385,Xavantina,SC,4219606,nome
+8387,Xaxim,SC,4219705,nome
+0950,Zortéa,SC,4219853,nome
+3101,Amparo de São Francisco,SE,2800100,similaridade (Fase I)
+3103,Aquidabã,SE,2800209,nome
+3105,Aracaju,SE,2800308,nome
+3107,Arauá,SE,2800407,nome
+3109,Areia Branca,SE,2800506,nome
+3111,Barra dos Coqueiros,SE,2800605,nome
+3115,Boquim,SE,2800670,nome
+3113,Brejo Grande,SE,2800704,nome
+3119,Campo do Brito,SE,2801009,nome
+3121,Canhoba,SE,2801108,nome
+3123,Canindé de São Francisco,SE,2801207,nome
+3125,Capela,SE,2801306,nome
+3127,Carira,SE,2801405,nome
+3129,Carmópolis,SE,2801504,nome
+3131,Cedro de São João,SE,2801603,nome
+3133,Cristinápolis,SE,2801702,nome
+3137,Cumbe,SE,2801900,nome
+3139,Divina Pastora,SE,2802007,nome
+3141,Estância,SE,2802106,nome
+3143,Feira Nova,SE,2802205,nome
+3145,Frei Paulo,SE,2802304,nome
+3149,Gararu,SE,2802403,nome
+3147,General Maynard,SE,2802502,nome
+3151,Gracho Cardoso,SE,2802601,nome antigo ou grafia (Fase II)
+3153,Ilha das Flores,SE,2802700,nome
+3155,Indiaroba,SE,2802809,nome
+3157,Itabaiana,SE,2802908,nome
+3159,Itabaianinha,SE,2803005,nome
+3161,Itabi,SE,2803104,nome
+3163,Itaporanga d'Ajuda,SE,2803203,nome
+3165,Japaratuba,SE,2803302,nome
+3167,Japoatã,SE,2803401,nome
+3169,Lagarto,SE,2803500,nome
+3171,Laranjeiras,SE,2803609,nome
+3173,Macambira,SE,2803708,nome
+3175,Malhada dos Bois,SE,2803807,nome
+3177,Malhador,SE,2803906,nome
+3179,Maruim,SE,2804003,nome
+3181,Moita Bonita,SE,2804102,nome
+3183,Monte Alegre de Sergipe,SE,2804201,nome
+3185,Muribeca,SE,2804300,nome
+3187,Neópolis,SE,2804409,nome
+3135,Nossa Senhora Aparecida,SE,2804458,nome
+3189,Nossa Senhora da Glória,SE,2804508,nome
+3191,Nossa Senhora das Dores,SE,2804607,nome
+3193,Nossa Senhora de Lourdes,SE,2804706,nome
+3195,Nossa Senhora do Socorro,SE,2804805,nome
+3197,Pacatuba,SE,2804904,nome
+3199,Pedra Mole,SE,2805000,nome
+3201,Pedrinhas,SE,2805109,nome
+3203,Pinhão,SE,2805208,nome
+3205,Pirambu,SE,2805307,nome
+3207,Poço Redondo,SE,2805406,nome
+3209,Poço Verde,SE,2805505,nome
+3211,Porto da Folha,SE,2805604,nome
+3213,Propriá,SE,2805703,nome
+3215,Riachão do Dantas,SE,2805802,nome
+3217,Riachuelo,SE,2805901,nome
+3219,Ribeirópolis,SE,2806008,nome
+3221,Rosário do Catete,SE,2806107,nome
+3223,Salgado,SE,2806206,nome
+3225,Santa Luzia do Itanhy,SE,2806305,nome
+3229,Santa Rosa de Lima,SE,2806503,nome
+2647,Santana do São Francisco,SE,2806404,nome
+3231,Santo Amaro das Brotas,SE,2806602,nome
+3233,São Cristóvão,SE,2806701,nome
+3235,São Domingos,SE,2806800,nome
+3237,São Francisco,SE,2806909,nome
+3239,São Miguel do Aleixo,SE,2807006,nome
+3241,Simão Dias,SE,2807105,nome
+3243,Siriri,SE,2807204,nome
+3245,Telha,SE,2807303,nome
+3247,Tobias Barreto,SE,2807402,nome
+3249,Tomar do Geru,SE,2807501,nome
+3251,Umbaúba,SE,2807600,nome
+6101,Adamantina,SP,3500105,nome
+6103,Adolfo,SP,3500204,nome
+6105,Aguaí,SP,3500303,nome
+6107,Águas da Prata,SP,3500402,nome
+6109,Águas de Lindóia,SP,3500501,nome
+7019,Águas de Santa Bárbara,SP,3500550,nome
+6111,Águas de São Pedro,SP,3500600,nome
+6113,Agudos,SP,3500709,nome
+2995,Alambari,SP,3500758,nome
+6115,Alfredo Marcondes,SP,3500808,nome
+6117,Altair,SP,3500907,nome
+6119,Altinópolis,SP,3501004,nome
+6121,Alto Alegre,SP,3501103,nome
+3065,Alumínio,SP,3501152,nome
+6123,Álvares Florence,SP,3501202,nome
+6125,Álvares Machado,SP,3501301,nome
+6127,Álvaro de Carvalho,SP,3501400,nome
+6129,Alvinlândia,SP,3501509,nome
+6131,Americana,SP,3501608,nome
+6133,Américo Brasiliense,SP,3501707,nome
+6135,Américo de Campos,SP,3501806,nome
+6137,Amparo,SP,3501905,nome
+6139,Analândia,SP,3502002,nome
+6141,Andradina,SP,3502101,nome
+6143,Angatuba,SP,3502200,nome
+6145,Anhembi,SP,3502309,nome
+6147,Anhumas,SP,3502408,nome
+6149,Aparecida,SP,3502507,nome
+6151,Aparecida d'Oeste,SP,3502606,nome
+6153,Apiaí,SP,3502705,nome
+3067,Araçariguama,SP,3502754,nome
+6155,Araçatuba,SP,3502804,nome
+6157,Araçoiaba da Serra,SP,3502903,nome
+6159,Aramina,SP,3503000,nome
+6161,Arandu,SP,3503109,nome
+2991,Arapeí,SP,3503158,nome
+6163,Araraquara,SP,3503208,nome
+6165,Araras,SP,3503307,nome
+0790,Arco-Íris,SP,3503356,nome
+6167,Arealva,SP,3503406,nome
+6169,Areias,SP,3503505,nome
+6171,Areiópolis,SP,3503604,nome
+6173,Ariranha,SP,3503703,nome
+6175,Artur Nogueira,SP,3503802,nome
+6177,Arujá,SP,3503901,nome
+2981,Aspásia,SP,3503950,nome
+6179,Assis,SP,3504008,nome
+6181,Atibaia,SP,3504107,nome
+6183,Auriflama,SP,3504206,nome
+6185,Avaí,SP,3504305,nome
+6187,Avanhandava,SP,3504404,nome
+6189,Avaré,SP,3504503,nome
+6191,Bady Bassitt,SP,3504602,nome
+6193,Balbinos,SP,3504701,nome
+6195,Bálsamo,SP,3504800,nome
+6197,Bananal,SP,3504909,nome
+6201,Barão de Antonina,SP,3505005,nome
+6199,Barbosa,SP,3505104,nome
+6203,Bariri,SP,3505203,nome
+6205,Barra Bonita,SP,3505302,nome
+2997,Barra do Chapéu,SP,3505351,nome
+6207,Barra do Turvo,SP,3505401,nome
+6209,Barretos,SP,3505500,nome
+6211,Barrinha,SP,3505609,nome
+6213,Barueri,SP,3505708,nome
+6215,Bastos,SP,3505807,nome
+6217,Batatais,SP,3505906,nome
+6219,Bauru,SP,3506003,nome
+6221,Bebedouro,SP,3506102,nome
+6223,Bento de Abreu,SP,3506201,nome
+6225,Bernardino de Campos,SP,3506300,nome
+2965,Bertioga,SP,3506359,nome
+6227,Bilac,SP,3506409,nome
+6229,Birigui,SP,3506508,nome
+6231,Biritiba-Mirim,SP,3506607,nome
+6233,Boa Esperança do Sul,SP,3506706,nome
+6235,Bocaina,SP,3506805,nome
+6237,Bofete,SP,3506904,nome
+6239,Boituva,SP,3507001,nome
+6241,Bom Jesus dos Perdões,SP,3507100,nome
+3059,Bom Sucesso de Itararé,SP,3507159,nome
+6243,Borá,SP,3507209,nome
+6245,Boracéia,SP,3507308,nome
+6247,Borborema,SP,3507407,nome
+7247,Borebi,SP,3507456,nome
+6249,Botucatu,SP,3507506,nome
+6251,Bragança Paulista,SP,3507605,nome
+6255,Braúna,SP,3507704,nome
+0792,Brejo Alegre,SP,3507753,nome
+6257,Brodowski,SP,3507803,nome
+6259,Brotas,SP,3507902,nome
+6261,Buri,SP,3508009,nome
+6263,Buritama,SP,3508108,nome
+6265,Buritizal,SP,3508207,nome
+6267,Cabrália Paulista,SP,3508306,nome
+6269,Cabreúva,SP,3508405,nome
+6271,Caçapava,SP,3508504,nome
+6273,Cachoeira Paulista,SP,3508603,nome
+6275,Caconde,SP,3508702,nome
+6277,Cafelândia,SP,3508801,nome
+6279,Caiabu,SP,3508900,nome
+6281,Caieiras,SP,3509007,nome
+6283,Caiuá,SP,3509106,nome
+6285,Cajamar,SP,3509205,nome
+2967,Cajati,SP,3509254,nome
+6287,Cajobi,SP,3509304,nome
+6289,Cajuru,SP,3509403,nome
+2999,Campina do Monte Alegre,SP,3509452,nome
+6291,Campinas,SP,3509502,nome
+6293,Campo Limpo Paulista,SP,3509601,nome
+6295,Campos do Jordão,SP,3509700,nome
+6297,Campos Novos Paulista,SP,3509809,nome
+6299,Cananéia,SP,3509908,nome
+0794,Canas,SP,3509957,nome
+6301,Cândido Mota,SP,3510005,nome
+6303,Cândido Rodrigues,SP,3510104,nome
+2947,Canitar,SP,3510153,nome
+6305,Capão Bonito,SP,3510203,nome
+6307,Capela do Alto,SP,3510302,nome
+6309,Capivari,SP,3510401,nome
+6311,Caraguatatuba,SP,3510500,nome
+6313,Carapicuíba,SP,3510609,nome
+6315,Cardoso,SP,3510708,nome
+6317,Casa Branca,SP,3510807,nome
+6319,Cássia dos Coqueiros,SP,3510906,nome
+6321,Castilho,SP,3511003,nome
+6323,Catanduva,SP,3511102,nome
+6325,Catiguá,SP,3511201,nome
+6327,Cedral,SP,3511300,nome
+6329,Cerqueira César,SP,3511409,nome
+6331,Cerquilho,SP,3511508,nome
+6333,Cesário Lange,SP,3511607,nome
+6335,Charqueada,SP,3511706,nome
+6337,Chavantes,SP,3557204,nome
+6339,Clementina,SP,3511904,nome
+6341,Colina,SP,3512001,nome
+6343,Colômbia,SP,3512100,nome
+6345,Conchal,SP,3512209,nome
+6347,Conchas,SP,3512308,nome
+6349,Cordeirópolis,SP,3512407,nome
+6351,Coroados,SP,3512506,nome
+6353,Coronel Macedo,SP,3512605,nome
+6355,Corumbataí,SP,3512704,nome
+6357,Cosmópolis,SP,3512803,nome
+6359,Cosmorama,SP,3512902,nome
+6361,Cotia,SP,3513009,nome
+6363,Cravinhos,SP,3513108,nome
+6365,Cristais Paulista,SP,3513207,nome
+6367,Cruzália,SP,3513306,nome
+6369,Cruzeiro,SP,3513405,nome
+6371,Cubatão,SP,3513504,nome
+6373,Cunha,SP,3513603,nome
+6375,Descalvado,SP,3513702,nome
+6377,Diadema,SP,3513801,nome
+7249,Dirce Reis,SP,3513850,nome
+6379,Divinolândia,SP,3513900,nome
+6381,Dobrada,SP,3514007,nome
+6383,Dois Córregos,SP,3514106,nome
+6385,Dolcinópolis,SP,3514205,nome
+6387,Dourado,SP,3514304,nome
+6389,Dracena,SP,3514403,nome
+6391,Duartina,SP,3514502,nome
+6393,Dumont,SP,3514601,nome
+6395,Echaporã,SP,3514700,nome
+6397,Eldorado,SP,3514809,nome
+6399,Elias Fausto,SP,3514908,nome
+2975,Elisiário,SP,3514924,nome
+7251,Embaúba,SP,3514957,nome
+6401,Embu,SP,3515004,nome antigo ou grafia (Fase II)
+6403,Embu-Guaçu,SP,3515103,nome
+2961,Emilianópolis,SP,3515129,nome
+2949,Engenheiro Coelho,SP,3515152,nome
+6865,Espírito Santo do Pinhal,SP,3515186,nome
+7253,Espírito Santo do Turvo,SP,3515194,nome
+2959,Estiva Gerbi,SP,3557303,nome
+6407,Estrela do Norte,SP,3515301,nome
+6405,Estrela d'Oeste,SP,3515202,nome
+7255,Euclides da Cunha Paulista,SP,3515350,nome
+6409,Fartura,SP,3515400,nome
+6413,Fernando Prestes,SP,3515608,nome
+6411,Fernandópolis,SP,3515509,nome
+0796,Fernão,SP,3515657,nome
+6415,Ferraz de Vasconcelos,SP,3515707,nome
+6417,Flora Rica,SP,3515806,nome
+6419,Floreal,SP,3515905,nome
+6421,Flórida Paulista,SP,3516002,nome
+6423,Florínia,SP,3516101,similaridade (Fase I)
+6425,Franca,SP,3516200,nome
+6427,Francisco Morato,SP,3516309,nome
+6429,Franco da Rocha,SP,3516408,nome
+6431,Gabriel Monteiro,SP,3516507,nome
+6433,Gália,SP,3516606,nome
+6435,Garça,SP,3516705,nome
+6437,Gastão Vidigal,SP,3516804,nome
+0798,Gavião Peixoto,SP,3516853,nome
+6439,General Salgado,SP,3516903,nome
+6441,Getulina,SP,3517000,nome
+6443,Glicério,SP,3517109,nome
+6445,Guaiçara,SP,3517208,nome
+6447,Guaimbê,SP,3517307,nome
+6449,Guaíra,SP,3517406,nome
+6451,Guapiaçu,SP,3517505,nome
+6453,Guapiara,SP,3517604,nome
+6455,Guará,SP,3517703,nome
+6457,Guaraçaí,SP,3517802,nome
+6459,Guaraci,SP,3517901,nome
+6461,Guarani d'Oeste,SP,3518008,nome
+6463,Guarantã,SP,3518107,nome
+6465,Guararapes,SP,3518206,nome
+6467,Guararema,SP,3518305,nome
+6469,Guaratinguetá,SP,3518404,nome
+6471,Guareí,SP,3518503,nome
+6473,Guariba,SP,3518602,nome
+6475,Guarujá,SP,3518701,nome
+6477,Guarulhos,SP,3518800,nome
+7257,Guatapará,SP,3518859,nome
+6479,Guzolândia,SP,3518909,nome
+6481,Herculândia,SP,3519006,nome
+2953,Holambra,SP,3519055,nome
+2951,Hortolândia,SP,3519071,nome
+6483,Iacanga,SP,3519105,nome
+6485,Iacri,SP,3519204,nome
+7259,Iaras,SP,3519253,nome
+6487,Ibaté,SP,3519303,nome
+6489,Ibirá,SP,3519402,nome
+6491,Ibirarema,SP,3519501,nome
+6493,Ibitinga,SP,3519600,nome
+6495,Ibiúna,SP,3519709,nome
+6497,Icém,SP,3519808,nome
+6499,Iepê,SP,3519907,nome
+6501,Igaraçu do Tietê,SP,3520004,nome
+6503,Igarapava,SP,3520103,nome
+6505,Igaratá,SP,3520202,nome
+6507,Iguape,SP,3520301,nome
+2969,Ilha Comprida,SP,3520426,nome
+2943,Ilha Solteira,SP,3520442,nome
+6509,Ilhabela,SP,3520400,nome
+6511,Indaiatuba,SP,3520509,nome
+6513,Indiana,SP,3520608,nome
+6515,Indiaporã,SP,3520707,nome
+6517,Inúbia Paulista,SP,3520806,nome
+6519,Ipaussu,SP,3520905,nome
+6521,Iperó,SP,3521002,nome
+6523,Ipeúna,SP,3521101,nome
+0800,Ipiguá,SP,3521150,nome
+6525,Iporanga,SP,3521200,nome
+6527,Ipuã,SP,3521309,nome
+6529,Iracemápolis,SP,3521408,nome
+6531,Irapuã,SP,3521507,nome
+6533,Irapuru,SP,3521606,nome
+6535,Itaberá,SP,3521705,nome
+6537,Itaí,SP,3521804,nome
+6539,Itajobi,SP,3521903,nome
+6541,Itaju,SP,3522000,nome
+6543,Itanhaém,SP,3522109,nome
+3053,Itaóca,SP,3522158,nome
+6545,Itapecerica da Serra,SP,3522208,nome
+6547,Itapetininga,SP,3522307,nome
+6549,Itapeva,SP,3522406,nome
+6551,Itapevi,SP,3522505,nome
+6553,Itapira,SP,3522604,nome
+3055,Itapirapuã Paulista,SP,3522653,nome
+6555,Itápolis,SP,3522703,nome
+6557,Itaporanga,SP,3522802,nome
+6559,Itapuí,SP,3522901,nome
+6561,Itapura,SP,3523008,nome
+6563,Itaquaquecetuba,SP,3523107,nome
+6565,Itararé,SP,3523206,nome
+6567,Itariri,SP,3523305,nome
+6569,Itatiba,SP,3523404,nome
+6571,Itatinga,SP,3523503,nome
+6573,Itirapina,SP,3523602,nome
+6575,Itirapuã,SP,3523701,nome
+6577,Itobi,SP,3523800,nome
+6579,Itu,SP,3523909,nome
+6581,Itupeva,SP,3524006,nome
+6583,Ituverava,SP,3524105,nome
+6585,Jaborandi,SP,3524204,nome
+6587,Jaboticabal,SP,3524303,nome
+6589,Jacareí,SP,3524402,nome
+6591,Jaci,SP,3524501,nome
+6593,Jacupiranga,SP,3524600,nome
+6595,Jaguariúna,SP,3524709,nome
+6597,Jales,SP,3524808,nome
+6599,Jambeiro,SP,3524907,nome
+6601,Jandira,SP,3525003,nome
+6603,Jardinópolis,SP,3525102,nome
+6605,Jarinu,SP,3525201,nome
+6607,Jaú,SP,3525300,nome
+6609,Jeriquara,SP,3525409,nome
+6611,Joanópolis,SP,3525508,nome
+6613,João Ramalho,SP,3525607,nome
+6615,José Bonifácio,SP,3525706,nome
+6617,Júlio Mesquita,SP,3525805,nome
+0802,Jumirim,SP,3525854,nome
+6619,Jundiaí,SP,3525904,nome
+6621,Junqueirópolis,SP,3526001,nome
+6623,Juquiá,SP,3526100,nome
+6625,Juquitiba,SP,3526209,nome
+6627,Lagoinha,SP,3526308,nome
+6629,Laranjal Paulista,SP,3526407,nome
+6631,Lavínia,SP,3526506,nome
+6633,Lavrinhas,SP,3526605,nome
+6635,Leme,SP,3526704,nome
+6637,Lençóis Paulista,SP,3526803,nome
+6639,Limeira,SP,3526902,nome
+6641,Lindóia,SP,3527009,nome
+6643,Lins,SP,3527108,nome
+6645,Lorena,SP,3527207,nome
+2937,Lourdes,SP,3527256,nome
+6647,Louveira,SP,3527306,nome
+6649,Lucélia,SP,3527405,nome
+6651,Lucianópolis,SP,3527504,nome
+6653,Luís Antônio,SP,3527603,nome
+6655,Luiziânia,SP,3527702,nome
+6657,Lupércio,SP,3527801,nome
+6659,Lutécia,SP,3527900,nome
+6661,Macatuba,SP,3528007,nome
+6663,Macaubal,SP,3528106,nome
+6665,Macedônia,SP,3528205,nome
+6667,Magda,SP,3528304,nome
+6669,Mairinque,SP,3528403,nome
+6671,Mairiporã,SP,3528502,nome
+6673,Manduri,SP,3528601,nome
+6675,Marabá Paulista,SP,3528700,nome
+6677,Maracaí,SP,3528809,nome
+2977,Marapoama,SP,3528858,nome
+6679,Mariápolis,SP,3528908,nome
+6681,Marília,SP,3529005,nome
+6683,Marinópolis,SP,3529104,nome
+6685,Martinópolis,SP,3529203,nome
+6687,Matão,SP,3529302,nome
+6689,Mauá,SP,3529401,nome
+6691,Mendonça,SP,3529500,nome
+6693,Meridiano,SP,3529609,nome
+2983,Mesópolis,SP,3529658,nome
+6695,Miguelópolis,SP,3529708,nome
+6697,Mineiros do Tietê,SP,3529807,nome
+6701,Mira Estrela,SP,3530003,nome
+6699,Miracatu,SP,3529906,nome
+6703,Mirandópolis,SP,3530102,nome
+6705,Mirante do Paranapanema,SP,3530201,nome
+6707,Mirassol,SP,3530300,nome
+6709,Mirassolândia,SP,3530409,nome
+6711,Mococa,SP,3530508,nome
+6713,Mogi das Cruzes,SP,3530607,nome
+6715,Mogi Guaçu,SP,3530706,nome
+6717,Moji Mirim,SP,3530805,nome antigo ou grafia (Fase II)
+6719,Mombuca,SP,3530904,nome
+6721,Monções,SP,3531001,nome
+6723,Mongaguá,SP,3531100,nome
+6725,Monte Alegre do Sul,SP,3531209,nome
+6727,Monte Alto,SP,3531308,nome
+6729,Monte Aprazível,SP,3531407,nome
+6731,Monte Azul Paulista,SP,3531506,nome
+6733,Monte Castelo,SP,3531605,nome
+6737,Monte Mor,SP,3531803,nome
+6735,Monteiro Lobato,SP,3531704,nome
+6739,Morro Agudo,SP,3531902,nome
+6741,Morungaba,SP,3532009,nome
+7263,Motuca,SP,3532058,nome
+6743,Murutinga do Sul,SP,3532108,nome
+0804,Nantes,SP,3532157,nome
+6745,Narandiba,SP,3532207,nome
+6747,Natividade da Serra,SP,3532306,nome
+6749,Nazaré Paulista,SP,3532405,nome
+6751,Neves Paulista,SP,3532504,nome
+6753,Nhandeara,SP,3532603,nome
+6755,Nipoã,SP,3532702,nome
+6757,Nova Aliança,SP,3532801,nome
+3061,Nova Campina,SP,3532827,nome
+2985,Nova Canaã Paulista,SP,3532843,nome
+0806,Nova Castilho,SP,3532868,nome
+6759,Nova Europa,SP,3532900,nome
+6761,Nova Granada,SP,3533007,nome
+6763,Nova Guataporanga,SP,3533106,nome
+6765,Nova Independência,SP,3533205,nome
+6767,Nova Luzitânia,SP,3533304,nome
+6769,Nova Odessa,SP,3533403,nome
+2979,Novais,SP,3533254,nome
+6771,Novo Horizonte,SP,3533502,nome
+6773,Nuporanga,SP,3533601,nome
+6775,Ocauçu,SP,3533700,nome
+6777,Óleo,SP,3533809,nome
+6779,Olímpia,SP,3533908,nome
+6781,Onda Verde,SP,3534005,nome
+6783,Oriente,SP,3534104,nome
+6785,Orindiúva,SP,3534203,nome
+6787,Orlândia,SP,3534302,nome
+6789,Osasco,SP,3534401,nome
+6791,Oscar Bressane,SP,3534500,nome
+6793,Osvaldo Cruz,SP,3534609,nome
+6795,Ourinhos,SP,3534708,nome
+6797,Ouro Verde,SP,3534807,nome
+0808,Ouroeste,SP,3534757,nome
+6799,Pacaembu,SP,3534906,nome
+6801,Palestina,SP,3535002,nome
+6803,Palmares Paulista,SP,3535101,nome
+6805,Palmeira d'Oeste,SP,3535200,nome
+6807,Palmital,SP,3535309,nome
+6809,Panorama,SP,3535408,nome
+6811,Paraguaçu Paulista,SP,3535507,nome
+6813,Paraibuna,SP,3535606,nome
+6815,Paraíso,SP,3535705,nome
+6817,Paranapanema,SP,3535804,nome
+6819,Paranapuã,SP,3535903,nome
+6821,Parapuã,SP,3536000,nome
+6823,Pardinho,SP,3536109,nome
+6825,Pariquera-Açu,SP,3536208,nome
+2989,Parisi,SP,3536257,nome
+6827,Patrocínio Paulista,SP,3536307,nome
+6829,Paulicéia,SP,3536406,nome
+6831,Paulínia,SP,3536505,nome
+0810,Paulistânia,SP,3536570,nome
+6833,Paulo de Faria,SP,3536604,nome
+6835,Pederneiras,SP,3536703,nome
+6837,Pedra Bela,SP,3536802,nome
+6839,Pedranópolis,SP,3536901,nome
+6841,Pedregulho,SP,3537008,nome
+6843,Pedreira,SP,3537107,nome
+2963,Pedrinhas Paulista,SP,3537156,nome
+6845,Pedro de Toledo,SP,3537206,nome
+6847,Penápolis,SP,3537305,nome
+6849,Pereira Barreto,SP,3537404,nome
+6851,Pereiras,SP,3537503,nome
+6853,Peruíbe,SP,3537602,nome
+6855,Piacatu,SP,3537701,nome
+6857,Piedade,SP,3537800,nome
+6859,Pilar do Sul,SP,3537909,nome
+6861,Pindamonhangaba,SP,3538006,nome
+6863,Pindorama,SP,3538105,nome
+6867,Pinhalzinho,SP,3538204,nome
+6869,Piquerobi,SP,3538303,nome
+6871,Piquete,SP,3538501,nome
+6873,Piracaia,SP,3538600,nome
+6875,Piracicaba,SP,3538709,nome
+6877,Piraju,SP,3538808,nome
+6879,Pirajuí,SP,3538907,nome
+6881,Pirangi,SP,3539004,nome
+6883,Pirapora do Bom Jesus,SP,3539103,nome
+6885,Pirapozinho,SP,3539202,nome
+6887,Pirassununga,SP,3539301,nome
+6889,Piratininga,SP,3539400,nome
+6891,Pitangueiras,SP,3539509,nome
+6893,Planalto,SP,3539608,nome
+6895,Platina,SP,3539707,nome
+6897,Poá,SP,3539806,nome
+6899,Poloni,SP,3539905,nome
+6901,Pompéia,SP,3540002,nome
+6903,Pongaí,SP,3540101,nome
+6905,Pontal,SP,3540200,nome
+2987,Pontalinda,SP,3540259,nome
+6907,Pontes Gestal,SP,3540309,nome
+6909,Populina,SP,3540408,nome
+6911,Porangaba,SP,3540507,nome
+6913,Porto Feliz,SP,3540606,nome
+6915,Porto Ferreira,SP,3540705,nome
+2993,Potim,SP,3540754,nome
+6917,Potirendaba,SP,3540804,nome
+0812,Pracinha,SP,3540853,nome
+6919,Pradópolis,SP,3540903,nome
+6921,Praia Grande,SP,3541000,nome
+0814,Pratânia,SP,3541059,nome
+6923,Presidente Alves,SP,3541109,nome
+6925,Presidente Bernardes,SP,3541208,nome
+6927,Presidente Epitácio,SP,3541307,nome
+6929,Presidente Prudente,SP,3541406,nome
+6931,Presidente Venceslau,SP,3541505,nome
+6933,Promissão,SP,3541604,nome
+0816,Quadra,SP,3541653,nome
+6935,Quatá,SP,3541703,nome
+6937,Queiroz,SP,3541802,nome
+6939,Queluz,SP,3541901,nome
+6941,Quintana,SP,3542008,nome
+6943,Rafard,SP,3542107,nome
+6945,Rancharia,SP,3542206,nome
+6947,Redenção da Serra,SP,3542305,nome
+6949,Regente Feijó,SP,3542404,nome
+6951,Reginópolis,SP,3542503,nome
+6953,Registro,SP,3542602,nome
+6955,Restinga,SP,3542701,nome
+6957,Ribeira,SP,3542800,nome
+6959,Ribeirão Bonito,SP,3542909,nome
+6961,Ribeirão Branco,SP,3543006,nome
+6963,Ribeirão Corrente,SP,3543105,nome
+6965,Ribeirão do Sul,SP,3543204,nome
+0818,Ribeirão dos Índios,SP,3543238,nome
+3057,Ribeirão Grande,SP,3543253,nome
+6967,Ribeirão Pires,SP,3543303,nome
+6969,Ribeirão Preto,SP,3543402,nome
+6973,Rifaina,SP,3543600,nome
+6975,Rincão,SP,3543709,nome
+6977,Rinópolis,SP,3543808,nome
+6979,Rio Claro,SP,3543907,nome
+6981,Rio das Pedras,SP,3544004,nome
+6983,Rio Grande da Serra,SP,3544103,nome
+6985,Riolândia,SP,3544202,nome
+6971,Riversul,SP,3543501,nome
+7265,Rosana,SP,3544251,nome
+6987,Roseira,SP,3544301,nome
+6989,Rubiácea,SP,3544400,nome
+6991,Rubinéia,SP,3544509,nome
+6993,Sabino,SP,3544608,nome
+6995,Sagres,SP,3544707,nome
+6997,Sales,SP,3544806,nome
+6999,Sales Oliveira,SP,3544905,nome
+7001,Salesópolis,SP,3545001,nome
+7003,Salmourão,SP,3545100,nome
+5445,Saltinho,SP,3545159,nome
+7005,Salto,SP,3545209,nome
+7007,Salto de Pirapora,SP,3545308,nome
+7009,Salto Grande,SP,3545407,nome
+7011,Sandovalina,SP,3545506,nome
+7013,Santa Adélia,SP,3545605,nome
+7015,Santa Albertina,SP,3545704,nome
+7017,Santa Bárbara d'Oeste,SP,3545803,nome
+7021,Santa Branca,SP,3546009,nome
+7023,Santa Clara d'Oeste,SP,3546108,nome
+7025,Santa Cruz da Conceição,SP,3546207,nome
+0820,Santa Cruz da Esperança,SP,3546256,nome
+7027,Santa Cruz das Palmeiras,SP,3546306,nome
+7029,Santa Cruz do Rio Pardo,SP,3546405,nome
+7031,Santa Ernestina,SP,3546504,nome
+7033,Santa Fé do Sul,SP,3546603,nome
+7035,Santa Gertrudes,SP,3546702,nome
+7037,Santa Isabel,SP,3546801,nome
+7039,Santa Lúcia,SP,3546900,nome
+7041,Santa Maria da Serra,SP,3547007,nome
+7043,Santa Mercedes,SP,3547106,nome
+7051,Santa Rita do Passa Quatro,SP,3547502,nome
+7049,Santa Rita d'Oeste,SP,3547403,nome
+7053,Santa Rosa de Viterbo,SP,3547601,nome
+0822,Santa Salete,SP,3547650,nome
+7045,Santana da Ponte Pensa,SP,3547205,nome
+7047,Santana de Parnaíba,SP,3547304,nome
+7055,Santo Anastácio,SP,3547700,nome
+7057,Santo André,SP,3547809,nome
+7059,Santo Antônio da Alegria,SP,3547908,nome
+7061,Santo Antônio de Posse,SP,3548005,nome
+2939,Santo Antônio do Aracanguá,SP,3548054,nome
+7063,Santo Antônio do Jardim,SP,3548104,nome
+7065,Santo Antônio do Pinhal,SP,3548203,nome
+7067,Santo Expedito,SP,3548302,nome
+7069,Santópolis do Aguapeí,SP,3548401,nome
+7071,Santos,SP,3548500,nome
+7073,São Bento do Sapucaí,SP,3548609,nome
+7075,São Bernardo do Campo,SP,3548708,nome
+7077,São Caetano do Sul,SP,3548807,nome
+7079,São Carlos,SP,3548906,nome
+7081,São Francisco,SP,3549003,nome
+7083,São João da Boa Vista,SP,3549102,nome
+7085,São João das Duas Pontes,SP,3549201,nome
+2941,São João de Iracema,SP,3549250,nome
+7087,São João do Pau d'Alho,SP,3549300,nome
+7089,São Joaquim da Barra,SP,3549409,nome
+7091,São José da Bela Vista,SP,3549508,nome
+7093,São José do Barreiro,SP,3549607,nome
+7095,São José do Rio Pardo,SP,3549706,nome
+7097,São José do Rio Preto,SP,3549805,nome
+7099,São José dos Campos,SP,3549904,nome
+5447,São Lourenço da Serra,SP,3549953,nome
+7101,São Luís do Paraitinga,SP,3550001,similaridade (Fase I)
+7103,São Manuel,SP,3550100,nome
+7105,São Miguel Arcanjo,SP,3550209,nome
+7107,São Paulo,SP,3550308,nome
+7109,São Pedro,SP,3550407,nome
+7111,São Pedro do Turvo,SP,3550506,nome
+7113,São Roque,SP,3550605,nome
+7115,São Sebastião,SP,3550704,nome
+7117,São Sebastião da Grama,SP,3550803,nome
+7119,São Simão,SP,3550902,nome
+7121,São Vicente,SP,3551009,nome
+7123,Sarapuí,SP,3551108,nome
+7125,Sarutaiá,SP,3551207,nome
+7127,Sebastianópolis do Sul,SP,3551306,nome
+7129,Serra Azul,SP,3551405,nome
+7133,Serra Negra,SP,3551603,nome
+7131,Serrana,SP,3551504,nome
+7135,Sertãozinho,SP,3551702,nome
+7137,Sete Barras,SP,3551801,nome
+7139,Severínia,SP,3551900,nome
+7141,Silveiras,SP,3552007,nome
+7143,Socorro,SP,3552106,nome
+7145,Sorocaba,SP,3552205,nome
+7147,Sud Mennucci,SP,3552304,nome
+7149,Sumaré,SP,3552403,nome
+2945,Suzanápolis,SP,3552551,nome
+7151,Suzano,SP,3552502,nome
+7153,Tabapuã,SP,3552601,nome
+7155,Tabatinga,SP,3552700,nome
+7157,Taboão da Serra,SP,3552809,nome
+7159,Taciba,SP,3552908,nome
+7161,Taguaí,SP,3553005,nome
+7163,Taiaçu,SP,3553104,nome
+7165,Taiúva,SP,3553203,nome
+7167,Tambaú,SP,3553302,nome
+7169,Tanabi,SP,3553401,nome
+7171,Tapiraí,SP,3553500,nome
+7173,Tapiratiba,SP,3553609,nome
+0824,Taquaral,SP,3553658,nome
+7175,Taquaritinga,SP,3553708,nome
+7177,Taquarituba,SP,3553807,nome
+3063,Taquarivaí,SP,3553856,nome
+7179,Tarabai,SP,3553906,nome
+7267,Tarumã,SP,3553955,nome
+7181,Tatuí,SP,3554003,nome
+7183,Taubaté,SP,3554102,nome
+7185,Tejupá,SP,3554201,nome
+7187,Teodoro Sampaio,SP,3554300,nome
+7189,Terra Roxa,SP,3554409,nome
+7191,Tietê,SP,3554508,nome
+7193,Timburi,SP,3554607,nome
+3227,Torre de Pedra,SP,3554656,nome
+7195,Torrinha,SP,3554706,nome
+0826,Trabiju,SP,3554755,nome
+7197,Tremembé,SP,3554805,nome
+7199,Três Fronteiras,SP,3554904,nome
+2955,Tuiuti,SP,3554953,nome
+7201,Tupã,SP,3555000,nome
+7203,Tupi Paulista,SP,3555109,nome
+7205,Turiúba,SP,3555208,nome
+7207,Turmalina,SP,3555307,nome
+2971,Ubarana,SP,3555356,nome
+7209,Ubatuba,SP,3555406,nome
+7211,Ubirajara,SP,3555505,nome
+7213,Uchoa,SP,3555604,nome
+7215,União Paulista,SP,3555703,nome
+7217,Urânia,SP,3555802,nome
+7219,Uru,SP,3555901,nome
+7221,Urupês,SP,3556008,nome
+7223,Valentim Gentil,SP,3556107,nome
+7225,Valinhos,SP,3556206,nome
+7227,Valparaíso,SP,3556305,nome
+2957,Vargem,SP,3556354,nome
+7231,Vargem Grande do Sul,SP,3556404,nome
+7273,Vargem Grande Paulista,SP,3556453,nome
+7233,Várzea Paulista,SP,3556503,nome
+7235,Vera Cruz,SP,3556602,nome
+7237,Vinhedo,SP,3556701,nome
+7239,Viradouro,SP,3556800,nome
+7241,Vista Alegre do Alto,SP,3556909,nome
+0828,Vitória Brasil,SP,3556958,nome
+7243,Votorantim,SP,3557006,nome
+7245,Votuporanga,SP,3557105,nome
+2973,Zacarias,SP,3557154,nome
+0337,Abreulândia,TO,1700251,nome
+0072,Aguiarnópolis,TO,1700301,nome
+9441,Aliança do Tocantins,TO,1700350,nome
+9207,Almas,TO,1700400,nome
+9213,Alvorada,TO,1700707,nome
+9219,Ananás,TO,1701002,nome
+0165,Angico,TO,1701051,nome
+9713,Aparecida do Rio Negro,TO,1701101,nome
+0167,Aragominas,TO,1701309,nome
+9237,Araguacema,TO,1701903,nome
+9239,Araguaçu,TO,1702000,nome
+9241,Araguaína,TO,1702109,nome
+0169,Araguanã,TO,1702158,nome
+9243,Araguatins,TO,1702208,nome
+9245,Arapoema,TO,1702307,nome
+9247,Arraias,TO,1702406,nome
+9685,Augustinópolis,TO,1702554,nome
+9253,Aurora do Tocantins,TO,1702703,nome
+9257,Axixá do Tocantins,TO,1702901,nome
+9259,Babaçulândia,TO,1703008,nome
+0074,Bandeirantes do Tocantins,TO,1703057,nome
+0076,Barra do Ouro,TO,1703073,nome
+9693,Barrolândia,TO,1703107,nome
+9695,Bernardo Sayão,TO,1703206,nome
+0341,Bom Jesus do Tocantins,TO,1703305,nome
+0339,Brasilândia do Tocantins,TO,1703602,nome
+9273,Brejinho de Nazaré,TO,1703701,nome
+9715,Buriti do Tocantins,TO,1703800,nome
+0171,Cachoeirinha,TO,1703826,nome
+0173,Campos Lindos,TO,1703842,nome
+0327,Cariri do Tocantins,TO,1703867,nome
+0175,Carmolândia,TO,1703883,nome
+0177,Carrasco Bonito,TO,1703891,nome
+9717,Caseara,TO,1703909,nome
+0343,Centenário,TO,1704105,nome
+0080,Chapada da Natividade,TO,1705102,nome
+0078,Chapada de Areia,TO,1704600,nome
+9311,Colinas do Tocantins,TO,1705508,nome
+9529,Colméia,TO,1716703,nome
+9697,Combinado,TO,1705557,nome
+9313,Conceição do Tocantins,TO,1705607,nome
+9321,Couto de Magalhães,TO,1706001,similaridade (Fase I)
+9323,Cristalândia,TO,1706100,nome
+0082,Crixás do Tocantins,TO,1706258,nome
+0179,Darcinópolis,TO,1706506,nome
+9341,Dianópolis,TO,1707009,nome
+9719,Divinópolis do Tocantins,TO,1707108,nome
+9345,Dois Irmãos do Tocantins,TO,1707207,nome
+9347,Dueré,TO,1707306,nome
+0181,Esperantina,TO,1707405,nome
+9683,Fátima,TO,1707553,nome
+9667,Figueirópolis,TO,1707652,nome
+9355,Filadélfia,TO,1707702,nome
+9365,Formoso do Araguaia,TO,1708205,nome
+0345,Fortaleza do Tabocão,TO,1708254,nome antigo ou grafia (Fase II)
+9699,Goianorte,TO,1708304,nome
+9533,Goiatins,TO,1709005,nome
+9627,Guaraí,TO,1709302,nome
+9385,Gurupi,TO,1709500,nome
+0084,Ipueiras,TO,1709807,nome
+9405,Itacajá,TO,1710508,nome
+9409,Itaguatins,TO,1710706,nome
+0347,Itapiratins,TO,1710904,nome
+9417,Itaporã do Tocantins,TO,1711100,nome
+0329,Jaú do Tocantins,TO,1711506,nome
+0349,Juarina,TO,1711803,nome
+0367,Lagoa da Confusão,TO,1711902,nome
+0353,Lagoa do Tocantins,TO,1711951,nome
+0351,Lajeado,TO,1712009,nome
+0086,Lavandeira,TO,1712157,nome
+9569,Lizarda,TO,1712405,nome
+0088,Luzinópolis,TO,1712454,nome
+9711,Marianópolis do Tocantins,TO,1712504,nome
+0317,Mateiros,TO,1712702,nome
+0183,Maurilândia do Tocantins,TO,1712801,nome
+9461,Miracema do Tocantins,TO,1713205,nome
+9463,Miranorte,TO,1713304,nome
+9469,Monte do Carmo,TO,1713601,nome
+0090,Monte Santo do Tocantins,TO,1713700,nome
+0185,Palmeiras do Tocantins,TO,1713809,nome
+0187,Muricilândia,TO,1713957,nome
+9481,Natividade,TO,1714203,nome
+9483,Nazaré,TO,1714302,nome
+9663,Nova Olinda,TO,1714880,nome
+9721,Nova Rosalândia,TO,1715002,nome
+9499,Novo Acordo,TO,1715101,nome
+9703,Novo Alegre,TO,1715150,nome
+0321,Novo Jardim,TO,1715259,nome
+0092,Oliveira de Fátima,TO,1715507,nome
+9733,Palmas,TO,1721000,nome
+0189,Palmeirante,TO,1715705,nome
+9649,Palmeirópolis,TO,1715754,nome
+9519,Paraíso do Tocantins,TO,1716109,nome
+9521,Paranã,TO,1716208,nome
+0191,Pau D'Arco,TO,1716307,nome
+9525,Pedro Afonso,TO,1716505,nome
+9527,Peixe,TO,1716604,nome
+9705,Pequizeiro,TO,1716653,nome
+9537,Pindorama do Tocantins,TO,1717008,nome
+0355,Piraquê,TO,1717206,nome
+9547,Pium,TO,1717503,nome
+9551,Ponte Alta do Bom Jesus,TO,1717800,nome
+9553,Ponte Alta do Tocantins,TO,1717909,nome
+9723,Porto Alegre do Tocantins,TO,1718006,nome
+9559,Porto Nacional,TO,1718204,nome
+9725,Praia Norte,TO,1718303,nome
+9629,Presidente Kennedy,TO,1718402,nome
+0094,Pugmil,TO,1718451,nome
+0357,Recursolândia,TO,1718501,nome
+0193,Riachinho,TO,1718550,nome
+0323,Rio da Conceição,TO,1718659,nome
+0359,Rio dos Bois,TO,1718709,nome
+9679,Rio Sono,TO,1718758,nome
+9727,Sampaio,TO,1718808,nome
+0331,Sandolândia,TO,1718840,nome
+0195,Santa Fé do Araguaia,TO,1718865,nome
+0361,Santa Maria do Tocantins,TO,1718881,nome
+0096,Santa Rita do Tocantins,TO,1718899,nome
+9729,Santa Rosa do Tocantins,TO,1718907,nome
+9731,Santa Tereza do Tocantins,TO,1719004,nome
+0098,Santa Terezinha do Tocantins,TO,1720002,nome
+0197,São Bento do Tocantins,TO,1720101,nome
+0363,São Félix do Tocantins,TO,1720150,nome
+0199,São Miguel do Tocantins,TO,1720200,nome
+0333,São Salvador do Tocantins,TO,1720259,nome
+9603,São Sebastião do Tocantins,TO,1720309,nome
+9691,São Valério da Natividade,TO,1720499,nome antigo ou grafia (Fase II)
+9659,Silvanópolis,TO,1720655,nome
+9613,Sítio Novo do Tocantins,TO,1720804,nome
+0335,Sucupira,TO,1720853,nome
+9615,Taguatinga,TO,1720903,nome
+0325,Taipas do Tocantins,TO,1720937,nome
+0100,Talismã,TO,1720978,nome
+9619,Tocantínia,TO,1721109,nome
+9621,Tocantinópolis,TO,1721208,nome
+0102,Tupirama,TO,1721257,nome
+0365,Tupiratins,TO,1721307,nome
+9665,Wanderlândia,TO,1722081,nome
+9643,Xambioá,TO,1722107,nome

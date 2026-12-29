@@ -1,0 +1,10 @@
+cenario,grupo,municipios,populacao_mi,fracao_fora
+mínimo,sem parto hospitalar pelo SUS,2943,28.534368,0.9499999999999998
+mínimo,"com parto, mas envia internações",899,35.520945,0.29584097634856515
+mínimo,com parto e não envia,1728,139.025443,0.1479204881742826
+central,sem parto hospitalar pelo SUS,2943,28.534368,0.9499999999999998
+central,"com parto, mas envia internações",899,35.520945,0.4742054910296878
+central,com parto e não envia,1728,139.025443,0.23710274551484392
+máximo,sem parto hospitalar pelo SUS,2943,28.534368,0.9499999999999998
+máximo,"com parto, mas envia internações",899,35.520945,0.9409259711119594
+máximo,com parto e não envia,1728,139.025443,0.47046298555597965

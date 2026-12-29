@@ -1,0 +1,31 @@
+ranking,cidade_a,cidade_b,prob_a_acima_de_b
+r1,Alto Alegre,Presidente Lucena,0.173
+r1,Alto Alegre,Curitiba,0.118
+r1,Alto Alegre,Porto Alegre,0.787
+r1,Presidente Lucena,Curitiba,0.279
+r1,Presidente Lucena,Porto Alegre,0.977
+r1,Curitiba,Porto Alegre,1.0
+r2,Alto Alegre,Presidente Lucena,1.0
+r2,Alto Alegre,Curitiba,1.0
+r2,Alto Alegre,Porto Alegre,1.0
+r2,Presidente Lucena,Curitiba,1.0
+r2,Presidente Lucena,Porto Alegre,1.0
+r2,Curitiba,Porto Alegre,0.415
+r3,Alto Alegre,Presidente Lucena,0.09
+r3,Alto Alegre,Curitiba,0.016
+r3,Alto Alegre,Porto Alegre,0.387
+r3,Presidente Lucena,Curitiba,0.06
+r3,Presidente Lucena,Porto Alegre,0.858
+r3,Curitiba,Porto Alegre,1.0
+r3_condicoes,Alto Alegre,Presidente Lucena,0.659
+r3_condicoes,Alto Alegre,Curitiba,0.772
+r3_condicoes,Alto Alegre,Porto Alegre,0.991
+r3_condicoes,Presidente Lucena,Curitiba,0.642
+r3_condicoes,Presidente Lucena,Porto Alegre,0.994
+r3_condicoes,Curitiba,Porto Alegre,1.0
+r5,Alto Alegre,Presidente Lucena,0.089
+r5,Alto Alegre,Curitiba,0.014
+r5,Alto Alegre,Porto Alegre,0.314
+r5,Presidente Lucena,Curitiba,0.042
+r5,Presidente Lucena,Porto Alegre,0.788
+r5,Curitiba,Porto Alegre,1.0

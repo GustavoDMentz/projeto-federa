@@ -1,0 +1,18 @@
+cod_ibge,municipio,uf,ranking,nome,motivo
+1504752,Mojuí dos Campos,PA,r4,Eficiência técnica estimada,"instalado depois do Censo 2010, sem as condições anteriores que o modelo exige"
+2605459,Fernando de Noronha,PE,r2,Capacidade fiscal por habitante,sem declaração de contas de prefeitura (não é um município comum)
+2605459,Fernando de Noronha,PE,r3,Desempenho social ajustado pela capacidade fiscal,sem declaração de contas de prefeitura (não é um município comum)
+2605459,Fernando de Noronha,PE,r4,Eficiência técnica estimada,sem declaração de contas de prefeitura (não é um município comum)
+2605459,Fernando de Noronha,PE,r5,Desempenho ajustado pelo uso regional de serviços,sem declaração de contas de prefeitura (não é um município comum)
+4212650,Pescaria Brava,SC,r4,Eficiência técnica estimada,"instalado depois do Censo 2010, sem as condições anteriores que o modelo exige"
+4220000,Balneário Rincão,SC,r4,Eficiência técnica estimada,"instalado depois do Censo 2010, sem as condições anteriores que o modelo exige"
+4314548,Pinto Bandeira,RS,r4,Eficiência técnica estimada,"instalado depois do Censo 2010, sem as condições anteriores que o modelo exige"
+5006275,Paraíso das Águas,MS,r4,Eficiência técnica estimada,"instalado depois do Censo 2010, sem as condições anteriores que o modelo exige"
+5101837,Boa Esperança do Norte,MT,r1,IPS original,sem nota no IPS 2026
+5101837,Boa Esperança do Norte,MT,r3,Desempenho social ajustado pela capacidade fiscal,sem nota no IPS 2026
+5101837,Boa Esperança do Norte,MT,r4,Eficiência técnica estimada,sem nota no IPS 2026
+5101837,Boa Esperança do Norte,MT,r5,Desempenho ajustado pelo uso regional de serviços,sem nota no IPS 2026 ou sem dados de internação
+5300108,Brasília,DF,r2,Capacidade fiscal por habitante,sem declaração de contas de prefeitura (não é um município comum)
+5300108,Brasília,DF,r3,Desempenho social ajustado pela capacidade fiscal,sem declaração de contas de prefeitura (não é um município comum)
+5300108,Brasília,DF,r4,Eficiência técnica estimada,sem declaração de contas de prefeitura (não é um município comum)
+5300108,Brasília,DF,r5,Desempenho ajustado pelo uso regional de serviços,sem declaração de contas de prefeitura (não é um município comum)

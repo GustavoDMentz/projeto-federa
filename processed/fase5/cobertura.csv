@@ -1,0 +1,6 @@
+ranking,nome,municipios,total,cobertura_pct,populacao_pct,estados
+r1,IPS original,5570,5571,99.98204990127445,100.0,26
+r2,Capacidade fiscal por habitante,5569,5571,99.96409980254892,98.61112000193657,26
+r3,Desempenho social ajustado pela capacidade fiscal,5568,5571,99.94614970382337,98.61112000193657,26
+r4,Eficiência técnica estimada,5563,5571,99.85639921019566,98.5826067143457,26
+r5,Desempenho ajustado pelo uso regional de serviços,5568,5571,99.94614970382337,98.61112000193657,26

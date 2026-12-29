@@ -1,0 +1,169 @@
+cod_ibge,municipio,uf,efeito,indicador,pontos,valor,mediana_pais
+3516853,Gavião Peixoto,SP,puxa para cima,Mulheres Empregadas com Ensino Superior,1.9581161803267453,213.63,54.455
+3516853,Gavião Peixoto,SP,puxa para cima,Empregados com Ensino Superior,1.676907655470359,412.79,38.864999999999995
+3516853,Gavião Peixoto,SP,puxa para cima,Existência de Ações para Direitos de Minorias,0.9853680152218846,6.0,0.0
+3516853,Gavião Peixoto,SP,puxa para cima,Densidade de Internet Banda Larga Fixa,0.8746219239613717,78.54,22.645
+3516853,Gavião Peixoto,SP,puxa para baixo,Nota Mediana no Enem,-0.2838517638091489,467.04,508.93
+3516853,Gavião Peixoto,SP,puxa para baixo,Suicídios,-0.17899644057155328,16.73,8.7
+3516853,Gavião Peixoto,SP,puxa para baixo,Índice de Perdas de Água na Distribuição,-0.1348030892449713,38.27,30.465
+3516853,Gavião Peixoto,SP,puxa para baixo,Consumo de ultraprocessados,-0.1331150298360114,93.56,75.435
+3525904,Jundiaí,SP,puxa para cima,Existência de Ações para Direitos de Minorias,1.6422800253698078,10.0,0.0
+3525904,Jundiaí,SP,puxa para cima,Mulheres Empregadas com Ensino Superior,1.4616846595291226,134.66,54.455
+3525904,Jundiaí,SP,puxa para cima,Empregados com Ensino Superior,1.3778549276852805,129.17,38.864999999999995
+3525904,Jundiaí,SP,puxa para cima,Densidade de Internet Banda Larga Fixa,0.9581800431840879,83.88,22.645
+3525904,Jundiaí,SP,puxa para baixo,Famílias em Situação de Rua,-1.5868749648343232,161.85,2.12
+3525904,Jundiaí,SP,puxa para baixo,Violência Contra Indígenas,-0.6382309750858349,56.94,74.62
+3525904,Jundiaí,SP,puxa para baixo,Domicílios com Iluminação Elétrica Adequada,-0.46864457967165146,70.72,92.295
+3525904,Jundiaí,SP,puxa para baixo,Violência Contra Negros,-0.25675016608771367,305.72,79.625
+3534609,Osvaldo Cruz,SP,puxa para cima,Violência Contra Negros,0.8435452747155546,0.0,79.625
+3534609,Osvaldo Cruz,SP,puxa para cima,Violência Contra Mulheres,0.8279163768346861,4.96,127.28
+3534609,Osvaldo Cruz,SP,puxa para cima,Assassinatos de Jovens,0.7436938378834895,0.0,20.96
+3534609,Osvaldo Cruz,SP,puxa para cima,Existência de Ações para Direitos de Minorias,0.656912010147923,4.0,0.0
+3534609,Osvaldo Cruz,SP,puxa para baixo,Famílias em Situação de Rua,-0.28224577568987114,30.53,2.12
+3534609,Osvaldo Cruz,SP,puxa para baixo,Paridade de Negros na Câmara Municipal,-0.16406539356180658,0.42,0.63
+3534609,Osvaldo Cruz,SP,puxa para baixo,Obesidade,-0.13396052177182932,31.47,27.215
+3534609,Osvaldo Cruz,SP,puxa para baixo,Consumo de ultraprocessados,-0.10696940190684169,90.0,75.435
+3540002,Pompéia,SP,puxa para cima,Empregados com Ensino Superior,1.676907655470359,155.27,38.864999999999995
+3540002,Pompéia,SP,puxa para cima,Mulheres Empregadas com Ensino Superior,1.2896467169325903,125.22,54.455
+3540002,Pompéia,SP,puxa para cima,Violência Contra Mulheres,0.8846253032545399,3.83,127.28
+3540002,Pompéia,SP,puxa para cima,Violência Contra Negros,0.8435452747155546,0.0,79.625
+3540002,Pompéia,SP,puxa para baixo,Obesidade,-0.41415996801607885,40.37,27.215
+3540002,Pompéia,SP,puxa para baixo,Paridade de Gênero na Câmara Municipal,-0.3428073761745971,0.0,0.36
+3540002,Pompéia,SP,puxa para baixo,Cobertura Vacinal (poliomielite),-0.21618751317538146,75.99,87.98
+3540002,Pompéia,SP,puxa para baixo,Paridade de Negros na Câmara Municipal,-0.15625275577314912,0.43,0.63
+2605459,Fernando de Noronha,PE,puxa para cima,Mulheres Empregadas com Ensino Superior,1.8666299015307075,156.88,54.455
+2605459,Fernando de Noronha,PE,puxa para cima,Empregados com Ensino Superior,1.262353440474411,121.6,38.864999999999995
+2605459,Fernando de Noronha,PE,puxa para cima,Densidade Telefonia Móvel,0.825131714810953,100.0,51.77
+2605459,Fernando de Noronha,PE,puxa para cima,Assassinatos de Jovens,0.7436938378834895,0.0,20.96
+2605459,Fernando de Noronha,PE,puxa para baixo,Qualidade de Internet Móvel,-0.6767025494802281,72.32,95.26
+2605459,Fernando de Noronha,PE,puxa para baixo,Famílias em Situação de Rua,-0.46146836609625175,48.57,2.12
+2605459,Fernando de Noronha,PE,puxa para baixo,Domicílios com Iluminação Elétrica Adequada,-0.413906023900038,73.24,92.295
+2605459,Fernando de Noronha,PE,puxa para baixo,Domicílios com Paredes Adequadas,-0.249105754723583,73.23,86.37
+4106902,Curitiba,PR,puxa para cima,Existência de Ações para Direitos de Minorias,1.970736030443769,12.0,0.0
+4106902,Curitiba,PR,puxa para cima,Mulheres Empregadas com Ensino Superior,1.9581161803267453,262.9,54.455
+4106902,Curitiba,PR,puxa para cima,Empregados com Ensino Superior,1.676907655470359,245.0,38.864999999999995
+4106902,Curitiba,PR,puxa para cima,Densidade de Internet Banda Larga Fixa,1.1454816699810753,95.85,22.645
+4106902,Curitiba,PR,puxa para baixo,Famílias em Situação de Rua,-2.0009546526468482,203.53,2.12
+4106902,Curitiba,PR,puxa para baixo,Violência Contra Indígenas,-0.6169341552887321,49.6,74.62
+4106902,Curitiba,PR,puxa para baixo,Violência Contra Mulheres,-0.41847789149113984,604.19,127.28
+4106902,Curitiba,PR,puxa para baixo,Subnutrição,-0.3682578976804029,5.79,3.74
+3144805,Nova Lima,MG,puxa para cima,Mulheres Empregadas com Ensino Superior,1.9581161803267453,223.98,54.455
+3144805,Nova Lima,MG,puxa para cima,Empregados com Ensino Superior,1.676907655470359,214.05,38.864999999999995
+3144805,Nova Lima,MG,puxa para cima,Existência de Ações para Direitos de Minorias,1.4780520228328269,9.0,0.0
+3144805,Nova Lima,MG,puxa para cima,Acesso a Programas de Direitos Humanos,1.1826665432318395,10.0,3.0
+3144805,Nova Lima,MG,puxa para baixo,Famílias em Situação de Rua,-0.45968011408554527,48.39,2.12
+3144805,Nova Lima,MG,puxa para baixo,Domicílios com Iluminação Elétrica Adequada,-0.3808891172441439,74.76,92.295
+3144805,Nova Lima,MG,puxa para baixo,Cobertura Vacinal (poliomielite),-0.3568265959750456,68.19,87.98
+3144805,Nova Lima,MG,puxa para baixo,Índice de Perdas de Água na Distribuição,-0.2553572933359258,45.25,30.465
+4106407,Cornélio Procópio,PR,puxa para cima,Existência de Ações para Direitos de Minorias,1.6422800253698078,10.0,0.0
+4106407,Cornélio Procópio,PR,puxa para cima,Mulheres Empregadas com Ensino Superior,1.2905579348488854,125.27,54.455
+4106407,Cornélio Procópio,PR,puxa para cima,Empregados com Ensino Superior,1.0585093362290716,108.24,38.864999999999995
+4106407,Cornélio Procópio,PR,puxa para cima,Densidade de Internet Banda Larga Fixa,0.9800866662012794,85.28,22.645
+4106407,Cornélio Procópio,PR,puxa para baixo,Famílias em Situação de Rua,-0.5681674027350839,59.31,2.12
+4106407,Cornélio Procópio,PR,puxa para baixo,Cobertura Vacinal (poliomielite),-0.22682559764356103,75.4,87.98
+4106407,Cornélio Procópio,PR,puxa para baixo,Violência Contra Mulheres,-0.18149910814414985,250.4,127.28
+4106407,Cornélio Procópio,PR,puxa para baixo,Hospitalizações por Condições Sensíveis à Atenção Primária,-0.12808776997685029,2108.48,965.295
+3516507,Gabriel Monteiro,SP,puxa para cima,Violência Contra Mulheres,1.309447620208385,0.0,127.28
+3516507,Gabriel Monteiro,SP,puxa para cima,Violência Contra Negros,0.8435452747155546,0.0,79.625
+3516507,Gabriel Monteiro,SP,puxa para cima,Assassinatos de Jovens,0.7436938378834895,0.0,20.96
+3516507,Gabriel Monteiro,SP,puxa para cima,Índice de Abastecimento de Água,0.5217905716166179,94.86,74.08500000000001
+3516507,Gabriel Monteiro,SP,puxa para baixo,Obesidade,-0.12797873584077235,31.28,27.215
+3516507,Gabriel Monteiro,SP,puxa para baixo,Emissões de CO₂e por Habitante,-0.10741267803751692,14.36,9.27
+3516507,Gabriel Monteiro,SP,puxa para baixo,Mortalidade Infantil até 5 anos,-0.09834248839502696,19.4,15.425
+3516507,Gabriel Monteiro,SP,puxa para baixo,Áreas Verdes Urbanas,-0.07443676175940202,0.94,2.3
+4210035,Luzerna,SC,puxa para cima,Acesso a Programas de Direitos Humanos,1.3516189065506736,11.0,3.0
+4210035,Luzerna,SC,puxa para cima,Existência de Ações para Direitos de Minorias,1.1495960177588656,7.0,0.0
+4210035,Luzerna,SC,puxa para cima,Violência Contra Negros,0.8435452747155546,0.0,79.625
+4210035,Luzerna,SC,puxa para cima,Mulheres Empregadas com Ensino Superior,0.7104766093353639,93.44,54.455
+4210035,Luzerna,SC,puxa para baixo,Suicídios,-0.3370393750238962,23.82,8.7
+4210035,Luzerna,SC,puxa para baixo,Domicílios com Coleta de Resíduos Adequada,-0.31709203664045693,49.47,78.235
+4210035,Luzerna,SC,puxa para baixo,Domicílios com Pisos Adequados,-0.2445025767448734,89.68,97.41
+4210035,Luzerna,SC,puxa para baixo,Cobertura de Internet Móvel (4G/5G),-0.2129037809275102,72.58,82.68
+3524006,Itupeva,SP,puxa para cima,Mulheres Empregadas com Ensino Superior,1.217842745128529,121.28,54.455
+3524006,Itupeva,SP,puxa para cima,Empregados com Ensino Superior,1.2002542260823055,117.53,38.864999999999995
+3524006,Itupeva,SP,puxa para cima,Existência de Ações para Direitos de Minorias,1.1495960177588656,7.0,0.0
+3524006,Itupeva,SP,puxa para cima,Densidade de Internet Banda Larga Fixa,0.9315791438060698,82.18,22.645
+3524006,Itupeva,SP,puxa para baixo,Violência Contra Indígenas,-0.7143423976702902,93.02,74.62
+3524006,Itupeva,SP,puxa para baixo,Domicílios com Iluminação Elétrica Adequada,-0.5092640635180473,68.85,92.295
+3524006,Itupeva,SP,puxa para baixo,Famílias em Situação de Rua,-0.3621210321681028,38.57,2.12
+3524006,Itupeva,SP,puxa para baixo,Violência Contra Negros,-0.19597853539774882,222.56,79.625
+3542107,Rafard,SP,puxa para cima,Violência Contra Negros,0.8435452747155546,0.0,79.625
+3542107,Rafard,SP,puxa para cima,Existência de Ações para Direitos de Minorias,0.8211400126849039,5.0,0.0
+3542107,Rafard,SP,puxa para cima,Assassinatos de Jovens,0.7436938378834895,0.0,20.96
+3542107,Rafard,SP,puxa para cima,Densidade de Internet Banda Larga Fixa,0.7255004115657752,69.01,22.645
+3542107,Rafard,SP,puxa para baixo,Obesidade,-0.32285902485784024,37.47,27.215
+3542107,Rafard,SP,puxa para baixo,Consumo de ultraprocessados,-0.180412176988779,100.0,75.435
+3542107,Rafard,SP,puxa para baixo,Índice de Vulnerabilidade das Famílias do CadÚnico (IVCAD),-0.06790184386311422,0.29,0.28
+3542107,Rafard,SP,puxa para baixo,Suicídios,-0.05060048818149759,10.97,8.7
+4315149,Presidente Lucena,RS,puxa para cima,Densidade de Internet Banda Larga Fixa,1.1539313674305636,96.39,22.645
+4315149,Presidente Lucena,RS,puxa para cima,Mortalidade entre 15 e 50 anos,0.8697334920237191,39.13,227.75
+4315149,Presidente Lucena,RS,puxa para cima,Violência Contra Negros,0.8435452747155546,0.0,79.625
+4315149,Presidente Lucena,RS,puxa para cima,Nota Mediana no Enem,0.8393582712589943,632.8,508.93
+4315149,Presidente Lucena,RS,puxa para baixo,Paridade de Negros na Câmara Municipal,-0.49219618068541976,0.0,0.63
+4315149,Presidente Lucena,RS,puxa para baixo,Supressão da Vegetação Primária e Secundária,-0.2723013051942393,41.08,18.03
+4315149,Presidente Lucena,RS,puxa para baixo,Mortalidade Infantil até 5 anos,-0.2660813742612618,26.18,15.425
+4315149,Presidente Lucena,RS,puxa para baixo,Suicídios,-0.23294057334654195,19.15,8.7
+3500105,Adamantina,SP,puxa para cima,Mulheres Empregadas com Ensino Superior,1.8372886846260024,155.27,54.455
+3500105,Adamantina,SP,puxa para cima,Empregados com Ensino Superior,1.2347368365309932,119.79,38.864999999999995
+3500105,Adamantina,SP,puxa para cima,Densidade de Internet Banda Larga Fixa,0.8412925617995016,76.41,22.645
+3500105,Adamantina,SP,puxa para cima,Existência de Ações para Direitos de Minorias,0.656912010147923,4.0,0.0
+3500105,Adamantina,SP,puxa para baixo,Obesidade,-0.3442675218742548,38.15,27.215
+3500105,Adamantina,SP,puxa para baixo,Famílias em Situação de Rua,-0.2505539761667917,27.34,2.12
+3500105,Adamantina,SP,puxa para baixo,Paridade de Negros na Câmara Municipal,-0.2109412202937513,0.36,0.63
+3500105,Adamantina,SP,puxa para baixo,Subnutrição,-0.2047873187100774,4.88,3.74
+4115200,Maringá,PR,puxa para cima,Mulheres Empregadas com Ensino Superior,1.7255733680882113,149.14,54.455
+4115200,Maringá,PR,puxa para cima,Empregados com Ensino Superior,1.4149313628137365,131.6,38.864999999999995
+4115200,Maringá,PR,puxa para cima,Densidade de Internet Banda Larga Fixa,1.210419159639179,100.0,22.645
+4115200,Maringá,PR,puxa para cima,Existência de Ações para Direitos de Minorias,0.656912010147923,4.0,0.0
+4115200,Maringá,PR,puxa para baixo,Famílias em Situação de Rua,-1.5306443738309907,156.19,2.12
+4115200,Maringá,PR,puxa para baixo,Violência Contra Indígenas,-0.7571586422594159,122.45,74.62
+4115200,Maringá,PR,puxa para baixo,Violência Contra Mulheres,-0.39361797642785246,550.91,127.28
+4115200,Maringá,PR,puxa para baixo,Violência Contra Negros,-0.3514512381740971,501.08,79.625
+4300554,Alto Alegre,RS,puxa para cima,Violência Contra Mulheres,1.309447620208385,0.0,127.28
+4300554,Alto Alegre,RS,puxa para cima,Mulheres Empregadas com Ensino Superior,0.9027435896736501,103.99,54.455
+4300554,Alto Alegre,RS,puxa para cima,Violência Contra Negros,0.8435452747155546,0.0,79.625
+4300554,Alto Alegre,RS,puxa para cima,Assassinatos de Jovens,0.7436938378834895,0.0,20.96
+4300554,Alto Alegre,RS,puxa para baixo,Índice de Abastecimento de Água,-0.8744230445647436,39.27,74.08500000000001
+4300554,Alto Alegre,RS,puxa para baixo,Qualidade de Internet Móvel,-0.662838111892795,72.79,95.26
+4300554,Alto Alegre,RS,puxa para baixo,Obesidade,-0.3187662239576435,37.34,27.215
+4300554,Alto Alegre,RS,puxa para baixo,Domicílios com Coleta de Resíduos Adequada,-0.29603708131338324,51.38,78.235
+3543402,Ribeirão Preto,SP,puxa para cima,Acesso a Programas de Direitos Humanos,1.5205712698695075,12.0,3.0
+3543402,Ribeirão Preto,SP,puxa para cima,Existência de Ações para Direitos de Minorias,1.4780520228328269,9.0,0.0
+3543402,Ribeirão Preto,SP,puxa para cima,Mulheres Empregadas com Ensino Superior,1.3086000495915302,126.26,54.455
+3543402,Ribeirão Preto,SP,puxa para cima,Empregados com Ensino Superior,1.137697277923182,113.43,38.864999999999995
+3543402,Ribeirão Preto,SP,puxa para baixo,Famílias em Situação de Rua,-1.1128888346631247,114.14,2.12
+3543402,Ribeirão Preto,SP,puxa para baixo,Violência Contra Indígenas,-0.5235608326380881,26.94,74.62
+3543402,Ribeirão Preto,SP,puxa para baixo,Domicílios com Iluminação Elétrica Adequada,-0.3348392211188185,76.88,92.295
+3543402,Ribeirão Preto,SP,puxa para baixo,Obesidade,-0.30050603532599557,36.76,27.215
+5300108,Brasília,DF,puxa para cima,Mulheres Empregadas com Ensino Superior,1.9581161803267453,237.39,54.455
+5300108,Brasília,DF,puxa para cima,Empregados com Ensino Superior,1.676907655470359,249.7,38.864999999999995
+5300108,Brasília,DF,puxa para cima,Existência de Ações para Direitos de Minorias,1.6422800253698078,10.0,0.0
+5300108,Brasília,DF,puxa para cima,Acesso a Programas de Direitos Humanos,1.1826665432318395,10.0,3.0
+5300108,Brasília,DF,puxa para baixo,Famílias em Situação de Rua,-2.0425811855627427,210.86,2.12
+5300108,Brasília,DF,puxa para baixo,Violência Contra Indígenas,-0.6120427393498933,48.05,74.62
+5300108,Brasília,DF,puxa para baixo,Domicílios com Iluminação Elétrica Adequada,-0.4586526210784201,71.18,92.295
+5300108,Brasília,DF,puxa para baixo,Violência Contra Mulheres,-0.33385859450722094,441.24,127.28
+3505302,Barra Bonita,SP,puxa para cima,Densidade de Internet Banda Larga Fixa,1.1177854394521975,94.08,22.645
+3505302,Barra Bonita,SP,puxa para cima,Existência de Ações para Direitos de Minorias,0.8211400126849039,5.0,0.0
+3505302,Barra Bonita,SP,puxa para cima,Assassinatos de Jovens,0.7436938378834895,0.0,20.96
+3505302,Barra Bonita,SP,puxa para cima,Índice de Abastecimento de Água,0.6403393801860733,99.58,74.08500000000001
+3505302,Barra Bonita,SP,puxa para baixo,Cobertura Vacinal (poliomielite),-0.4693378622147768,61.95,87.98
+3505302,Barra Bonita,SP,puxa para baixo,Paridade de Negros na Câmara Municipal,-0.28906759818032585,0.26,0.63
+3505302,Barra Bonita,SP,puxa para baixo,Violência Contra Negros,-0.25338794475581394,300.4,79.625
+3505302,Barra Bonita,SP,puxa para baixo,Famílias em Situação de Rua,-0.24995789216322276,27.28,2.12
+3503208,Araraquara,SP,puxa para cima,Existência de Ações para Direitos de Minorias,1.8065080279067882,11.0,0.0
+3503208,Araraquara,SP,puxa para cima,Acesso a Programas de Direitos Humanos,1.3516189065506736,11.0,3.0
+3503208,Araraquara,SP,puxa para cima,Densidade de Internet Banda Larga Fixa,1.183974736139855,98.31,22.645
+3503208,Araraquara,SP,puxa para cima,Mulheres Empregadas com Ensino Superior,0.951767113570332,106.68,54.455
+3503208,Araraquara,SP,puxa para baixo,Famílias em Situação de Rua,-1.2968800970980563,132.66,2.12
+3503208,Araraquara,SP,puxa para baixo,Violência Contra Indígenas,-0.6668101052310124,68.49,74.62
+3503208,Araraquara,SP,puxa para baixo,Paridade de Negros na Câmara Municipal,-0.36719397606690035,0.16,0.63
+3503208,Araraquara,SP,puxa para baixo,Violência Contra Mulheres,-0.3060220348851234,397.88,127.28
+4314902,Porto Alegre,RS,puxa para cima,Existência de Ações para Direitos de Minorias,1.970736030443769,12.0,0.0
+4314902,Porto Alegre,RS,puxa para cima,Mulheres Empregadas com Ensino Superior,1.9581161803267453,276.64,54.455
+4314902,Porto Alegre,RS,puxa para cima,Empregados com Ensino Superior,1.676907655470359,257.27,38.864999999999995
+4314902,Porto Alegre,RS,puxa para cima,Acesso a Programas de Direitos Humanos,1.1826665432318395,10.0,3.0
+4314902,Porto Alegre,RS,puxa para baixo,Famílias em Situação de Rua,-2.0425811855627427,216.02,2.12
+4314902,Porto Alegre,RS,puxa para baixo,Domicílios com Iluminação Elétrica Adequada,-0.6478481848763384,62.47,92.295
+4314902,Porto Alegre,RS,puxa para baixo,Violência Contra Indígenas,-0.6165608523679637,49.48,74.62
+4314902,Porto Alegre,RS,puxa para baixo,Índice de Vulnerabilidade Climática dos Municípios (IVCM),-0.363170477991231,58.51,49.4

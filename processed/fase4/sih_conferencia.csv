@@ -1,0 +1,21 @@
+medida,valor
+internações publicadas para residentes de cidades brasileiras,14037828.0
+residência ignorada,0.0
+internações na matriz dentro do Estado,13860624.0
+saídas para outro Estado,177204.0
+entradas de outro Estado,177204.0
+% internado fora da cidade,35.980608966002436
+"% internado fora, alta complexidade",57.354020267709686
+cidades com hospital do SUS,3134.0
+cidades para metade das internações de fora,69.0
+% das internações dos polos em hospitais da administração municipal,13.636127131038982
+% das internações das demais cidades em hospitais da administração municipal,40.307764650521015
+"valor médio, média complexidade",1229.4351886895263
+"valor médio, alta complexidade",6570.657740067914
+leitos do SUS: Administração Pública Federal,5127.0
+leitos do SUS: Administração Pública Estadual ou Distrito Federal,74222.0
+leitos do SUS: Administração Pública Municipal,95351.0
+leitos do SUS: Administração Pública - Outros,288.0
+leitos do SUS: Empresa Pública ou Sociedade de Economia Mista,6849.0
+leitos do SUS: Demais Entidades Empresariais,15302.0
+leitos do SUS: Entidades sem Fins Lucrativos,116757.0

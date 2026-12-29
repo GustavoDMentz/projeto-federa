@@ -1,0 +1,11 @@
+cod_ibge,ano,tributos,transferencias,corrente_liquida,corrente_bruta,capacidade,municipio,uf,motivo
+1100338,2024,364.57251223523673,162.87955748180664,1190.732974049272,1806.7435178906908,527.4520697170434,Nova Mamoré,RO,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+1400605,2019,140.20225765825268,1255.134361561385,3274.0874731461827,3575.577507790745,1395.3366192196377,São Luiz do Anauá,RR,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+1600154,2019,1301.4158072409887,899.2214610903001,2200.6372683312893,4734.702261165745,2200.637268331289,Pedra Branca do Amapari,AP,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+1600535,2019,141.09221149837225,912.1003623561189,1067.6710481364191,1234.7101935684225,1053.1925738544912,Porto Grande,AP,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+1708304,2022,482.82081421745005,26876.31448005372,29201.345330822474,29961.96322417229,27359.13529427117,Goianorte,TO,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+2100709,2020,53.79341184581318,857.859241260436,4151.214082128788,4251.235042820752,911.6526531062491,Anajatuba,MA,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+2209401,2025,6923.885718381113,5745.501556492411,12989.804617200676,13647.112349072513,12669.387274873523,Santo Antônio de Lisboa,PI,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+2502300,2019,60.216105264015425,1593.4740595994717,1702.3488880063687,4609.030467546179,1653.690164863487,Bom Sucesso,PB,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+2703502,2020,91.63940852901511,2539.7875203090016,2823.0537786015034,3311.7968937591986,2631.4269288380165,Jacuípe,AL,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
+5106240,2021,52.6995385228097,-52.69953852280895,0.0,10076.721868626517,7.47182906596856e-13,Nova Ubiratã,MT,capacidade do ano abaixo de 1/3 ou acima de 3 vezes a mediana do próprio município
