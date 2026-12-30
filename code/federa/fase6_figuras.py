@@ -55,7 +55,7 @@ def salto():
         g = pd.DataFrame(dict(r=r * u, d=100 * q.dist.values)); g["b"] = np.floor(g.d) + .5; m = g.groupby("b").r.mean(); a.plot(m.index, m.values, "o", color=AZUL, ms=6, mec="white")
         for l, h in ((-6, 0), (0, 6)): k = g[(g.d > l) & (g.d <= h)]; c = np.polyfit(k.d, k.r, 1); a.plot([l, h], np.polyval(c, [l, h]), color=LARANJA, lw=2)
         a.axvline(0, color=CINZA, lw=1, ls=":"); a.set_title(t, fontsize=10, loc="left", color=TINTA); a.set_xlabel("Distância ao limite (%)"); a.grid(axis="x", visible=False); a.set_ylim(*{"l_fpm": (-16, 16), "l_rec": (-16, 16), "pct_admleg": (-2.5, 2.5), "ips": (-2.5, 2.5)}[y])
-    _fim(fig, "f4_salto_no_limite", "FPM e receita saltam no limite; a fatia da administração e o IPS, não", "Diferença em relação à média das cidades logo abaixo, já descontados Estado, ano, limite e condições de 2010. Pontos: médias a cada 1%. Linhas: tendência de cada lado.", topo=.83)
+    _fim(fig, "f4_salto_no_limite", "FPM e receita saltam no limite; na fatia da administração e no IPS, nenhum salto foi detectado", "Diferença em relação à média das cidades logo abaixo, já descontados Estado, ano, limite e condições de 2010. Pontos: médias a cada 1%. Linhas: tendência de cada lado.", topo=.83)
 
 
 def efeitos():
@@ -66,7 +66,7 @@ def efeitos():
         c = [AZUL if (p < .05) else CINZA for p in q.p_holm]; a.hlines(y, l, h, color=c, lw=2.2, alpha=.55); a.scatter(e, y, s=52, color=c, edgecolor="white", zorder=3); a.axvline(0, color=TINTA, lw=.9); a.set_yticks(y, [n.get(v, x.replace(", 2022 a 2024 (por mil)", "").replace(", 2022 a 2024 (%)", "").replace(", 2022 (%)", "")) for v, x in zip(V, q.nome)]); a.grid(axis="y", visible=False); a.set_title(tt, fontsize=10.5, loc="left", color=TINTA)
         for i, v, hh in zip(y, e, h): a.annotate(sinal(v, 1 if u is None else 2).replace("-0,00", "0,00").replace("-", "−"), (hh, i), xytext=(5, 0), textcoords="offset points", va="center", fontsize=8.5)
     ax[1].set_xlim(-.2, .28); ax[0].legend([plt.Line2D([], [], marker="o", color=c, lw=2) for c in (AZUL, CINZA)], ["Distinto de zero após corrigir por vários testes", "Não se distingue de zero após a correção"], frameon=False, fontsize=8.5, loc="upper center", bbox_to_anchor=(.4, -.07), ncol=2)
-    _fim(fig, "f5_efeito_de_10pct", "Com 10% a mais de FPM, a prefeitura recebe e gasta mais; nenhum resultado social melhora de forma mensurável", "Desenho complementar (dentes de serra), 8,5 a 61 mil habitantes. Traço: IC 95%. Contas de 2014 a 2022; resultados sociais de 2022 a 2025 com FPM de 2014 a 2022.", topo=.88)
+    _fim(fig, "f5_efeito_de_10pct", "Com 10% a mais de FPM, a receita sobe e o gasto também, em grau incerto; melhora social não foi detectada", "Desenho complementar (dentes de serra), 8,5 a 61 mil habitantes. Traço: IC 95%. Contas de 2014 a 2022; resultados sociais de 2022 a 2025 com FPM de 2014 a 2022.", topo=.88)
 
 
 def falsos():
@@ -84,7 +84,7 @@ def antes_depois():
                 f = k * (np.log(1.1) / t.loc[(per, m, "l_fpm")].estimativa if m == "salto" else 1); q = t.loc[(per, m, v)]; y = 2 - i + dy; a.hlines(y, q.ic_inf * f, q.ic_sup * f, color=c, lw=2.2, alpha=.6); a.plot(q.estimativa * f, y, "o", color=c, ms=7.5, mec="white"); a.annotate(sinal(q.estimativa * f, d).replace("-", "−"), (q.ic_sup * f, y), xytext=(4, 0), textcoords="offset points", va="center", fontsize=8.5)
         a.axvline(0, color=TINTA, lw=.9); a.set_title(n, fontsize=10, loc="left", color=TINTA); a.grid(axis="y", visible=False); a.margins(x=.3); a.set_ylim(-.5, 2.5)
     ax[0].set_yticks([2, 1, 0], [n for _, n in M]); fig.legend([plt.Line2D([], [], marker="o", color=c, lw=2) for c in (CINZA, AZUL)], ["Versão 1, contas de 2019 a 2022", "Agora, contas de 2014 a 2022"], frameon=False, fontsize=9, loc="upper right", bbox_to_anchor=(.99, .95), ncol=2)
-    _fim(fig, "f7_antes_e_depois", "Com nove anos de contas, receita e despesa sobem com clareza, e a fatia da administração segue igual", "Efeito de 10% a mais de FPM. O salto no limite foi trazido para a mesma escala. Traço: IC 95%.", topo=.84)
+    _fim(fig, "f7_antes_e_depois", "A receita sobe em todos os períodos; na despesa, o conjunto dá mais do que cada período sozinho (seção 6)", "Efeito de 10% a mais de FPM. O salto no limite foi trazido para a mesma escala. Traço: IC 95%.", topo=.84)
 
 
 def todas(): acumulo(); previa(); transicao(); salto(); efeitos(); falsos(); antes_depois()

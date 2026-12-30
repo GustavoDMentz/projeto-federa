@@ -28,11 +28,17 @@ def gerar():
     y = f5.reset_index(); y["i"] = [b1(x5.inverso_do_estudo_pct[k]) if k in x5.index else "s/d" for k in y.funcao]; y["rz"] = 100 * y.realizavel_ano10_central / y.gasto_bi; t_ar = md(y, dict(funcao="Área", gasto_bi="Gasto hoje (R$ bi)", contabil_pct="Contábil (%)", mesma_receita_pct="Com a mesma receita (%)", rz="Realizável, 10º ano (%)", i="Inverso das emancipações (%)"), dict(gasto_bi=b1, contabil_pct=b1, mesma_receita_pct=b1, rz=b1))
     e = el[el.porte == "até 30,6 mil"].pivot(index="funcao", columns="com_receita", values="economia_ao_dobrar_pct").loc[["Câmara", "Administração", "Saúde", "Educação", "Demais áreas"]].reset_index(); e.columns = ["f", "s", "c"]; t_el = md(e, dict(f="Área", s="Dobrando só a população (%)", c="Dobrando população e receita (%)"), dict(s=b1, c=b1))
     t_po = md(po.reset_index(), dict(cenario="Regra", movimentado_bi="Compensação (R$ bi)", ganham="Ganham", perdem="Perdem", polos_que_ganham="Polos que ganham (de 412)", saldo_ate5mil_hab="Saldo/hab., até 5 mil", saldo_mais_pobre_hab="Saldo/hab., quinto mais pobre", saldo_menos_pobre_hab="Saldo/hab., menos pobre", perdem_mais_2pct_receita="Perdem mais de 2% da receita"), dict(movimentado_bi=b1, ganham=b0, perdem=b0, polos_que_ganham=b0, saldo_ate5mil_hab=sg, saldo_mais_pobre_hab=sg, saldo_menos_pobre_hab=sg, perdem_mais_2pct_receita=b0))
-    k = qd[qd.simulacao.isin(["1. Valor igual por habitante", F.NOMES["P2_necessidades"], F.NOMES["P3_teto4"], "4. Compartilhar: até 20 mil hab., grupos de 50 mil", "5. Fundir: Todas até 5 mil hab.", "5. Fundir: Todas até 20 mil hab.", C.NOMES["C1_uso_liquido"]])].copy(); k["rz"] = [("0" if m == 0 else f"{b1(c)} ({b1(i)} a {b1(m)})") for c, i, m in zip(k.realizavel_ano10_bi, k.realizavel_min_bi, k.realizavel_max_bi)]; t_qd = md(k, dict(simulacao="Simulação", economia_contabil_bi="Economia contábil", rz="Economia realizável, 10º ano", muda_de_maos_bi="Só troca de mãos", realizavel_pct_da_despesa_municipal="Realizável, % da despesa municipal"), dict(economia_contabil_bi=b1, muda_de_maos_bi=b1, realizavel_pct_da_despesa_municipal=b2))
+    k = qd[qd.simulacao.isin(["1. Valor igual por habitante", F.NOMES["P2_necessidades"], F.NOMES["P3_teto4"], "4. Compartilhar: até 20 mil hab., grupos de 50 mil", "5. Fundir: Todas até 5 mil hab.", "5. Fundir: Todas até 20 mil hab.", C.NOMES["C1_uso_liquido"]])].copy(); k["rz"] = [("0" if m == 0 else f"{b1(c)} ({b1(i)} a {b1(m)})") for c, i, m in zip(k.realizavel_ano10_bi, k.realizavel_min_bi, k.realizavel_max_bi)]; t_qd = md(k, dict(simulacao="Simulação", economia_contabil_bi="Economia contábil", rz="Cenário do 10º ano, serviços sem mudança", muda_de_maos_bi="Só troca de mãos", realizavel_pct_da_despesa_municipal="Cenário, % da despesa municipal"), dict(economia_contabil_bi=b1, muda_de_maos_bi=b1, realizavel_pct_da_despesa_municipal=b2))
     t_ts = md(ts, dict(suposicao="Suposição (menor a maior valor)", simulacao="Simulação", central="Central", com_o_menor_valor="Com o menor", com_o_maior_valor="Com o maior"), dict(central=b1, com_o_menor_valor=b1, com_o_maior_valor=b1))
     ue = uf[uf.cenario == F.NOMES["P2_necessidades"]].sort_values("variacao_pct"); li = lambda t: ", ".join(f"{i} ({sg(j)}%)" for i, j in zip(t.uf, t.variacao_pct)); qv = lambda c, q: q5[(q5.cenario == F.NOMES[c]) & q5.quinto_de_pobreza.str.startswith(str(q))].iloc[0]
     kk = ff[(ff.cenario == "Todas até 5 mil hab.")]; serv = Z.servicos_pela_curva_com_receita_bi; al2 = al.loc[F.NOMES["P2_necessidades"]]; t4 = X("P3_teto4"); t3 = X("P3_faixas_novas")
     oc = ler("fpm_outros_criterios"); ig = oc[oc.criterio.str.startswith("Parte")].set_index("custo_de_escala"); fxo = ler("p6_parte_fixa", "fase2"); t_oc = md(oc, dict(criterio="Critério acrescentado", custo_de_escala="Custo de escala", parte_ate5mil_no_criterio_pct="Parte das de até 5 mil no critério (%)", var_com_10pct_do_fundo="FPM delas, com 10% do fundo no critério", var_com_30pct_do_fundo="Com 30% do fundo", fatia_do_fundo_para_empatar_pct="Fatia do fundo para empatar com hoje (%)"), dict(parte_ate5mil_no_criterio_pct=b1, var_com_10pct_do_fundo=lambda v: sg(v) + "%", var_com_30pct_do_fundo=lambda v: sg(v) + "%", fatia_do_fundo_para_empatar_pct=b0)).replace("s/d", "nem com 100%")
+    mt = ler("fusao_metricas"); mt["medida"] = mt.medida.str.strip(); mx = mt.set_index("medida"); vp, li_, sx, ij, em_, dn_ = (ler(k) for k in ("fusao_valor_presente", "fusao_limiares", "fusao_servicos_extremos", "fusao_incerteza_conjunta", "fusao_emancipacoes", "fpm_perdas_por_denominador")); la = li_[li_.taxa.isna()].limiar_pct.iloc[0]; lv = li_[li_.taxa.notna()].limiar_pct; e_ = em_.set_index("area"); dn2 = dn_.set_index("cenario").loc["P2_necessidades"]; r1c, r2c = mx.loc["Realizável no 10º ano, serviços fixos"], mx.loc["Realizável no 10º ano, serviços pela curva com receita"]
+    fxa = lambda x: b1(x.central) + ("" if pd.isna(x.faixa90_inf) else f" ({b1(x.faixa90_inf)} a {b1(x.faixa90_sup)})"); t_mt = "| Conta | O que supõe | R$ bilhões | % do gasto das envolvidas |\n|:---|:---|---:|---:|\n" + "".join(f"| {x.medida} | {x.suposicao} | {fxa(x)}, {x.periodicidade} | {b1(x.pct_do_gasto_das_envolvidas)} |\n" for x in mt.itertuples())
+    t_vp = "| Câmara | Serviços das fundidas | Saldo no 10º ano | Valor presente a 3% | a 5% | a 8% |\n|:---|:---|---:|---:|---:|---:|\n" + "".join(f"| {x.camara.replace('Câmara ', '')} | {x.servicos} | {b1(x.saldo_no_10o_ano_bi)} | {b1(x.valor_presente_3pct_bi)} | {b1(x.valor_presente_5pct_bi)} | {b1(x.valor_presente_8pct_bi)} |\n" for x in vp.itertuples())
+    t_li = "| Pergunta | Taxa | Economia da Câmara | Aumento dos serviços que zera a conta (%) |\n|:---|---:|:---|---:|\n" + "".join(f"| {x.metrica} | {'' if pd.isna(x.taxa) else b0(100 * x.taxa) + '%'} | {x.camara} | {b2(x.limiar_pct)} |\n" for x in li_.itertuples())
+    t_em = "| Área | Efeito de virar município (%) | Erro-padrão | Distingue-se de zero? | Inverso aritmético (R$ bi) |\n|:---|---:|---:|:---|---:|\n" + "".join(f"| {x.area} | {sg(x.efeito_da_emancipacao_pct, 1)} | {b1(x.erro_padrao_pct)} | {'sim' if x.significativo_a_5pct else 'não'} | {'' if pd.isna(x.inverso_aritmetico_bi) else b1(x.inverso_aritmetico_bi)} |\n" for x in em_.itertuples())
+    t_ij = "| Conta | Mediana | Faixa de 90% |\n|:---|---:|---:|\n" + "".join(f"| {x.medida.strip()} | {b1(x.mediana)} | {b1(x.faixa90_inf)} a {b1(x.faixa90_sup)} |\n" for x in ij.itertuples())
     txt = f"""---
 title: "Projeto Federa, Fase VII: contrafactuais"
 subtitle: "Relatório técnico"
@@ -42,15 +48,15 @@ lang: pt-BR
 
 # Resumo
 
-**Mudar a regra do FPM troca o dinheiro de mãos e não gera economia. Compartilhar estruturas ou fundir cidades gera alguma, mas bem menor do que aparece no papel.** Tudo aqui é simulação hipotética, com o total nacional do fundo parado em R$ {b1(M.fpm_A_atual.sum() / 1e9)} bilhões, o valor de 2025.
+**Mudar a regra do FPM troca o dinheiro de mãos e não gera economia. Compartilhar estruturas ou fundir cidades talvez gere alguma, muito menor do que aparece no papel, e ela some com pequenas altas no custo dos serviços.** Tudo aqui é simulação condicional, não previsão, com o total nacional do fundo parado em R$ {b1(M.fpm_A_atual.sum() / 1e9)} bilhões, o valor de 2025.
 
 - **Cidades de até 5 mil habitantes.** Perdem FPM em todos os 8 mil sorteios de pesos entre população, pobreza e necessidades: de {b0(-vmax)}% a {b0(-vmin)}%. Perdem mesmo quando se aceita todo o custo extra que a Fase III mediu nelas. Para justificar o que recebem hoje, esse custo teria de ser de {b1(emn)} a {b1(emx)} vezes o medido. Só uma parte igual para cada cidade, perto de um terço do fundo, chegaria ao valor atual.
 - **Os mais pobres não ganham automaticamente.** O quinto mais pobre da população recebe mais que hoje em só {b0(s1.mais_pobre_ganha_pct_sorteios)}% dos sorteios. Depende do peso dado à pobreza: com valor igual por habitante, perde {b0(-em.var_mais_pobre_sem_escala_pct['Só população'])}%.
 - **Redução gradual.** Se o fundo crescer 2% ao ano acima da inflação e todo o ganho for para quem está abaixo do alvo, nenhuma cidade recebe menos que hoje em valor real, e {b0(gg(c2, 10).distorcao_eliminada_pct)}% da diferença some em dez anos. Quem está acima do alvo deixa de receber a sua parte do crescimento.
-- **Fusão das cidades de até 5 mil.** A conta no papel dá R$ {b1(Z.contabil_central)} bilhões por ano. O que daria para realizar no décimo ano fica perto de R$ {b1(Z.realizavel_ano10_central)} bilhões ({b1(Z.realizavel_ano10_ic_inf)} a {b1(Z.realizavel_ano10_ic_sup)}). Pela lei atual, as cidades fundidas ainda perderiam R$ {b1(Z.fpm_perdido_bi)} bilhões de FPM para outras do mesmo Estado.
+- **Fusão das cidades de até 5 mil: sem previsão.** A conta teórica dá R$ {b1(Z.contabil_central)} bilhões por ano; com a receita também somada, R$ {b1(Z.mesma_receita_central)} bilhão. Em cenários para o décimo ano, o saldo vai de R$ {b1(r1c.central)} bilhões, se os serviços não mudarem de custo, a R$ {b1(r2c.central)} bilhão, se seguirem a curva com receita. Ele chega a zero se os serviços encarecerem {b1(la)}%. Pela lei atual, as cidades fundidas ainda perderiam R$ {b1(Z.fpm_perdido_bi)} bilhões de FPM para outras do mesmo Estado.
 - **Compensação aos polos.** Tira dinheiro das cidades menores e mais pobres e leva às maiores. A Fase IV não achou, na média, polos bancando os vizinhos com recurso próprio, então falta base para uma compensação geral.
 
-**O que está firme e o que não está.** A direção dos resultados do FPM por porte é firme. As economias realizáveis dependem de suposições sobre servidores e custos de transição, que não têm dado público por cidade; são ordens de grandeza. Não há base para prever efeito nos indicadores sociais, e nenhum cenário faz isso.
+**O que está firme e o que não está.** A direção dos resultados do FPM por porte é firme. As economias dependem de suposições sobre serviços, servidores e transição, sem dado observado de fusões no Brasil. Não há base para prever efeito nos indicadores sociais, e nenhum cenário faz isso.
 
 # 1. O que há de novo em relação à Fase II
 
@@ -70,7 +76,7 @@ A Fase II já tinha testado valor igual por habitante, população vezes pobreza
 
 **Necessidades (cenário 2).** Um terço do peso vai para a população, um terço para os moradores com até meio salário mínimo por pessoa e um terço, em partes iguais, para crianças, idosos, falta de água, esgoto e coleta de lixo, e analfabetismo. **Esses pesos são uma escolha do estudo.** A seção 2.3 mostra o que muda com outros.
 
-**Custo de escala (2b e 2c).** A Fase III mediu que cidades de até 5 mil habitantes gastam 85% a mais por habitante para os mesmos resultados. O 2b aceita esse custo inteiro; o 2c, a metade. Parte dele pode existir justamente porque o FPM é maior, então o 2b favorece as pequenas.
+**Custo de escala (2b e 2c).** A Fase III achou que cidades de até 5 mil habitantes gastam 85% a mais por habitante, com resultados parecidos. É uma associação, não um custo de escala medido. O 2b trata essa diferença inteira como se fosse custo; o 2c, a metade. Parte dela pode existir justamente porque o FPM é maior, então o 2b é uma concessão às pequenas.
 
 **Capacidade (2d).** O fundo completa a receita própria e do Estado até um piso por necessidade.
 
@@ -82,7 +88,7 @@ Reais de 2025. "Não pagam administração e Câmara": receita própria mais FPM
 {t_fx}
 - **As cidades de até 5 mil perdem em todos os cenários.** O menor corte vem do teto de quatro vezes a média por habitante ({sg(t4.var_ate5mil_pct)}%).
 - **Quem mais ganha são as cidades acima de 500 mil**, que hoje recebem pouco por morador. O cenário 2d é a exceção: elas arrecadam mais e perdem.
-- **A troca seria brusca.** Com necessidades, {b0(X('P2_necessidades').perdem_mais_20pct_receita)} cidades perderiam mais de 20% da receita, e {b0(X('P2_necessidades').nao_pagam_adm_e_camara)} não pagariam administração e Câmara com receita própria e FPM. Hoje são {b0(r.nao_pagam_adm_e_camara.iloc[0])}.
+- **A troca seria brusca.** Com necessidades, {b0(X('P2_necessidades').perdem_mais_20pct_receita)} cidades perderiam mais de 20% da receita bruta (com a receita menos a retenção do Fundeb sobre o FPM, seriam {b0(dn2.receita_menos_retencao_do_fpm)}; com a receita média de 2019 a 2025, {b0(dn2.receita_media_2019_2025)}), e {b0(X('P2_necessidades').nao_pagam_adm_e_camara)} não pagariam administração e Câmara com receita própria e FPM. Hoje são {b0(r.nao_pagam_adm_e_camara.iloc[0])}.
 - **Entre Estados, no cenário 2,** as maiores quedas são {li(ue.head(5))}. As maiores altas são {li(ue.tail(4)[::-1])}. O caso de Brasília é à parte: ela soma funções de Estado e de município e hoje recebe só como capital.
 
 ## 2.2 O Fundeb muda a conta, mas pouco
@@ -126,9 +132,9 @@ Três caminhos: trocar um pouco a cada ano, limitar a perda anual a uma parte da
 
 **Duas mudanças pequenas na lei atual.** Criar faixas de coeficiente 0,2 (até 3.396 habitantes) e 0,4 (até 6.792) move R$ {b1(t3.muda_de_maos_bi)} bilhões, dentro de cada Estado, e corta {b0(-t3.var_ate5mil_pct)}% do FPM das cidades de até 5 mil. Um teto de quatro vezes a média nacional por habitante move R$ {b1(t4.muda_de_maos_bi)} bilhões e atinge {b0(t4.perdem)} cidades. As duas deixariam centenas de cidades com perda acima de 20% da receita ({b0(t3.perdem_mais_20pct_receita)} e {b0(t4.perdem_mais_20pct_receita)}) se valessem de uma vez.
 
-# 4. Economia contábil e economia realizável
+# 4. Economia contábil e cenários realizáveis
 
-Antes das simulações 4 e 5, é preciso separar três números que costumam aparecer como se fossem um só.
+Antes das simulações 4 e 5, é preciso separar três contas que costumam aparecer como se fossem uma só.
 
 1. **Contábil.** Supõe que o grupo passaria a gastar, por habitante, como uma cidade do tamanho somado. É a conta que aparece no debate público.
 2. **Com a mesma receita.** Quando cidades se juntam, somam população **e** receita. A Fase II mostrou que o gasto administrativo acompanha a receita. Descontando isso, o ganho de escala encolhe.
@@ -137,7 +143,7 @@ Antes das simulações 4 e 5, é preciso separar três números que costumam apa
 Quanto se economiza quando uma cidade de até 30,6 mil habitantes dobra de tamanho:
 
 {t_el}
-**Mais da metade do ganho de escala aparente acompanha o dinheiro, e não só o tamanho.** Em saúde, educação e demais áreas, com população e receita dobrando juntas, o ganho fica perto de zero ou some. Por isso o realizável só conta administração e Câmara.
+**Mais da metade do ganho de escala aparente acompanha o dinheiro, e não só o tamanho.** Em saúde, educação e demais áreas, com população e receita dobrando juntas, o ganho fica perto de zero ou some. Por isso o cenário principal só conta administração e Câmara. **Isso supõe que os serviços não mudam de custo**, o que a seção 6.3 põe à prova.
 
 # 5. Compartilhar estruturas administrativas
 
@@ -170,13 +176,40 @@ R$ bilhões por ano. "Saldo negativo": a perda de FPM é maior que a economia re
 Fusão das cidades de até 5 mil habitantes, em % do gasto de cada área nas cidades envolvidas:
 
 {t_ar}
-- **Só administração e Câmara têm economia que se sustenta.** Fundir não fecha escola nem posto de saúde. Se saúde, educação e demais áreas seguissem a curva com receita, o total cairia R$ {b1(-serv)} bilhão, para perto de R$ {b1(Z.realizavel_ano10_central + serv)} bilhão.
-- **Há um teste brasileiro, no sentido contrário.** Um estudo comparou áreas que viraram município nos anos 1990 com áreas que tentaram e não conseguiram: o gasto por habitante subiu 7,4% em administração e 11,1% no Legislativo [6]. Desfazer isso daria cerca de R$ {b1(ext)} bilhão por ano, menos que o nosso valor central. **A economia realizável está, então, mais para {b0(ext)} a {b1(Z.realizavel_ano10_ic_sup)} bilhões do que para {b0(Z.contabil_central)}.**
-- **Fora do Brasil**, a reforma da Dinamarca reduziu o custo administrativo por habitante [7], mas não o gasto total [8].
+- **O cenário principal supõe que só administração e Câmara encolhem.** Se saúde, educação e demais áreas seguissem a curva com receita, o total cairia R$ {b1(-serv)} bilhão, para perto de R$ {b1(Z.realizavel_ano10_central + serv)} bilhão.
+- **Fora do Brasil**, a reforma da Dinamarca reduziu o custo administrativo por habitante [7], mas não o gasto total [8]. Na Saxônia, unir distritos grandes também não reduziu o gasto [11].
 
-## 6.3 O FPM perdido não é economia
+## 6.3 As contas lado a lado, e quando a economia some
 
-Duas cidades de coeficiente 0,6 viram uma de 0,6. Como a cota de cada Estado é fixa, o que elas deixam de receber vai para as outras do mesmo Estado. Na fusão até 5 mil, são R$ {b1(Z.fpm_perdido_bi)} bilhões, repartidos entre {b0(Z.outras_que_ganham)} cidades. **Em {b0(Z.unidades_saldo_negativo)} de {b0(Z.unidades_avaliadas)} fusões, a perda de FPM supera a economia realizável.** Para os moradores dessas cidades, a fusão pela lei atual seria um mau negócio, salvo se a lei preservasse a soma das cotas.
+*Seção refeita depois da auditoria (correções C04, C05 e C14; achados A11, N2, N4, N5 e N6).*
+
+{t_mt}
+**São perguntas diferentes, não estimativas da mesma coisa.** A primeira ignora a receita. A segunda inclui os serviços. As do décimo ano dependem do que se supõe para eles. Nenhuma foi observada numa fusão real.
+
+**O que acontece em 20 anos** (R$ bilhões de 2025, já com a transição):
+
+{t_vp}
+**Quanto os serviços precisam encarecer para a economia sumir?** Há duas respostas, porque há duas perguntas:
+
+{t_li}
+A primeira linha olha um ano só, já com tudo implantado. As outras somam 20 anos, com transição e anos iniciais fracos, e por isso o limite é menor.
+
+- **Serviços podem encarecer.** Levar saúde e educação de todos ao maior gasto por morador de cada grupo custaria R$ {b1(sx.mudanca_bi.iloc[0])} bilhões por ano. Levar todos ao da sede mudaria a conta em R$ {b1(sx.mudanca_bi.iloc[1])} bilhões, com corte nas absorvidas. São extremos aritméticos, não previsões. Igualar salários, transporte e distância não têm dado para medir.
+- **A Câmara é um terço do ganho** e, no cenário principal, some no primeiro ano. Na prática há mandatos em curso; a tabela mostra o que muda esperando quatro anos.
+- **As áreas não variam sozinhas.** Reestimando as cinco juntas, com sorteio de Estados:
+
+{t_ij}
+## 6.4 O que se sabe do caminho contrário
+
+Lima e Leite [6] compararam áreas que viraram município nos anos 1990 com áreas que tentaram e não conseguiram. **Todos os resultados de gasto publicados, e o do FPM:**
+
+{t_em}
+- **A versão anterior deste relatório citava só administração e Legislativo.** Com essas duas áreas, o inverso aritmético dá R$ {b1(ext)} bilhão. Com a despesa total, R$ {b1(e_.inverso_aritmetico_bi['Despesa total'])} bilhões. A frase que usava o primeiro número para apoiar a nossa conta foi retirada.
+- **Nenhum dos dois mede a economia de uma fusão.** O FPM por habitante das cidades novas subiu {b0(e_.efeito_da_emancipacao_pct['FPM por habitante'])}%, então parte do gasto maior segue o dinheiro. Parte pode ser serviço que antes faltava. E desfazer uma cidade décadas depois não é o contrário de criá-la: servidores, prédios e contratos ficam.
+
+## 6.5 O FPM perdido não é economia
+
+Duas cidades de coeficiente 0,6 viram uma de 0,6. Como a cota de cada Estado é fixa, o que elas deixam de receber vai para as outras do mesmo Estado. Na fusão até 5 mil, são R$ {b1(Z.fpm_perdido_bi)} bilhões, repartidos entre {b0(Z.outras_que_ganham)} cidades. **Em {b0(Z.unidades_saldo_negativo)} de {b0(Z.unidades_avaliadas)} fusões, a perda de FPM supera a economia do cenário com serviços sem mudança.** Quem recebe também gasta: não há por que esperar queda no gasto municipal do país. Para os moradores dessas cidades, a fusão pela lei atual seria um mau negócio, salvo se a lei preservasse a soma das cotas.
 
 **Distância.** {b0(Z.pop_absorvida_a_mais_de_30km_pct)}% dos moradores absorvidos ficariam a mais de 30 km da nova sede, em linha reta. O custo desse deslocamento não está na conta.
 
@@ -197,7 +230,7 @@ A base são as 14 milhões de internações reais de 2024 da Fase IV e a despesa
 # 8. Quadro final: papel, realidade e troca de mãos
 
 {t_qd}
-R$ bilhões por ano. A despesa das prefeituras é de R$ {b0(G)} bilhões por ano. **Mesmo a fusão mais radical simulada, de todas as cidades abaixo de 20 mil habitantes, realizaria menos de 1% disso.**
+R$ bilhões por ano. A despesa das prefeituras é de R$ {b0(G)} bilhões por ano. **Mesmo a fusão mais radical simulada, de todas as cidades abaixo de 20 mil habitantes, renderia menos de 1% disso no cenário com serviços sem mudança.**
 
 **Quais suposições mais pesam na economia realizável do décimo ano (R$ bilhões):**
 
@@ -205,9 +238,9 @@ R$ bilhões por ano. A despesa das prefeituras é de R$ {b0(G)} bilhões por ano
 
 # 9. O que dá para dizer sobre os efeitos
 
-A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM elevam a receita em 2,9% e a despesa em 2,1%, sem ganho mensurável no IPS. Usar isso aqui exige ficar perto do que foi medido: mesmo porte e mudança de até 33%.
+A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM elevam a receita em 2,9% e, no modelo da segunda versão, a despesa em 2,1%. O valor da despesa é provisório: muda com o modelo e o período. Ganho no IPS não foi detectado. Usar isso aqui exige ficar perto do que foi medido: mesmo porte e mudança de até 33%.
 
-- **No cenário 2, só {b0(al2.no_porte_e_tamanho)} cidades ({b0(al2.pct_dos_municipios)}%) cumprem as duas condições.** Nelas, R$ {b1(al2.fpm_muda_bi)} bilhões de FPM a mais ou a menos mudariam a despesa em cerca de R$ {b1(al2.despesa_muda_bi)} bilhões ({b1(al2.despesa_muda_ic_inf)} a {b1(al2.despesa_muda_ic_sup)}), praticamente um para um.
+- **No cenário 2, só {b0(al2.no_porte_e_tamanho)} cidades ({b0(al2.pct_dos_municipios)}%) cumprem as duas condições.** Nelas, R$ {b1(al2.fpm_muda_bi)} bilhões de FPM a mais ou a menos mudariam a despesa em cerca de R$ {b1(al2.despesa_muda_bi)} bilhões ({b1(al2.despesa_muda_ic_inf)} a {b1(al2.despesa_muda_ic_sup)}), praticamente um para um. **Essa conta usa o modelo da segunda versão e herda a incerteza dele.**
 - **Nenhuma cidade de até 8,5 mil habitantes entra**, e são elas as mais afetadas.
 - **Nenhum ganho ou perda social foi simulado.** Não haver ganho medido com dinheiro a mais não garante que cortes grandes sejam inofensivos.
 
@@ -220,7 +253,7 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 | Distribuir por necessidade ajuda os mais pobres | **Depende dos pesos**: acontece em {b0(s1.mais_pobre_ganha_pct_sorteios)}% dos sorteios |
 | Só dá para corrigir tirando dinheiro de alguém | **Rejeitada, se o fundo crescer**; leva anos ou décadas |
 | Mudar a regra do FPM gera economia | **Rejeitada**: só muda quem recebe |
-| Fundir cidades pequenas economiza o que a curva de custo indica | **Rejeitada**: o realizável é cerca de {b0(100 * Z.realizavel_ano10_central / Z.contabil_central)}% do contábil |
+| Fundir cidades pequenas economiza o que a curva de custo indica | **Sem apoio**: com a receita também somada, sobra perto de {b0(100 * Z.mesma_receita_central / Z.contabil_central)}% da conta teórica. Quanto uma fusão real renderia não está identificado |
 | O FPM que as fundidas deixam de receber é economia | **Rejeitada**: vai para outras cidades do Estado |
 | Compartilhar rende tanto quanto fundir | **Incerta**: valores próximos por real de administração, com suposições diferentes |
 | Os polos precisam de compensação geral | **Não sustentada** com estes dados; {b0(P('C5_fundo_so_excesso').polos_acima_das_parecidas)} casos merecem exame |
@@ -232,11 +265,11 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 - **O custo de escala vem de comparação entre cidades**, não de experimento. A Fase III não separou escala de dinheiro disponível, e a curva "com a mesma receita" também é associação, não prova de causa.
 - **Regra legal.** A fusão usa a regra pura do FPM, sem proteções nem decisões judiciais. As cotas de ICMS e outras transferências das cidades fundidas não foram recalculadas.
 - **Cadeiras de vereador:** usa o máximo permitido pela Constituição para cada população [9]; o número real pode ser menor.
-- **Igualar salários entre as cidades fundidas** poderia custar mais. Não há dado para medir.
+- **Igualar salários entre as cidades fundidas** poderia custar mais. Não há dado para medir. A seção 6.3 mostra quanto bastaria para a economia sumir.
 - **Vizinhança** pela malha simplificada do IBGE, e distância em linha reta entre os centros dos territórios, não entre as sedes.
 - **Compensação aos polos:** só internações do SUS de 2024. Ambulatório e escolas não entram; pares de cidades entre Estados (1,3%) são estimados.
 - **Infraestrutura pública** segue sem definição e não entrou.
-- **O que melhoraria os resultados:** vínculos de servidores por área e idade (Rais, não coletada nesta fase) no lugar da suposição de saídas; e os coeficientes oficiais por município, em `portal.tcu.gov.br`, que as Fases II e VI registraram como bloqueado aqui.
+- **O que melhoraria os resultados:** vínculos de servidores por área e idade (Rais, não coletada nesta fase) no lugar da suposição de saídas; e contas de cidades que de fato se fundiram, que não existem no Brasil recente.
 
 # 12. O que falta dos entregáveis do projeto
 
@@ -248,8 +281,8 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 | Relatório técnico com referências | Um por fase, da II à VII; falta juntar em um só |
 | Análise de sensibilidade | Feita em cada fase; falta o resumo único |
 | Registro de limitações e hipóteses rejeitadas | Em cada relatório e em `docs/bloqueios_e_limitacoes.md` |
-| Relatório executivo | **Falta** |
-| Painel interativo com mapas e rankings | **Falta** |
+| Relatório executivo | Pronto |
+| Painel interativo com mapas e rankings | Pronto |
 | Fichas individuais dos municípios | **Faltam**; a Fase V fez as dos 20 primeiros do IPS |
 
 # Referências
@@ -265,7 +298,9 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 9. Brasil. [Emenda Constitucional 58/2009](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-58-23-setembro-2009-591351-publicacaooriginal-116418-pl.html), art. 29, IV.
 10. Dados: Tesouro Nacional (FPM por município, DCA/SICONFI de municípios e Estados), IBGE (Censo 2022, estimativas de 2024 e 2025, malha municipal), Ministério da Saúde (SIH/SUS, TabNet). Fases I a VI deste projeto.
 
-As referências 1 a 9 foram lidas por leitor de páginas, que resume o texto; das 2, 7 e 8, só o resumo. Confira os números citados no original antes de publicar. Hashes e datas de acesso: `manifest/manifest.jsonl`. Como reproduzir: `python3 -I code/run_phase7.py`.
+11. Roesel, F. [Do mergers of large local governments reduce expenditures?](https://ideas.repec.org/p/ces/ifowps/_224.html). ifo Working Paper 224, 2016. (Lido o resumo.)
+
+A referência 6 foi lida por inteiro na revisão posterior à auditoria. As demais, de 1 a 9, foram lidas por leitor de páginas, que resume o texto; das 2, 7 e 8, só o resumo. Confira os números citados no original antes de publicar. Hashes e datas de acesso: `manifest/manifest.jsonl`. Como reproduzir: `python3 -I code/run_phase7.py`.
 """
     DEST.mkdir(parents=True, exist_ok=True); p = DEST / "relatorio_tecnico_fase7.md"; p.write_text(txt, encoding="utf-8")
     if shutil.which("pandoc"): subprocess.run(["pandoc", str(p), "-o", str(DEST / "relatorio_tecnico_fase7.docx"), "--resource-path", str(DEST)], check=True); _ajustar(DEST / "relatorio_tecnico_fase7.docx")

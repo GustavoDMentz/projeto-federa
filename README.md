@@ -22,20 +22,26 @@ O estudo não partiu da ideia de que cidade pequena é ineficiente nem de que ci
 
 ## O que encontrou
 
-| Pergunta | Resultado | Tipo | Limite |
+| Pergunta | Resultado | Classe | Limite |
 |:---|:---|:---|:---|
-| As cidades muito pequenas recebem mais FPM? | Sim. As de até 5 mil habitantes têm 2,0% da população e 10,1% do fundo. | Descrição | Não diz se o valor é justo |
-| Pobreza, necessidades e custo extra explicam isso? | Não, em nenhum de 8 mil conjuntos de pesos | Simulação | Um piso igual por cidade, perto de um terço do fundo, manteria o valor de hoje |
-| Elas gastam mais por morador para o mesmo resultado? | Sim: 85% a mais que as de 20 a 50 mil | Comparação | Não separa falta de escala de dinheiro disponível |
-| Com o mesmo gasto, entregam menos? | Não, mas um dos métodos discorda | Comparação | Firmeza média |
-| O ranking do IPS mostra a ordem real das cidades? | Não. Mostra faixas: o intervalo de uma cidade típica cobre 27% da lista. | Comparação | A posição sozinha não deve ser citada |
-| O que 10% a mais de FPM provoca? | Receita +2,9% e despesa +2,1%. A fatia da administração não muda, e não há melhora social mensurável. | Efeito causal | **Só para cidades de cerca de 8,5 a 61 mil habitantes** |
-| Outra regra do FPM geraria economia? | Não. Só muda quem recebe. | Simulação | Não prevê efeito social |
-| Fundir as cidades de até 5 mil economizaria quanto? | Perto de R$ 2,3 bilhões por ano, e não os R$ 17,8 bilhões da conta no papel | Simulação | Ordem de grandeza: depende de suposições sem dado público |
+| As cidades muito pequenas recebem mais FPM? | Sim. As de até 5 mil habitantes têm 2,0% da população e 10,1% do fundo. | Fato descritivo | Não diz se o valor é justo |
+| Pobreza, necessidades e custo extra explicam isso? | Não, em nenhum de 8 mil conjuntos de pesos | Simulação condicional | Vale para os seis critérios testados |
+| Elas gastam mais por morador? | Sim: 85% a mais que as de 20 a 50 mil, com resultados parecidos | Associação | Não mede ineficiência, desperdício nem custo de escala |
+| Com o mesmo gasto, entregam menos? | Não detectado, e um dos métodos discorda | Associação | Poucas cidades comparáveis |
+| O ranking do IPS mostra a ordem real das cidades? | Não. Mostra faixas: o intervalo de uma cidade típica cobre 27% da lista. | Associação | A posição sozinha não deve ser citada |
+| O FPM a mais aumenta a receita? | Sim: +2,9% para 10% a mais de FPM, em boa parte por ser receita ele mesmo | Causal, sob hipóteses | **Só para cidades de cerca de 8,5 a 61 mil habitantes** |
+| E a despesa? | Provavelmente. O valor depende do modelo: +2,1% juntando 2014 a 2022, +1,4% dentro de cada período, sem sinal claro só em 2019 a 2022 | Causal provisório | Mesma faixa de cidades. Não cite um valor único |
+| Melhora os indicadores sociais? | Não detectado, o que não prova que não melhore | Causal provisório | Ganhos pequenos ou lentos são possíveis |
+| Outra regra do FPM geraria economia? | Não. Só muda quem recebe. | Simulação condicional | Não prevê efeito social |
+| Fundir as cidades de até 5 mil economizaria quanto? | Sem previsão confiável. A conta teórica dá R$ 17,8 bilhões por ano; os cenários com receita somada ficam entre R$ 1,4 e 2,3 bilhões e somem se os serviços encarecerem perto de 3% | Simulação condicional | Nenhuma fusão real foi observada |
 
 **O que o estudo não responde:** se o dinheiro das cidades muito pequenas é bem ou mal gasto. Abaixo de 10.188 habitantes não existe degrau na regra do FPM, então não há como estimar o efeito nelas.
 
-**Duas ressalvas sobre o efeito causal.** A comparação prevista no projeto confirma sozinha só a alta da receita. As que sustentam os outros números foram acrescentadas depois de ver que ela era imprecisa. Um teste simples de validade falhou, e a versão completa, feita em seguida, passou. As hipóteses rejeitadas e as limitações estão em cada relatório e em [`docs/bloqueios_e_limitacoes.md`](docs/bloqueios_e_limitacoes.md).
+**Ressalvas sobre o efeito causal.** A comparação prevista no projeto confirma sozinha só a alta da receita. As que sustentam os outros números foram acrescentadas depois de ver que ela era imprecisa. Um teste simples de validade falhou, e versões mais completas, feitas em seguida, passaram. As hipóteses rejeitadas e as limitações estão em cada relatório e em [`docs/bloqueios_e_limitacoes.md`](docs/bloqueios_e_limitacoes.md).
+
+## Auditoria e correções
+
+O projeto passou por um parecer independente (14 achados), por um contraditório e por uma rodada de correções. **Os erros não foram apagados:** [`docs/auditoria/`](docs/auditoria/README.md) guarda o parecer, o contraditório, cada correção, os números antigos e novos, a conferência com as fontes e o que continua em aberto. A versão auditada é o commit `941fca1`.
 
 ## O que há em cada pasta
 
@@ -44,6 +50,7 @@ O estudo não partiu da ideia de que cidade pequena é ineficiente nem de que ci
 | `relatorios/` | Relatório executivo, relatórios técnicos das Fases II a VII e painel |
 | `processed/` | Tabelas finais, em Parquet e CSV. A principal é `base_municipal_consolidada`, com uma linha por município. |
 | `code/` | Código em Python, um `run_phaseN.py` por fase, e testes em `code/tests/` |
+| `docs/auditoria/` | Parecer, contraditório, correções, validação das fontes, limitações e protocolo para dados futuros |
 | `docs/` | Catálogo de fontes, decisões metodológicas, bloqueios e limitações, e [guia das tabelas](docs/guia_das_tabelas.md) |
 | `raw/` | Arquivos como vieram da fonte |
 | `interim/` | Tabelas intermediárias |
@@ -104,7 +111,7 @@ python3 -I code/run_executivo.py
 python3 -I code/run_painel.py
 ```
 
-Em 29/12/2026, num clone novo, todos os testes passaram. As Fases II, III, V, VI e VII, o relatório executivo e o painel foram refeitos e deram os mesmos números. Na Fase III, alguns intervalos mudam nas casas decimais, porque dependem de ajuste iterativo, e o relatório sai igual. A Fase IV foi refeita só a partir das tabelas já coletadas, e a coleta do SICONFI não foi repetida.
+O registro dos testes e das execuções está em [`docs/auditoria/registro_de_testes.md`](docs/auditoria/registro_de_testes.md). Conferir a integridade dos arquivos: `python3 -I code/gerar_manifesto.py --conferir`.
 
 - **Fase IV:** baixa 1,1 GB de microdados do Censo 2010 e faz cerca de 4,5 mil consultas ao TabNet, o que leva mais de uma hora.
 - **Fase I do zero:** recolhe tudo das fontes, incluindo cerca de 4 horas de SICONFI. O passo a passo está no [guia das tabelas](docs/guia_das_tabelas.md).
@@ -118,6 +125,7 @@ As fontes oficiais podem corrigir dados depois da coleta. Se um número não bat
 |:---|:---|:---|
 | Tesouro Nacional | FPM por município, transferências, contas das prefeituras (SICONFI) | ODbL 1.0, segundo o portal Tesouro Transparente |
 | IBGE | Censos 2010 e 2022, estimativas de população, PIB dos Municípios, REGIC 2018, MUNIC, malha municipal | Dados do Poder Executivo federal, de uso livre com a fonte citada (Decreto 8.777/2016) |
+| Tribunal de Contas da União | Coeficientes do FPM por município, 2014 a 2025 | Publicação oficial, de uso livre com a fonte citada |
 | Ministério da Saúde | SIH, SIA, CNES, SIM e Sinasc, em tabelas somadas do TabNet | Idem |
 | Banco Central | IPCA (série 433 do SGS) | Idem |
 | Instituto IPS Brasil | IPS Brasil 2026 | Relatórios em CC BY 4.0; exportação do site com direitos reservados, por isso fora daqui |
@@ -129,12 +137,12 @@ A ODbL pede que bases derivadas dela, quando publicadas, mantenham a mesma licen
 - Fichas individuais dos municípios (o painel já traz uma versão resumida)
 - Relatório técnico único, reunindo as fases
 - Infraestrutura pública: estava no plano, mas ainda não foi definida e não está na base
-- Ideb por ano, coeficientes oficiais do FPM por município (TCU) e destino das internações entre Estados
+- Ideb por ano e servidores por área e salário (Rais)
 - População de 2023: o IBGE não publicou estimativa para esse ano
 
 ## Como o trabalho foi feito
 
-O roteiro, as hipóteses e as decisões de escopo são de quem mantém o projeto. A coleta, o código, as análises e os textos foram feitos com o apoio do Claude, IA da Anthropic, em dezembro de 2026. O trabalho não passou por revisão de pares.
+O roteiro, as hipóteses e as decisões de escopo são de quem mantém o projeto. A coleta, o código, as análises e os textos foram feitos com o apoio do Claude, IA da Anthropic, em dezembro de 2026. O trabalho passou por uma auditoria independente, mas não por revisão de pares.
 
 Parte das referências dos relatórios técnicos foi lida em resumo, não no texto integral. Confira o original antes de citar uma delas. O relatório executivo diz quais foram conferidas na fonte.
 
@@ -144,7 +152,7 @@ Se usar algo daqui, cite o **Projeto Federa**.
 
 O GitHub também gera a citação pelo botão *Cite this repository*, a partir de [`CITATION.cff`](CITATION.cff).
 
-Cite também a fonte original dos dados. Use a posição de uma cidade no IPS sempre com o intervalo, e a economia de fusões sempre com as duas contas, a do papel e a realizável.
+Cite também a fonte original dos dados. Use a posição de uma cidade no IPS sempre com o intervalo, e a economia de fusões sempre com o cenário e o que ele supõe, nunca como valor único.
 
 ## Licença
 

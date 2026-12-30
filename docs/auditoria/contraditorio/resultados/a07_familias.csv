@@ -1,0 +1,7 @@
+familia,n,p05,sobrevivem_holm,quais
+limites falsos (28),28,1,0,
+"salto, fiscal",18,1,1,l_rec
+"dentes, fiscal",18,11,7,"l_rec, l_desp, l_admleg, l_adm, l_leg, l_pessoal, l_invest"
+"mesma cidade, fiscal",18,14,9,"l_rec, l_desp, l_admleg, l_adm, l_leg, l_educ, l_urbano, l_pessoal, l_invest"
+"dentes, social",15,2,0,
+"tres metodos juntos, fiscal",54,26,12,"dentes:l_rec, dentes:l_desp, dentes:l_admleg, dentes:l_adm, dentes:l_leg, mesma:l_rec, mesma:l_desp, mesma:l_admleg, mesma:l_educ, mesma:l_urbano, mesma:l_pessoal, mesma:l_invest"

@@ -222,7 +222,7 @@ def contexto(b) -> pd.DataFrame:
 def base_fiscal(k, b, p0) -> pd.DataFrame:
     """Município e ano, 2019 a 2022: receitas e despesas por habitante (população que fixou o FPM), em reais de 2025."""
     mensal = pd.read_parquet(config.PROCESSED / "fase2" / "fpm_mensal_2018_2026.parquet"); lim, _ = painel_limpo(b, p0, mensal)
-    v = ["rec_corrente_bruta", "rec_tributaria_propria", "rec_transf_correntes", "rec_capital_bruta", "fpm_bruto", "desp_total_exceto_intra_liq", "desp_pessoal_liq", "desp_investimentos_liq"] + sum(FUNCOES.values(), [])
+    v = ["rec_corrente_bruta", "rec_tributaria_propria", "rec_transf_correntes", "rec_capital_bruta", "fpm_bruto", "desp_total_exceto_intra_liq", "desp_pessoal_liq", "desp_pessoal_intra_liq", "desp_investimentos_liq"] + sum(FUNCOES.values(), [])
     q = p0[["cod_ibge", "ano"] + v].merge(lim[["cod_ibge", "ano", "fator", "dca_anomala"]], on=["cod_ibge", "ano"])
     n = contas_2014_2018().reindex(columns=["cod_ibge", "ano"] + v); n["fator"] = n.ano.map(serie_ipca()); t = pd.concat([q, n], ignore_index=True); ruim = pd.Series(False, index=t.index)
     for c in ("rec_corrente_bruta", "desp_total_exceto_intra_liq"):                # mesma regra da Fase II, com a mediana real de 2014 a 2025; as marcas de 2019 em diante não mudam
@@ -232,7 +232,8 @@ def base_fiscal(k, b, p0) -> pd.DataFrame:
     q.loc[q.dca_anomala, v] = np.nan; q.loc[q.rec_tributaria_propria < 0, "rec_tributaria_propria"] = np.nan
     d = k[k.ano.isin(ANOS_FISCAIS) & (k.coef_regra < 3.8)].merge(q, on=["cod_ibge", "ano"], how="left"); u = d.fator / d["pop"]; tem = d.desp_total_exceto_intra_liq.notna()
     d["fpm_pc"] = d.credito * u; d["rec_pc"] = d.rec_corrente_bruta * u; d["propria_pc"] = d.rec_tributaria_propria * u; d["transf_outras_pc"] = (d.rec_transf_correntes - d.fpm_bruto) * u
-    d["rec_capital_pc"] = d.rec_capital_bruta.where(~(tem & d.rec_capital_bruta.isna()), 0) * u; d["desp_pc"] = d.desp_total_exceto_intra_liq * u; d["pessoal_pc"] = d.desp_pessoal_liq * u; d["invest_pc"] = d.desp_investimentos_liq * u; d["custeio_pc"] = d.desp_pc - d.pessoal_pc - d.invest_pc
+    # pessoal sem a parte intraorçamentária, como a despesa total (correção C09, achado A04); linha intra ausente numa declaração entregue vale zero
+    d["rec_capital_pc"] = d.rec_capital_bruta.where(~(tem & d.rec_capital_bruta.isna()), 0) * u; d["desp_pc"] = d.desp_total_exceto_intra_liq * u; d["pessoal_pc"] = (d.desp_pessoal_liq - d.desp_pessoal_intra_liq.fillna(0)) * u; d["invest_pc"] = d.desp_investimentos_liq * u; d["custeio_pc"] = d.desp_pc - d.pessoal_pc - d.invest_pc
     for n, cs in FUNCOES.items():                                                  # linha ausente numa declaração entregue vale zero só nas funções menores; nas quatro grandes fica ausente
         x = d[cs]; s = x.fillna(0).sum(axis=1) if n in ("urbano", "assist", "prev") else x.sum(axis=1, min_count=1); d[n + "_pc"] = s.where(tem) * u
     d["admleg_pc"] = d.adm_pc + d.leg_pc; d["outras_pc"] = d.desp_pc - d[[n + "_pc" for n in FUNCOES]].sum(axis=1, min_count=len(FUNCOES))

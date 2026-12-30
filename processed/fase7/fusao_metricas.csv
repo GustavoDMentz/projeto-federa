@@ -1,0 +1,9 @@
+medida,suposicao,central,faixa90_inf,faixa90_sup,periodicidade,pct_do_gasto_das_envolvidas
+Economia contábil teórica,"Se o grupo gastasse, por habitante, como uma cidade do tamanho somado; ignora que a receita também se soma",17.76461096857915,17.276855712112365,18.219216775200554,por ano,18.756934348838048
+Economia condicionada à receita,"Mesma curva, com população e receita somadas; inclui serviços, que custariam mais",1.4116034825975532,0.7723500044628935,2.0290615347202183,por ano,1.4904550342534841
+"Realizável no 10º ano, serviços fixos","Só administração e Câmara; supõe que saúde, educação e demais áreas não mudam de custo",2.2988827511120813,1.8553223225519928,2.7759015333640638,por ano,2.4272973337020014
+"Realizável no 10º ano, serviços pela curva com receita","O anterior, menos o custo extra que a curva indica para os serviços",1.4973487804513814,1.053788351891293,1.9743675627033637,por ano,1.5809900268525625
+  parte da administração,"Saídas de pessoal de 2% a 5% ao ano, sem reposição",1.5007045519277122,1.2045392001718935,1.8294158484336414,por ano,1.5845332502523075
+  parte da Câmara,Da curva com receita à soma das Câmaras extintas,0.7970429819189848,0.4911686422005323,1.1137202776895614,por ano,0.8415654534455729
+Custo de transição,5% a 20% do gasto administrativo das absorvidas,0.634206419761518,0.29653041164464183,0.9838110945839615,uma vez,0.6696329123175764
+FPM que vai para outras cidades,"Regra legal pura; é redistribuição, não economia",10.78025845073113,,,por ano,11.382438961456362

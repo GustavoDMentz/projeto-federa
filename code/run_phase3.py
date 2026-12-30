@@ -51,6 +51,10 @@ def etapa_bootstrap(B):
     chave(elasticidade_custo_pop=dict(zip(("ic_inf", "mediana", "ic_sup"), map(float, np.quantile(par["sfa_custo"], [.025, .5, .975])))), ajustes_convergiram={k: float(v) for k, v in par.items() if k.endswith("_ok")}, reamostragens=B)
 
 
+def etapa_diferencial():
+    from federa import fase3_pos_auditoria as X; X.rodar()
+
+
 def etapa_relatorio():
     from federa import fase3_figuras as G, fase3_relatorio as T
     G.todas(); T.gerar(); raiz = config.ROOT; arq = sorted(p for q in (D.OUT, raiz / "relatorios" / "fase3") for p in q.rglob("*") if p.is_file())
@@ -58,5 +62,5 @@ def etapa_relatorio():
 
 
 if __name__ == "__main__":
-    q = argparse.ArgumentParser(); q.add_argument("--etapas", default="base,modelos,espacial,fronteira,bootstrap,relatorio"); q.add_argument("--reamostragens", type=int, default=200); o = q.parse_args()
+    q = argparse.ArgumentParser(); q.add_argument("--etapas", default="base,modelos,espacial,fronteira,bootstrap,diferencial,relatorio"); q.add_argument("--reamostragens", type=int, default=200); o = q.parse_args()
     for e in o.etapas.split(","): (etapa_bootstrap(o.reamostragens) if e == "bootstrap" else globals()["etapa_" + e]()); print("ok:", e, flush=True)

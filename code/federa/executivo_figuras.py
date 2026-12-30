@@ -56,18 +56,17 @@ def porte(n):
     p = n.p; nomes = [i if i != "20 a 50 mil" else "20 a 50 mil (referência)" for i in p.index]; fig, ax = plt.subplots(1, 2, figsize=(8.4, 3.45), sharey=True)
     _barras(ax[0], nomes, p.dif_pct.values, lambda x: sinal(x) + "%", "Gasto por morador para os\nmesmos resultados", (-30, 112), [AZUL] * len(p))
     _pontos(ax[1], nomes, p.serv_dif.values, p.serv_ic_inf.values, p.serv_ic_sup.values, lambda x: sinal(x, 1), "Nota dos serviços municipais com\no mesmo gasto (pontos, de 0 a 100)", (-4.6, 2.2))
-    _fim(fig, "e2_porte", "Cidade pequena gasta mais por morador, mas não entrega menos quando o gasto é igual",
+    _fim(fig, "e2_porte", "Cidade pequena gasta mais por morador; com gasto igual, não se detecta entrega menor",
          "Diferença para as cidades de 20 a 50 mil, com condições sociais e Estado iguais. Faixa clara: intervalo de 95%.", "Fontes: Tesouro Nacional, IBGE, IPS Brasil 2026. Associação, não causa.", .85)
 
 
 def efeito(n):
-    e = n.ef; L = [("Receita corrente", "l_rec"), ("Despesa total", "l_desp"), ("Administração e Câmara", "l_admleg"), ("Educação", "l_educ"), ("Saúde", "l_saude")]
-    t = 100 * e.loc["fiscal"].loc[[k for _, k in L], ["efeito_10pct", "ic_inf", "ic_sup"]]; i = n.ips
-    fig, ax = plt.subplots(1, 2, figsize=(8.4, 3.0), gridspec_kw={"width_ratios": [1.35, 1]})
-    _pontos(ax[0], [a for a, _ in L], t.efeito_10pct.values, t.ic_inf.values, t.ic_sup.values, lambda x: sinal(x, 1) + "%", "Contas da prefeitura, por morador", (-.8, 4.9))
-    _pontos(ax[1], ["Nota do IPS 2026"], [i.efeito_10pct], [i.ic_inf], [i.ic_sup], lambda x: sinal(x, 2) + "", "Progresso social (pontos)", (-.35, .85))
-    _fim(fig, "e3_efeito_do_fpm", "FPM a mais vira receita e gasto; o progresso social não muda de forma mensurável",
-         "Efeito de 10% a mais de FPM, cidades de 8,5 a 61 mil habitantes. Faixa clara: intervalo de 95%. Se cruza o zero, não é claro.", "Fontes: Tesouro Nacional (contas de 2014 a 2022), IBGE, IPS Brasil 2026.", .83)
+    x = lambda e, v: n.esp(e, v); V, P = "Versão auditada: 2014 a 2022", "Efeito fixo por cidade e período (só dentro dos períodos)"; L = [("Receita: 2014 a 2022", x(V, "l_rec")), ("Receita: dentro dos períodos", x(P, "l_rec")), ("Despesa: 2014 a 2022", x(V, "l_desp")), ("Despesa: dentro dos períodos", x(P, "l_desp")), ("Despesa: só 2014 a 2018", x("Só 2014 a 2018", "l_desp")), ("Despesa: só 2019 a 2022", x("Só 2019 a 2022", "l_desp")), ("Despesa: reta própria", x("Reta própria de cada cidade", "l_desp"))]; i = n.ips
+    fig, ax = plt.subplots(1, 2, figsize=(8.4, 3.7), gridspec_kw={"width_ratios": [1.5, 1]})
+    _pontos(ax[0], [a for a, _ in L], np.array([r.efeito_10pct for _, r in L]), np.array([r.ic_inf for _, r in L]), np.array([r.ic_sup for _, r in L]), lambda v: sinal(v, 1) + "%", "Contas da prefeitura, por morador", (-.8, 4.9))
+    _pontos(ax[1], ["Nota do IPS 2026"], [i.efeito_10pct], [i.ic_inf], [i.ic_sup], lambda v: sinal(v, 2) + "", "Progresso social (pontos)", (-.35, .85))
+    _fim(fig, "e3_efeito_do_fpm", "FPM a mais eleva a receita; quanto o gasto sobe depende do modelo",
+         "10% a mais de FPM, cidades de 8,5 a 61 mil habitantes. Faixa clara: intervalo de 95%. Melhora no IPS não detectada.", "Fontes: Tesouro Nacional (contas de 2014 a 2022), IBGE, IPS Brasil 2026.", .85)
 
 
 def regras(n):
@@ -79,12 +78,10 @@ def regras(n):
 
 
 def economia(n):
-    fc = n.ff.contabil_central[["Câmara", "Administração"]].sum(); fig, ax = plt.subplots(1, 2, figsize=(8.4, 2.75))
-    for a, L, t in ((ax[0], [("No papel, todas as áreas", n.fu.contabil_central), ("No papel, só administração\ne Câmara", fc), ("Realizável", n.fu.realizavel_ano10_central)], "Fundir as cidades de\naté 5 mil habitantes"),
-                    (ax[1], [("No papel", n.co.contabil_central), ("Realizável", n.co.realizavel_ano10_central)], "Dividir a administração\nentre vizinhas de até 20 mil")):
-        _barras(a, [x for x, _ in L], [x for _, x in L], lambda x: br(x, 1), t, (0, 22), [CLARO] * (len(L) - 1) + [AZUL]); a.set_ylim(len(L) - 3.5, len(L) - .5)
-    _fim(fig, "e5_economia", "A maior parte da economia no papel some quando se conta o que daria para realizar",
-         "R$ bilhões por ano, em reais de 2025. Realizável: o que daria para alcançar no décimo ano, valor central.", "Fontes: Tesouro Nacional, IBGE. Simulação hipotética, com suposições sobre servidores e transição.", .82)
+    m = lambda k: n.met.central[k]; L = [("Teórica, todas as áreas", m("Economia contábil teórica")), ("Condicionada à receita", m("Economia condicionada à receita")), ("10º ano, serviços\nsem mudança", m("Realizável no 10º ano, serviços fixos")), ("10º ano, serviços\npela curva", m("Realizável no 10º ano, serviços pela curva com receita"))]
+    s = n.vp[n.vp.camara == "Câmara desde o 1º ano"]; fig, ax = plt.subplots(1, 2, figsize=(8.4, 3.2)); _barras(ax[0], [x for x, _ in L], [x for _, x in L], lambda x: br(x, 1), "Fundir as cidades de até 5 mil:\nR$ bilhões por ano", (0, 22), [CLARO, AZUL, AZUL, AZUL])
+    t = s[s.servicos.str.startswith("+") | (s.servicos == "não mudam")]; v = t.valor_presente_5pct_bi.values; _pontos(ax[1], ["Serviços " + ("sem mudança" if k == "não mudam" else k.replace("+", "+ ")) for k in t.servicos], v, v, v, lambda x: sinal(x), "Soma de 20 anos em valor presente,\n5% ao ano (R$ bilhões)", (-46, 42))
+    _fim(fig, "e5_economia", "A economia de fundir cidades depende do que acontece com os serviços", "Cenários condicionais, em reais de 2025. Nenhum é previsão.", "Fontes: Tesouro Nacional, IBGE. Suposições sobre servidores, serviços e transição.", .82)
 
 
 def todas(n):

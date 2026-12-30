@@ -1,6 +1,6 @@
 medida,valor
-% das cidades em que o destino da alta complexidade na REGIC é o principal destino real das internações,48.75522442304197
-% das cidades em que o destino de baixa e média complexidade na REGIC é o principal destino real,67.32691259313101
+% das cidades em que o destino da alta complexidade na REGIC é o principal destino real das internações,48.773396329274945
+% das cidades em que o destino de baixa e média complexidade na REGIC é o principal destino real,67.36325640559696
 "% internado fora, suposto: sem parto hospitalar pelo SUS",95.0
 "% internado fora, real: sem parto hospitalar pelo SUS",85.95411000791769
 "% internado fora, suposto: com parto, mas envia internações",43.00084818325008

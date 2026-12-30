@@ -52,5 +52,9 @@ def numeros() -> N:
     fu = ler(7, "fusao_resumo").set_index("cenario"); ff = ler(7, "fusao_por_funcao"); co = ler(7, "compartilhar_resumo").set_index("cenario").loc[PARTILHA]
     ref = ler(7, "fusao_referencia_externa"); pol = ler(7, "polos_resumo"); ps = ler(7, "polos_municipios"); qd = ler(7, "economias_quadro")
     pob = ler(7, "fpm_por_pobreza"); cen = lambda n: r[r.cenario.str.startswith(n)].iloc[0]
-    return N(f=f, T=T, p=p, ex=ex, fx=fx, dep=dep, sih=sih, aj=aj, conf=conf, q=q, top=top, tc=tc, r3b=r3b, ef=ef, dens=dens, ips=ips, r=r, so=so, ig=ig, tr=tr,
+    fam = ler(6, "despesa_familia"); g = lambda v: fam[(fam.variavel == v) & ~fam.tipo.isin(["inferência"])]; esp = lambda e, v="l_desp": fam[(fam.especificacao == e) & (fam.variavel == v)].iloc[0]; dfs = ler(6, "despesa_defasagens").set_index(["variavel", "modelo"]); eq = ler(6, "equivalencia").set_index(["comparacao", "variavel"])
+    met = ler(7, "fusao_metricas"); met["medida"] = met.medida.str.strip(); met = met.set_index("medida"); lim = ler(7, "fusao_limiares"); ema = ler(7, "fusao_emancipacoes").set_index("area"); den = ler(7, "fpm_perdas_por_denominador").set_index("cenario").loc["P2_necessidades"]
+    pn = ler(2, "p4_uniao_e_estado"); dir_ = pn.mediana.iloc[0]
+    dm = ler(3, "diferencial_modelos").set_index("modelo"); ds = ler(3, "diferencial_suporte").set_index("variavel")
+    return N(vp=ler(7, "fusao_valor_presente"), dir_=dir_, fam=fam, g=g, esp=esp, dfs=dfs, eq=eq, met=met, lim=lim, ema=ema, den=den, dm=dm, ds=ds, f=f, T=T, p=p, ex=ex, fx=fx, dep=dep, sih=sih, aj=aj, conf=conf, q=q, top=top, tc=tc, r3b=r3b, ef=ef, dens=dens, ips=ips, r=r, so=so, ig=ig, tr=tr,
              fu=fu.loc[FUSAO], fu20=fu.loc["Todas até 20 mil hab."], ff=ff[ff.cenario == FUSAO].set_index("funcao"), co=co, ref=ref[ref.cenario == FUSAO], pol=pol, ps=ps, qd=qd, pob=pob, cen=cen)

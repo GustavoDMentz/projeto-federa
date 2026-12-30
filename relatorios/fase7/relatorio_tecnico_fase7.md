@@ -7,15 +7,15 @@ lang: pt-BR
 
 # Resumo
 
-**Mudar a regra do FPM troca o dinheiro de mãos e não gera economia. Compartilhar estruturas ou fundir cidades gera alguma, mas bem menor do que aparece no papel.** Tudo aqui é simulação hipotética, com o total nacional do fundo parado em R$ 198,0 bilhões, o valor de 2025.
+**Mudar a regra do FPM troca o dinheiro de mãos e não gera economia. Compartilhar estruturas ou fundir cidades talvez gere alguma, muito menor do que aparece no papel, e ela some com pequenas altas no custo dos serviços.** Tudo aqui é simulação condicional, não previsão, com o total nacional do fundo parado em R$ 198,0 bilhões, o valor de 2025.
 
 - **Cidades de até 5 mil habitantes.** Perdem FPM em todos os 8 mil sorteios de pesos entre população, pobreza e necessidades: de 42% a 80%. Perdem mesmo quando se aceita todo o custo extra que a Fase III mediu nelas. Para justificar o que recebem hoje, esse custo teria de ser de 1,7 a 2,9 vezes o medido. Só uma parte igual para cada cidade, perto de um terço do fundo, chegaria ao valor atual.
 - **Os mais pobres não ganham automaticamente.** O quinto mais pobre da população recebe mais que hoje em só 56% dos sorteios. Depende do peso dado à pobreza: com valor igual por habitante, perde 37%.
 - **Redução gradual.** Se o fundo crescer 2% ao ano acima da inflação e todo o ganho for para quem está abaixo do alvo, nenhuma cidade recebe menos que hoje em valor real, e 43% da diferença some em dez anos. Quem está acima do alvo deixa de receber a sua parte do crescimento.
-- **Fusão das cidades de até 5 mil.** A conta no papel dá R$ 17,8 bilhões por ano. O que daria para realizar no décimo ano fica perto de R$ 2,3 bilhões (1,9 a 2,8). Pela lei atual, as cidades fundidas ainda perderiam R$ 10,8 bilhões de FPM para outras do mesmo Estado.
+- **Fusão das cidades de até 5 mil: sem previsão.** A conta teórica dá R$ 17,8 bilhões por ano; com a receita também somada, R$ 1,4 bilhão. Em cenários para o décimo ano, o saldo vai de R$ 2,3 bilhões, se os serviços não mudarem de custo, a R$ 1,5 bilhão, se seguirem a curva com receita. Ele chega a zero se os serviços encarecerem 2,9%. Pela lei atual, as cidades fundidas ainda perderiam R$ 10,8 bilhões de FPM para outras do mesmo Estado.
 - **Compensação aos polos.** Tira dinheiro das cidades menores e mais pobres e leva às maiores. A Fase IV não achou, na média, polos bancando os vizinhos com recurso próprio, então falta base para uma compensação geral.
 
-**O que está firme e o que não está.** A direção dos resultados do FPM por porte é firme. As economias realizáveis dependem de suposições sobre servidores e custos de transição, que não têm dado público por cidade; são ordens de grandeza. Não há base para prever efeito nos indicadores sociais, e nenhum cenário faz isso.
+**O que está firme e o que não está.** A direção dos resultados do FPM por porte é firme. As economias dependem de suposições sobre serviços, servidores e transição, sem dado observado de fusões no Brasil. Não há base para prever efeito nos indicadores sociais, e nenhum cenário faz isso.
 
 # 1. O que há de novo em relação à Fase II
 
@@ -35,7 +35,7 @@ A Fase II já tinha testado valor igual por habitante, população vezes pobreza
 
 **Necessidades (cenário 2).** Um terço do peso vai para a população, um terço para os moradores com até meio salário mínimo por pessoa e um terço, em partes iguais, para crianças, idosos, falta de água, esgoto e coleta de lixo, e analfabetismo. **Esses pesos são uma escolha do estudo.** A seção 2.3 mostra o que muda com outros.
 
-**Custo de escala (2b e 2c).** A Fase III mediu que cidades de até 5 mil habitantes gastam 85% a mais por habitante para os mesmos resultados. O 2b aceita esse custo inteiro; o 2c, a metade. Parte dele pode existir justamente porque o FPM é maior, então o 2b favorece as pequenas.
+**Custo de escala (2b e 2c).** A Fase III achou que cidades de até 5 mil habitantes gastam 85% a mais por habitante, com resultados parecidos. É uma associação, não um custo de escala medido. O 2b trata essa diferença inteira como se fosse custo; o 2c, a metade. Parte dela pode existir justamente porque o FPM é maior, então o 2b é uma concessão às pequenas.
 
 **Capacidade (2d).** O fundo completa a receita própria e do Estado até um piso por necessidade.
 
@@ -72,7 +72,7 @@ Reais de 2025. "Não pagam administração e Câmara": receita própria mais FPM
 
 - **As cidades de até 5 mil perdem em todos os cenários.** O menor corte vem do teto de quatro vezes a média por habitante (−23%).
 - **Quem mais ganha são as cidades acima de 500 mil**, que hoje recebem pouco por morador. O cenário 2d é a exceção: elas arrecadam mais e perdem.
-- **A troca seria brusca.** Com necessidades, 1.355 cidades perderiam mais de 20% da receita, e 1.070 não pagariam administração e Câmara com receita própria e FPM. Hoje são 73.
+- **A troca seria brusca.** Com necessidades, 1.355 cidades perderiam mais de 20% da receita bruta (com a receita menos a retenção do Fundeb sobre o FPM, seriam 1.502; com a receita média de 2019 a 2025, 1.786), e 1.070 não pagariam administração e Câmara com receita própria e FPM. Hoje são 73.
 - **Entre Estados, no cenário 2,** as maiores quedas são TO (−39%), RS (−37%), PR (−34%), MG (−31%), SC (−28%). As maiores altas são DF (+513%), RJ (+150%), PA (+56%), AM (+48%). O caso de Brasília é à parte: ela soma funções de Estado e de município e hoje recebe só como capital.
 
 ## 2.2 O Fundeb muda a conta, mas pouco
@@ -88,18 +88,20 @@ Foram sorteados 4.000 conjuntos de pesos entre os seis critérios, sem preferên
 ![Mapa](figuras/f4_mapa_quem_ganha.png)
 
 - **Até 5 mil habitantes:** com custo de escala sorteado, 98% das cidades perdem em 95% ou mais dos sorteios. A queda do grupo fica, em geral, entre 51% e 76%.
-- **País:** 3.623 cidades quase sempre perdem, 338 quase sempre ganham e, para 1.608, a resposta depende dos pesos.
+- **País:** 3.630 cidades quase sempre perdem, 339 quase sempre ganham e, para 1.600, a resposta depende dos pesos.
 - **Quinto mais pobre:** a variação vai de −25% a +32%. O FPM atual já dá mais por habitante às áreas pobres, porque muitas são cidades pequenas ou médias do Norte e do Nordeste.
 
-| Critério | Até 5 mil, sem custo de escala | Até 5 mil, com todo o custo | Vezes o custo medido para empatar | Quinto mais pobre, sem custo de escala |
-|:--------------------------|-----------:|-----------:|-----------:|-----------:|
-| Pesos centrais | −77% | −60% | 2,6 | −4% |
-| Só população | −80% | −64% | 2,8 | −37% |
-| Só pobreza (até meio salário mínimo por pessoa) | −80% | −65% | 2,9 | +17% |
-| Só crianças de 0 a 14 anos | −81% | −66% | 2,9 | −25% |
-| Só pessoas de 65 anos ou mais | −74% | −53% | 2,3 | −44% |
-| Só falta de água, esgoto e coleta de lixo | −61% | −33% | 1,7 | +41% |
-| Só analfabetismo, 15 anos ou mais | −68% | −45% | 2,1 | +58% |
+| Área | Efeito de virar município (%) | Erro-padrão | Distingue-se de zero? | Inverso aritmético (R$ bi) |
+|:---|---:|---:|:---|---:|
+| Despesa total | +5,0 | 2,3 | sim | 4,5 |
+| Administração e planejamento | +7,4 | 3,1 | sim | 0,9 |
+| Legislativo | +11,1 | 3,2 | sim | 0,3 |
+| Transporte | +18,5 | 1,5 | sim |  |
+| Saúde e saneamento | +7,6 | 3,5 | sim |  |
+| Habitação e urbanismo | +8,5 | 1,0 | sim |  |
+| Educação | +1,1 | 2,6 | não |  |
+| Assistência e previdência | +3,7 | 4,1 | não |  |
+| FPM por habitante | +12,0 | 2,0 | sim |  |
 
 A coluna "vezes o custo" responde a uma pergunta direta: quanto o custo extra das pequenas teria de ser maior que o medido para que elas recebessem, por aquele critério, o que já recebem. Se o custo medido bastasse, o número seria 1. **Em nenhum critério ele basta.**
 
@@ -142,9 +144,9 @@ Três caminhos: trocar um pouco a cada ano, limitar a perda anual a uma parte da
 
 **Duas mudanças pequenas na lei atual.** Criar faixas de coeficiente 0,2 (até 3.396 habitantes) e 0,4 (até 6.792) move R$ 10,7 bilhões, dentro de cada Estado, e corta 43% do FPM das cidades de até 5 mil. Um teto de quatro vezes a média nacional por habitante move R$ 4,6 bilhões e atinge 988 cidades. As duas deixariam centenas de cidades com perda acima de 20% da receita (570 e 187) se valessem de uma vez.
 
-# 4. Economia contábil e economia realizável
+# 4. Economia contábil e cenários realizáveis
 
-Antes das simulações 4 e 5, é preciso separar três números que costumam aparecer como se fossem um só.
+Antes das simulações 4 e 5, é preciso separar três contas que costumam aparecer como se fossem uma só.
 
 1. **Contábil.** Supõe que o grupo passaria a gastar, por habitante, como uma cidade do tamanho somado. É a conta que aparece no debate público.
 2. **Com a mesma receita.** Quando cidades se juntam, somam população **e** receita. A Fase II mostrou que o gasto administrativo acompanha a receita. Descontando isso, o ganho de escala encolhe.
@@ -160,7 +162,7 @@ Quanto se economiza quando uma cidade de até 30,6 mil habitantes dobra de taman
 | Educação | 15,6 | −3,9 |
 | Demais áreas | 24,0 | −2,1 |
 
-**Mais da metade do ganho de escala aparente acompanha o dinheiro, e não só o tamanho.** Em saúde, educação e demais áreas, com população e receita dobrando juntas, o ganho fica perto de zero ou some. Por isso o realizável só conta administração e Câmara.
+**Mais da metade do ganho de escala aparente acompanha o dinheiro, e não só o tamanho.** Em saúde, educação e demais áreas, com população e receita dobrando juntas, o ganho fica perto de zero ou some. Por isso o cenário principal só conta administração e Câmara. **Isso supõe que os serviços não mudam de custo**, o que a seção 6.3 põe à prova.
 
 # 5. Compartilhar estruturas administrativas
 
@@ -213,13 +215,90 @@ Fusão das cidades de até 5 mil habitantes, em % do gasto de cada área nas cid
 | Educação | 24,3 | 12,9 | −3,1 | 0,0 | s/d |
 | Demais áreas | 30,8 | 19,6 | −2,3 | 0,0 | s/d |
 
-- **Só administração e Câmara têm economia que se sustenta.** Fundir não fecha escola nem posto de saúde. Se saúde, educação e demais áreas seguissem a curva com receita, o total cairia R$ 0,8 bilhão, para perto de R$ 1,5 bilhão.
-- **Há um teste brasileiro, no sentido contrário.** Um estudo comparou áreas que viraram município nos anos 1990 com áreas que tentaram e não conseguiram: o gasto por habitante subiu 7,4% em administração e 11,1% no Legislativo [6]. Desfazer isso daria cerca de R$ 1,2 bilhão por ano, menos que o nosso valor central. **A economia realizável está, então, mais para 1 a 2,8 bilhões do que para 18.**
-- **Fora do Brasil**, a reforma da Dinamarca reduziu o custo administrativo por habitante [7], mas não o gasto total [8].
+- **O cenário principal supõe que só administração e Câmara encolhem.** Se saúde, educação e demais áreas seguissem a curva com receita, o total cairia R$ 0,8 bilhão, para perto de R$ 1,5 bilhão.
+- **Fora do Brasil**, a reforma da Dinamarca reduziu o custo administrativo por habitante [7], mas não o gasto total [8]. Na Saxônia, unir distritos grandes também não reduziu o gasto [11].
 
-## 6.3 O FPM perdido não é economia
+## 6.3 As contas lado a lado, e quando a economia some
 
-Duas cidades de coeficiente 0,6 viram uma de 0,6. Como a cota de cada Estado é fixa, o que elas deixam de receber vai para as outras do mesmo Estado. Na fusão até 5 mil, são R$ 10,8 bilhões, repartidos entre 3.384 cidades. **Em 780 de 828 fusões, a perda de FPM supera a economia realizável.** Para os moradores dessas cidades, a fusão pela lei atual seria um mau negócio, salvo se a lei preservasse a soma das cotas.
+*Seção refeita depois da auditoria (correções C04, C05 e C14; achados A11, N2, N4, N5 e N6).*
+
+| Conta | O que supõe | R$ bilhões | % do gasto das envolvidas |
+|:---|:---|---:|---:|
+| Economia contábil teórica | Se o grupo gastasse, por habitante, como uma cidade do tamanho somado; ignora que a receita também se soma | 17,8 (17,3 a 18,2), por ano | 18,8 |
+| Economia condicionada à receita | Mesma curva, com população e receita somadas; inclui serviços, que custariam mais | 1,4 (0,8 a 2,0), por ano | 1,5 |
+| Realizável no 10º ano, serviços fixos | Só administração e Câmara; supõe que saúde, educação e demais áreas não mudam de custo | 2,3 (1,9 a 2,8), por ano | 2,4 |
+| Realizável no 10º ano, serviços pela curva com receita | O anterior, menos o custo extra que a curva indica para os serviços | 1,5 (1,1 a 2,0), por ano | 1,6 |
+| parte da administração | Saídas de pessoal de 2% a 5% ao ano, sem reposição | 1,5 (1,2 a 1,8), por ano | 1,6 |
+| parte da Câmara | Da curva com receita à soma das Câmaras extintas | 0,8 (0,5 a 1,1), por ano | 0,8 |
+| Custo de transição | 5% a 20% do gasto administrativo das absorvidas | 0,6 (0,3 a 1,0), uma vez | 0,7 |
+| FPM que vai para outras cidades | Regra legal pura; é redistribuição, não economia | 10,8, por ano | 11,4 |
+
+**São perguntas diferentes, não estimativas da mesma coisa.** A primeira ignora a receita. A segunda inclui os serviços. As do décimo ano dependem do que se supõe para eles. Nenhuma foi observada numa fusão real.
+
+**O que acontece em 20 anos** (R$ bilhões de 2025, já com a transição):
+
+| Câmara | Serviços das fundidas | Saldo no 10º ano | Valor presente a 3% | a 5% | a 8% |
+|:---|:---|---:|---:|---:|---:|
+| desde o 1º ano | não mudam | 2,3 | 31,4 | 25,9 | 19,9 |
+| desde o 1º ano | seguem a curva com receita | 1,5 | 19,5 | 15,9 | 12,1 |
+| desde o 1º ano | +1% | 1,5 | 19,6 | 16,1 | 12,2 |
+| desde o 1º ano | +2% | 0,7 | 7,8 | 6,2 | 4,4 |
+| desde o 1º ano | +3% | −0,1 | −4,0 | −3,7 | −3,4 |
+| desde o 1º ano | +5% | −1,7 | −27,6 | −23,5 | −19,0 |
+| depois de 4 anos | não mudam | 2,3 | 28,4 | 23,1 | 17,3 |
+| depois de 4 anos | seguem a curva com receita | 1,5 | 16,5 | 13,1 | 9,4 |
+| depois de 4 anos | +1% | 1,5 | 16,6 | 13,2 | 9,5 |
+| depois de 4 anos | +2% | 0,7 | 4,8 | 3,3 | 1,7 |
+| depois de 4 anos | +3% | −0,1 | −7,0 | −6,6 | −6,1 |
+| depois de 4 anos | +5% | −1,7 | −30,6 | −26,3 | −21,7 |
+
+**Quanto os serviços precisam encarecer para a economia sumir?** Há duas respostas, porque há duas perguntas:
+
+| Pergunta | Taxa | Economia da Câmara | Aumento dos serviços que zera a conta (%) |
+|:---|---:|:---|---:|
+| Saldo do 10º ano |  | qualquer | 2,90 |
+| Valor presente de 20 anos | 3% | desde o 1º ano | 2,66 |
+| Valor presente de 20 anos | 5% | desde o 1º ano | 2,62 |
+| Valor presente de 20 anos | 8% | desde o 1º ano | 2,56 |
+| Valor presente de 20 anos | 3% | depois de 4 anos | 2,41 |
+| Valor presente de 20 anos | 5% | depois de 4 anos | 2,33 |
+| Valor presente de 20 anos | 8% | depois de 4 anos | 2,22 |
+
+A primeira linha olha um ano só, já com tudo implantado. As outras somam 20 anos, com transição e anos iniciais fracos, e por isso o limite é menor.
+
+- **Serviços podem encarecer.** Levar saúde e educação de todos ao maior gasto por morador de cada grupo custaria R$ 21,7 bilhões por ano. Levar todos ao da sede mudaria a conta em R$ −4,0 bilhões, com corte nas absorvidas. São extremos aritméticos, não previsões. Igualar salários, transporte e distância não têm dado para medir.
+- **A Câmara é um terço do ganho** e, no cenário principal, some no primeiro ano. Na prática há mandatos em curso; a tabela mostra o que muda esperando quatro anos.
+- **As áreas não variam sozinhas.** Reestimando as cinco juntas, com sorteio de Estados:
+
+| Conta | Mediana | Faixa de 90% |
+|:---|---:|---:|
+| Contábil teórica | 17,8 | 16,9 a 18,5 |
+| Condicionada à receita | 1,4 | 0,8 a 2,0 |
+| administração e Câmara | 2,2 | 2,0 a 2,5 |
+| serviços | −0,8 | −1,5 a −0,2 |
+
+## 6.4 O que se sabe do caminho contrário
+
+Lima e Leite [6] compararam áreas que viraram município nos anos 1990 com áreas que tentaram e não conseguiram. **Todos os resultados de gasto publicados, e o do FPM:**
+
+| Área | Efeito de virar município (%) | Erro-padrão | Distingue-se de zero? | Inverso aritmético (R$ bi) |
+|:---|---:|---:|:---|---:|
+| Despesa total | +5,0 | 2,3 | sim | 4,5 |
+| Administração e planejamento | +7,4 | 3,1 | sim | 0,9 |
+| Legislativo | +11,1 | 3,2 | sim | 0,3 |
+| Transporte | +18,5 | 1,5 | sim |  |
+| Saúde e saneamento | +7,6 | 3,5 | sim |  |
+| Habitação e urbanismo | +8,5 | 1,0 | sim |  |
+| Educação | +1,1 | 2,6 | não |  |
+| Assistência e previdência | +3,7 | 4,1 | não |  |
+| FPM por habitante | +12,0 | 2,0 | sim |  |
+
+- **A versão anterior deste relatório citava só administração e Legislativo.** Com essas duas áreas, o inverso aritmético dá R$ 1,2 bilhão. Com a despesa total, R$ 4,5 bilhões. A frase que usava o primeiro número para apoiar a nossa conta foi retirada.
+- **Nenhum dos dois mede a economia de uma fusão.** O FPM por habitante das cidades novas subiu 12%, então parte do gasto maior segue o dinheiro. Parte pode ser serviço que antes faltava. E desfazer uma cidade décadas depois não é o contrário de criá-la: servidores, prédios e contratos ficam.
+
+## 6.5 O FPM perdido não é economia
+
+Duas cidades de coeficiente 0,6 viram uma de 0,6. Como a cota de cada Estado é fixa, o que elas deixam de receber vai para as outras do mesmo Estado. Na fusão até 5 mil, são R$ 10,8 bilhões, repartidos entre 3.384 cidades. **Em 780 de 828 fusões, a perda de FPM supera a economia do cenário com serviços sem mudança.** Quem recebe também gasta: não há por que esperar queda no gasto municipal do país. Para os moradores dessas cidades, a fusão pela lei atual seria um mau negócio, salvo se a lei preservasse a soma das cotas.
 
 **Distância.** 14% dos moradores absorvidos ficariam a mais de 30 km da nova sede, em linha reta. O custo desse deslocamento não está na conta.
 
@@ -229,24 +308,24 @@ A base são as 14 milhões de internações reais de 2024 da Fase IV e a despesa
 
 | Regra | Compensação (R$ bi) | Ganham | Perdem | Polos que ganham (de 412) | Saldo/hab., até 5 mil | Saldo/hab., quinto mais pobre | Saldo/hab., menos pobre | Perdem mais de 2% da receita |
 |:--------------------------|-----------:|-----------:|-----------:|-----------:|-----------:|-----------:|-----------:|-----------:|
-| 6a. Quem usa paga; só o recurso próprio do polo | 14,4 | 635 | 4.933 | 273 | −194 | −49 | +39 | 1.326 |
-| 6b. Quem usa paga; toda a despesa do hospital municipal | 32,5 | 573 | 4.995 | 290 | −460 | −126 | +90 | 3.450 |
-| 6c. Fundo tirado do FPM de todos; recurso próprio do polo | 14,4 | 501 | 5.069 | 251 | −328 | −87 | +48 | 2.236 |
-| 6d. Fundo pago na proporção da receita corrente; recurso próprio | 14,4 | 620 | 4.949 | 260 | −117 | −44 | +33 | 0 |
-| 6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas | 3,9 | 391 | 5.179 | 58 | −88 | −22 | +13 | 0 |
+| 6a. Quem usa paga; só o recurso próprio do polo | 14,5 | 629 | 4.939 | 271 | −194 | −49 | +40 | 1.337 |
+| 6b. Quem usa paga; toda a despesa do hospital municipal | 32,6 | 564 | 5.004 | 288 | −461 | −127 | +92 | 3.456 |
+| 6c. Fundo tirado do FPM de todos; recurso próprio do polo | 14,5 | 492 | 5.078 | 251 | −330 | −87 | +49 | 2.266 |
+| 6d. Fundo pago na proporção da receita corrente; recurso próprio | 14,5 | 608 | 4.961 | 259 | −118 | −45 | +34 | 0 |
+| 6e. Fundo do FPM; só onde o polo gasta mais que cidades parecidas | 4,0 | 382 | 5.188 | 58 | −90 | −23 | +13 | 0 |
 
 ![Compensação aos polos](figuras/f6_compensacao_aos_polos.png)
 
 - **É troca de mãos, com soma zero.** Nenhuma versão gera economia.
 - **As pequenas e as mais pobres pagam em todas as versões.** Na 6a, as cidades de até 5 mil pagariam R$ 194 por habitante ao ano.
 - **Cobrar a despesa inteira (6b) contaria dinheiro duas vezes**, porque parte dela já foi paga pelo SUS e pelo Estado.
-- **Só 84 dos 412 polos gastam mais recurso próprio em saúde que cidades parecidas.** Na média, gastam R$ 176 a menos por habitante. Uma compensação limitada a eles (6e) custaria R$ 3,9 bilhões, ou 2,0% do FPM.
+- **Só 84 dos 412 polos gastam mais recurso próprio em saúde que cidades parecidas.** Na média, gastam R$ 176 a menos por habitante. Uma compensação limitada a eles (6e) custaria R$ 4,0 bilhões, ou 2,0% do FPM.
 - **Outras formas de medir** (peso das internações, todos os hospitais, sem fluxos entre Estados) mantêm o sinal do saldo em 95% ou mais das cidades.
 - Hospitais estaduais e federais ficam fora: não são despesa da prefeitura.
 
 # 8. Quadro final: papel, realidade e troca de mãos
 
-| Simulação | Economia contábil | Economia realizável, 10º ano | Só troca de mãos | Realizável, % da despesa municipal |
+| Simulação | Economia contábil | Cenário do 10º ano, serviços sem mudança | Só troca de mãos | Cenário, % da despesa municipal |
 |:--------------------------|-----------:|-----------:|-----------:|-----------:|
 | 1. Valor igual por habitante | 0,0 | 0 | 61,0 | 0,00 |
 | 2. População, pobreza e necessidades | 0,0 | 0 | 51,8 | 0,00 |
@@ -254,9 +333,9 @@ A base são as 14 milhões de internações reais de 2024 da Fase IV e a despesa
 | 4. Compartilhar: até 20 mil hab., grupos de 50 mil | 5,8 | 1,5 (0,8 a 2,6) | 0,0 | 0,14 |
 | 5. Fundir: Todas até 5 mil hab. | 17,8 | 2,3 (1,9 a 2,8) | 10,8 | 0,21 |
 | 5. Fundir: Todas até 20 mil hab. | 73,9 | 8,8 (7,2 a 10,5) | 14,9 | 0,80 |
-| 6a. Quem usa paga; só o recurso próprio do polo | 0,0 | 0 | 9,6 | 0,00 |
+| 6a. Quem usa paga; só o recurso próprio do polo | 0,0 | 0 | 9,7 | 0,00 |
 
-R$ bilhões por ano. A despesa das prefeituras é de R$ 1.092 bilhões por ano. **Mesmo a fusão mais radical simulada, de todas as cidades abaixo de 20 mil habitantes, realizaria menos de 1% disso.**
+R$ bilhões por ano. A despesa das prefeituras é de R$ 1.092 bilhões por ano. **Mesmo a fusão mais radical simulada, de todas as cidades abaixo de 20 mil habitantes, renderia menos de 1% disso no cenário com serviços sem mudança.**
 
 **Quais suposições mais pesam na economia realizável do décimo ano (R$ bilhões):**
 
@@ -273,9 +352,9 @@ R$ bilhões por ano. A despesa das prefeituras é de R$ 1.092 bilhões por ano. 
 
 # 9. O que dá para dizer sobre os efeitos
 
-A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM elevam a receita em 2,9% e a despesa em 2,1%, sem ganho mensurável no IPS. Usar isso aqui exige ficar perto do que foi medido: mesmo porte e mudança de até 33%.
+A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM elevam a receita em 2,9% e, no modelo da segunda versão, a despesa em 2,1%. O valor da despesa é provisório: muda com o modelo e o período. Ganho no IPS não foi detectado. Usar isso aqui exige ficar perto do que foi medido: mesmo porte e mudança de até 33%.
 
-- **No cenário 2, só 1.395 cidades (25%) cumprem as duas condições.** Nelas, R$ 8,4 bilhões de FPM a mais ou a menos mudariam a despesa em cerca de R$ 8,9 bilhões (6,5 a 11,2), praticamente um para um.
+- **No cenário 2, só 1.395 cidades (25%) cumprem as duas condições.** Nelas, R$ 8,4 bilhões de FPM a mais ou a menos mudariam a despesa em cerca de R$ 8,9 bilhões (6,5 a 11,2), praticamente um para um. **Essa conta usa o modelo da segunda versão e herda a incerteza dele.**
 - **Nenhuma cidade de até 8,5 mil habitantes entra**, e são elas as mais afetadas.
 - **Nenhum ganho ou perda social foi simulado.** Não haver ganho medido com dinheiro a mais não garante que cortes grandes sejam inofensivos.
 
@@ -288,7 +367,7 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 | Distribuir por necessidade ajuda os mais pobres | **Depende dos pesos**: acontece em 56% dos sorteios |
 | Só dá para corrigir tirando dinheiro de alguém | **Rejeitada, se o fundo crescer**; leva anos ou décadas |
 | Mudar a regra do FPM gera economia | **Rejeitada**: só muda quem recebe |
-| Fundir cidades pequenas economiza o que a curva de custo indica | **Rejeitada**: o realizável é cerca de 13% do contábil |
+| Fundir cidades pequenas economiza o que a curva de custo indica | **Sem apoio**: com a receita também somada, sobra perto de 8% da conta teórica. Quanto uma fusão real renderia não está identificado |
 | O FPM que as fundidas deixam de receber é economia | **Rejeitada**: vai para outras cidades do Estado |
 | Compartilhar rende tanto quanto fundir | **Incerta**: valores próximos por real de administração, com suposições diferentes |
 | Os polos precisam de compensação geral | **Não sustentada** com estes dados; 84 casos merecem exame |
@@ -300,11 +379,11 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 - **O custo de escala vem de comparação entre cidades**, não de experimento. A Fase III não separou escala de dinheiro disponível, e a curva "com a mesma receita" também é associação, não prova de causa.
 - **Regra legal.** A fusão usa a regra pura do FPM, sem proteções nem decisões judiciais. As cotas de ICMS e outras transferências das cidades fundidas não foram recalculadas.
 - **Cadeiras de vereador:** usa o máximo permitido pela Constituição para cada população [9]; o número real pode ser menor.
-- **Igualar salários entre as cidades fundidas** poderia custar mais. Não há dado para medir.
+- **Igualar salários entre as cidades fundidas** poderia custar mais. Não há dado para medir. A seção 6.3 mostra quanto bastaria para a economia sumir.
 - **Vizinhança** pela malha simplificada do IBGE, e distância em linha reta entre os centros dos territórios, não entre as sedes.
 - **Compensação aos polos:** só internações do SUS de 2024. Ambulatório e escolas não entram; pares de cidades entre Estados (1,3%) são estimados.
 - **Infraestrutura pública** segue sem definição e não entrou.
-- **O que melhoraria os resultados:** vínculos de servidores por área e idade (Rais, não coletada nesta fase) no lugar da suposição de saídas; e os coeficientes oficiais por município, em `portal.tcu.gov.br`, que as Fases II e VI registraram como bloqueado aqui.
+- **O que melhoraria os resultados:** vínculos de servidores por área e idade (Rais, não coletada nesta fase) no lugar da suposição de saídas; e contas de cidades que de fato se fundiram, que não existem no Brasil recente.
 
 # 12. O que falta dos entregáveis do projeto
 
@@ -316,8 +395,8 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 | Relatório técnico com referências | Um por fase, da II à VII; falta juntar em um só |
 | Análise de sensibilidade | Feita em cada fase; falta o resumo único |
 | Registro de limitações e hipóteses rejeitadas | Em cada relatório e em `docs/bloqueios_e_limitacoes.md` |
-| Relatório executivo | **Falta** |
-| Painel interativo com mapas e rankings | **Falta** |
+| Relatório executivo | Pronto |
+| Painel interativo com mapas e rankings | Pronto |
 | Fichas individuais dos municípios | **Faltam**; a Fase V fez as dos 20 primeiros do IPS |
 
 # Referências
@@ -333,4 +412,6 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 9. Brasil. [Emenda Constitucional 58/2009](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-58-23-setembro-2009-591351-publicacaooriginal-116418-pl.html), art. 29, IV.
 10. Dados: Tesouro Nacional (FPM por município, DCA/SICONFI de municípios e Estados), IBGE (Censo 2022, estimativas de 2024 e 2025, malha municipal), Ministério da Saúde (SIH/SUS, TabNet). Fases I a VI deste projeto.
 
-As referências 1 a 9 foram lidas por leitor de páginas, que resume o texto; das 2, 7 e 8, só o resumo. Confira os números citados no original antes de publicar. Hashes e datas de acesso: `manifest/manifest.jsonl`. Como reproduzir: `python3 -I code/run_phase7.py`.
+11. Roesel, F. [Do mergers of large local governments reduce expenditures?](https://ideas.repec.org/p/ces/ifowps/_224.html). ifo Working Paper 224, 2016. (Lido o resumo.)
+
+A referência 6 foi lida por inteiro na revisão posterior à auditoria. As demais, de 1 a 9, foram lidas por leitor de páginas, que resume o texto; das 2, 7 e 8, só o resumo. Confira os números citados no original antes de publicar. Hashes e datas de acesso: `manifest/manifest.jsonl`. Como reproduzir: `python3 -I code/run_phase7.py`.

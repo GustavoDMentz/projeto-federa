@@ -1,6 +1,6 @@
 """Fase VII do Projeto Federa: contrafactuais (simulações hipotéticas).
 
-Uso:  python3 -I run_phase7.py [--etapas fontes,base,fpm,estruturas,polos,quadro,relatorio]      (cerca de 2 minutos)
+Uso:  python3 -I run_phase7.py [--etapas fontes,base,fpm,estruturas,pos_auditoria,polos,quadro,relatorio]      (cerca de 2 minutos)
 
 Só lê as Fases I a VI. Saídas: processed/fase7/, relatorios/fase7/ e manifest/fase7_saidas.jsonl.
 Depois de `base`, as etapas `fpm`, `estruturas` e `polos` podem rodar ao mesmo tempo."""
@@ -17,6 +17,7 @@ def etapa_base(): D.salvar(D.carregar(), "base_fase7")
 def etapa_fpm(): from federa import fase7_fpm as M; M.rodar(base())
 def etapa_estruturas(): from federa import fase7_estruturas as M; M.rodar(base())
 def etapa_polos(): from federa import fase7_polos as M; M.rodar(base())
+def etapa_pos_auditoria(): from federa import fase7_pos_auditoria as M; M.rodar(base())
 def etapa_quadro(): from federa import fase7_estruturas as M; D.salvar(M.quadro(base()), "economias_quadro")
 
 
@@ -28,5 +29,5 @@ def etapa_relatorio():
 
 
 if __name__ == "__main__":
-    q = argparse.ArgumentParser(); q.add_argument("--etapas", default="fontes,base,fpm,estruturas,polos,quadro,relatorio")
+    q = argparse.ArgumentParser(); q.add_argument("--etapas", default="fontes,base,fpm,estruturas,pos_auditoria,polos,quadro,relatorio")
     for e in q.parse_args().etapas.split(","): t = time.time(); globals()["etapa_" + e](); print("ok:", e, round(time.time() - t), "s", flush=True)

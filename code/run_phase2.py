@@ -36,7 +36,7 @@ def main():
     for n, x in (("p3_limiares", lim), ("p3_salto_conjunto", pool), ("p3_contagem_nos_limiares", cont), ("p3_cota_por_estado", uf), ("p3_acima_da_regra", prot), ("p3_situacao", sit)): D.salvar(x, n)
     pops = {f"FPM {a}: " + ("Censo 2022" if q == "censo2022" else f"estimativa {q[3:7]}"): (b.pop_censo2022.dropna().values if q == "censo2022" else fpm.ler_pop_tcu(q)["pop"].values) for a, q in fpm.POP_TCU.items()}
     dens = D.salvar(A.concentracao_nos_limites(pops), "p3_concentracao_nos_limites")
-    dep, depa, depm = A.q4(p, c); D.salvar(dep, "p4_dependencia_faixa"); D.salvar(depa, "p4_dependencia_ano"); D.salvar(depm, "p4_dependencia_municipios")
+    D.salvar(A.uniao_e_estado(p), "p4_uniao_e_estado"); dep, depa, depm = A.q4(p, c); D.salvar(dep, "p4_dependencia_faixa"); D.salvar(depa, "p4_dependencia_ano"); D.salvar(depm, "p4_dependencia_municipios")
     conc, nfis = A.q5(p, c); D.salvar(conc, "p5_concentracao")
     ela, fixo, adm = A.q6(c); D.salvar(ela, "p6_elasticidades"); D.salvar(fixo, "p6_parte_fixa"); D.salvar(adm, "p6_custo_faixa")
     cob, tot7, mod7 = A.q7(p, c); D.salvar(cob, "p7_cobertura_faixa"); D.salvar(mod7, "p7_modelos_painel")

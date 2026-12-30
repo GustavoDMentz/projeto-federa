@@ -27,6 +27,8 @@ def gerar():
     gc = gs[gs.corte == "gestor do contrato"].set_index("grupo"); dh = gs[gs.corte == "dono do hospital"].set_index("grupo").pct_de_todas; es = lambda k: float(dh[[i for i in dh.index if k in i]].sum()); pq = m[m.pop_censo2022 <= 5000]; aj = ler("sih_custo_ajustado_municipios").set_index("cod_ibge"); fora2 = (aj["internações reais, bruto, principal"] - aj.gasto).reindex(pq.cod_ibge).median(); cus = ler("sih_custo_nao_residentes")
     tp2 = po.head(15).assign(cid=lambda q: q.municipio + "/" + q.uf, mil=lambda q: q.recebe_de_fora / 1e3, cap=lambda q: q.pct_de_fora); pq50 = po[po.pop_censo2022 <= 50000]; hp = ps.loc[("Hospitais e ambulatórios", "polo")]; rp = ps.loc[("Repasses do SUS para especializada e do Estado", "polo")]; sr = ps.loc[("Saúde sem esses repasses", "polo")]; mun_h = es("Administração Pública Municipal")
     pr = ler("sih_papel_regional"); pv = pr.pivot_table(index="faixa4", columns="papel_regional", values="cod_ibge", aggfunc="count", observed=False).reindex(FXN).fillna(0).reset_index(); pv["total"] = pv.iloc[:, 1:].sum(axis=1); pc = pr.papel_regional.value_counts(); ed = ps.loc[("Educação (comparação)", "polo")]; gd = m[(m.papel_internacoes != "polo")].sort_values("recebe_de_fora", ascending=False).head(3)
+    vm, vt, mu_ = ler("sih_validacao_matrizes").set_index("matriz"), ler("sih_validacao_totais").set_index("medida").valor, ler("sih_mudancas_municipios"); vr = vm.loc["corrigida (principal)"]
+    tab_val = "| Matriz | No par certo (%) | Alta complexidade no par certo (%) | Principal destino certo (%) | Entre Estados certo (%) | Erro no saldo bruto (R$ mi) | Saldo com sinal errado (cidades) |\n|:---|---:|---:|---:|---:|---:|---:|\n" + "".join(f"| {n[0].upper() + n[1:]} | {d0(x.no_lugar_certo_pct)} | {d0(x.alta_no_lugar_certo_pct)} | {d0(x.principal_destino_certo_pct)} | {d0(x.entre_estados_certo_pct)} | {br(round(x.saldo_bruto_erro_total_mi))} | {br(int(x.saldo_bruto_sinal_trocado))} |\n" for n, x in vm.iterrows() if n != "pares reais")
     txt = f"""---
 title: "Projeto Federa, Fase IV: dependência regional de serviços"
 subtitle: "Relatório técnico"
@@ -66,7 +68,15 @@ Cada fonte tem o seu ano. Eles não foram misturados numa mesma matriz.
 
 **Internações.** O TabNet só entrega tabelas somadas, então nenhum registro de paciente foi baixado. Ele não oferece a tabela pronta de cidade de residência por cidade do hospital. Ela foi montada em duas etapas: primeiro se descobriu a cidade de cada hospital, depois se pediu, para cada cidade com hospital, a residência dos pacientes. Foram {d2(cs['internações publicadas para residentes de cidades brasileiras'] / 1e6)} milhões de internações, em {br(cs['cidades com hospital do SUS'])} cidades com internação pelo SUS. O total e o número de cada cidade do hospital são iguais aos publicados.
 
-**Entre Estados.** {d1(100 * cs['saídas para outro Estado'] / cs['internações publicadas para residentes de cidades brasileiras'])}% das internações foram em outro Estado. O TabNet informa quantas saíram de cada cidade e quantas chegaram a cada cidade, mas não o par. O par foi **estimado** pela proximidade e pelas citações da REGIC, respeitando os dois totais. A matriz publicada não traz esse par: mostra só o total de saídas.
+**Entre Estados.** {d1(FB.pct_outro_estado)}% das internações foram em outro Estado. O TabNet informa quantas saíram de cada cidade e quantas chegaram a cada cidade, mas não o par. O par foi **estimado** pela proximidade e pelas citações da REGIC, em separado para média e alta complexidade. **Correção depois da auditoria (C06):** a versão anterior dizia respeitar os dois totais, mas perdia 5.395 internações no destino e errava a complexidade. Agora os totais fecham em todas as cidades (`sih_margens`). A matriz publicada não traz esse par: mostra só o total de saídas.
+
+**Fechar os totais não prova que os pares estejam certos.** Os arquivos reduzidos do SIH trazem o par real, e foram somados só para esta conferência:
+
+{tab_val}
+- **A estimativa acerta o tamanho e erra o endereço.** Só {d0(vr.no_lugar_certo_pct)}% das internações entre Estados caem no par certo, e em {d0(100 - vr.principal_destino_certo_pct)}% das cidades com dez ou mais saídas o principal destino estimado é outro. Entre Estados, sem olhar a cidade, o acerto é de {d0(vr.entre_estados_certo_pct)}%.
+- **O que não muda:** os {br(vr.polos)} polos são os mesmos com os pares reais, e a diferença de gasto das cidades de até 5 mil fica em {d1(vm.diferencial_ate5mil_pct['pares reais'])}% (com a matriz estimada, {d1(vr.diferencial_ate5mil_pct)}%).
+- **O que muda:** o saldo financeiro de cada cidade. Entre a versão auditada e a corrigida, {br(int(mu_.trocou_sinal_bruto.sum()))} cidades trocam de sinal na conta bruta e {br(int(mu_.trocou_sinal_liquido.sum()))} na líquida; em {br(int(mu_.material.sum()))} a mudança passa de 1% do gasto ou inverte um dos sinais. A lista, com o valor pelos pares reais, está em `sih_mudancas_municipios`. Não use o saldo de uma cidade sem olhar essa tabela.
+- **Os totais conferem.** Em alta complexidade, todas as cidades batem com o microdado. Em média, o microdado tem {br(int(vt['soma dos desvios, destino, media']))} registros a mais, que são continuações de internações longas (AIH tipo 5) e que o TabNet não conta. Isso foi verificado em três Estados, com igualdade exata.
 
 **Privacidade.** Na matriz de internações, fluxos com menos de 5 casos aparecem somados por cidade de origem. Os microdados de 2010 foram somados por município e não foram guardados. A matriz publicada só mostra fluxos com 5 ou mais registros na amostra; os menores aparecem somados por cidade de origem.
 
@@ -172,7 +182,7 @@ O resultado depende de quem é chamado de polo. Com os {int(pg.polos.iloc[0])} p
 
 | Hipótese | Situação |
 |:---------------------------------------------------|:-------------------------------------------|
-| O gasto maior das pequenas vem de atenderem gente de fora | **Rejeitada.** Elas quase não atendem |
+| O gasto maior das pequenas vem de atenderem gente de fora | **Sem apoio.** Elas quase não atendem |
 | Descontar o uso regional reduz a diferença de custo por porte | **Rejeitada** na despesa municipal: {d0(l2)}% a {d0(h2)}% |
 | Os polos gastam mais com hospitais | **Incerta**: sim com os polos da pesquisa do IBGE, sem diferença clara com os das internações reais |
 | Os polos pagam pelos vizinhos com dinheiro próprio | **Não confirmada** na média; a comparação tem limites (seção 5) |
@@ -183,10 +193,10 @@ O resultado depende de quem é chamado de polo. Com os {int(pg.polos.iloc[0])} p
 
 # 8. Limitações e o que ficou de fora
 
-- **Acesso ao DATASUS.** tabnet.datasus.gov.br abriu em 28/12/2026, depois de liberado. dadosabertos.saude.gov.br e apidadosabertos.saude.gov.br derrubaram a conexão em todas as tentativas, e ftp.datasus.gov.br não funciona neste ambiente. Por isso foram usadas tabelas somadas, e não os registros individuais.
+- **Acesso ao DATASUS.** tabnet.datasus.gov.br abriu em 28/12/2026, depois de liberado. dadosabertos.saude.gov.br e apidadosabertos.saude.gov.br derrubaram a conexão em todas as tentativas, e ftp.datasus.gov.br não funcionava naquele momento. Por isso foram usadas tabelas somadas. Na revisão de 29/12/2026 o FTP abriu, e os registros serviram só para validar a matriz entre Estados.
 - **Um ano só.** As internações são de 2024 e foram usadas com despesas de 2019 a 2025.
 - **Só o SUS.** Internações particulares e por plano de saúde não aparecem.
-- **O par de cidades entre Estados é estimado.** Tirar esses fluxos da conta quase não muda a diferença de custo por porte ({d1(R5.dif_pct['internações reais, bruto, sem outros Estados'])}% em vez de {d1(R5.dif_pct['internações reais, bruto, principal'])}%).
+- **O par de cidades entre Estados é estimado, e o principal destino erra em mais da metade das cidades com dez ou mais saídas** (seção 1). Tirar esses fluxos da conta quase não muda a diferença de custo por porte ({d1(R5.dif_pct['internações reais, bruto, sem outros Estados'])}% em vez de {d1(R5.dif_pct['internações reais, bruto, principal'])}%).
 - **APAC sem o par.** Dá para saber quanto cada cidade usa e quanto atende em alta complexidade sem internação, não de onde para onde.
 - **O mesmo percentual de gente de fora vale para toda a despesa hospitalar da cidade**, inclusive ambulatórios e pronto atendimento. Onde a prefeitura não gere contrato de internação, usou-se o percentual de todos os hospitais da cidade.
 - **Residência é a que o hospital informou.** Quem dá o endereço de um parente na cidade do hospital conta como morador de lá.

@@ -110,7 +110,8 @@ def sorteio_pesos(d, n=4000, bloco=500):
         for i in range(0, n, bloco):
             W = g.dirichlet(np.ones(len(COMP)), bloco).T
             if m == "sem": Y = X @ W
-            else: e = g.uniform(0, 1, bloco); Y = (X @ W) * np.exp(np.log(escala(pop))[:, None] * e)
+            else:                                                                   # cada critério volta a somar 1 depois do custo de escala, como nos cenários fixos (correção C16, achado A13)
+                e = g.uniform(0, 1, bloco); K = np.exp(np.log(escala(pop))[:, None] * e); Y = (X @ (W / (X.T @ K))) * K
             Y = Y / Y.sum(0) * R; gan[m] += (Y > at[:, None]).sum(1); vals[m].append((100 * (Y[peq].sum(0) / at[peq].sum() - 1), (Y > at[:, None]).sum(0), 100 * (Y[pb].sum(0) / at[pb].sum() - 1), W[1]))
         a, b, c5, wp = (np.concatenate(z) for z in zip(*vals[m])); f = 100 * gan[m] / n
         lin.append(dict(custo_de_escala="nenhum" if m == "sem" else "de zero a todo o medido na Fase III", sorteios=n, sempre_ganham=int((f >= 95).sum()), sempre_perdem=int((f <= 5).sum()), depende=int(((f > 5) & (f < 95)).sum()), var_ate5mil_min=a.min(), var_ate5mil_p2_5=np.quantile(a, .025), var_ate5mil_mediana=np.median(a), var_ate5mil_p97_5=np.quantile(a, .975), var_ate5mil_max=a.max(), ganham_min=int(b.min()), ganham_max=int(b.max()), mais_pobre_ganha_pct_sorteios=100 * (c5 > 0).mean(), var_mais_pobre_p2_5=np.quantile(c5, .025), var_mais_pobre_mediana=np.median(c5), var_mais_pobre_p97_5=np.quantile(c5, .975)))

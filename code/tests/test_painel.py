@@ -54,9 +54,11 @@ def test_cenarios():
 def test_relatorios():
     """Números impressos nos relatórios das Fases V e VII e no executivo."""
     assert [int(d.r1[c]) for c in QUATRO] == [6, 13, 16, 352] and [(int(d.r1i[c]), int(d.r1s[c])) for c in QUATRO] == [(2, 108), (3, 219), (7, 765), (66, 1328)]
-    assert [int(d.r3[c]) for c in QUATRO] == [3, 50, 91, 301] and [int(d.r6[c]) for c in QUATRO] == [860, 325, 32, 3510] and [int(d.r5[c]) for c in QUATRO] == [2, 47, 95, 233] and [int(d.r2[c]) for c in QUATRO] == [2656, 558, 154, 2592]
+    assert [int(d.r3[c]) for c in QUATRO] == [3, 50, 91, 301] and [int(d.r6[c]) for c in QUATRO] == [860, 325, 32, 3510] and [int(d.r5[c]) for c in QUATRO] == [2, 46, 95, 232]      # eram 47 e 233: a matriz de internações entre Estados foi corrigida (C06)
+    assert [int(d.r2[c]) for c in QUATRO] == [2656, 558, 154, 2592]
     m = d[d.faixa_fpm == 0]; assert round(m.fpm.sum() / m.pop25.sum()) == 4636 and round(100 * (m.P2.sum() / m.fpm.sum() - 1)) == -77 and round(d.dep_transf.median()) == 88
-    assert T["confianca"]["4"]["sem_posicao"] == 96 and T["economia"]["fundir"] == dict(papel=17.8, real=2.3, real_i=1.9, real_s=2.8, fpm=10.8) and T["efeito"]["valor"] == [2.9, 2.1, 2.2]
+    assert T["confianca"]["4"]["sem_posicao"] == 96 and T["economia"]["fundir"] == dict(papel=17.8, real=2.3, real_i=1.9, real_s=2.8, fpm=10.8)
+    assert T["efeito"]["valor"] == [2.9, 2.3, 2.1, 1.4, 1.3, 0.8] and len(T["efeito"]["rotulos"]) == 6 and [x["valor"] for x in T["economia"]["fusao"]] == [17.8, 1.4, 2.3, 1.5, 10.8]      # C04 e C11: família de modelos e cenários, não um valor só
 
 
 def test_limites():

@@ -68,7 +68,7 @@ def economias():
                     (ax[1], [("Contábil: todas as áreas", b.contabil_central, AZUL), ("Contábil: só administração e Câmara", f.contabil_central.sum(), AZUL), ("Realizável no 10º ano", b.realizavel_ano10_central, AZUL), ("Realizável no 1º ano", b.realizavel_ano1_central, AZUL), ("FPM que vai para outras cidades", b.fpm_perdido_bi, CINZA)], f"Fundir as cidades de até 5 mil habitantes\n{br(b.extintos)} deixam de existir")):
         y = np.arange(len(L))[::-1]; v = np.array([l[1] for l in L]); x.barh(y, v, .6, color=[l[2] for l in L]); x.set_yticks(y, [l[0] for l in L]); x.set_xticks([]); x.grid(False); x.spines["bottom"].set_visible(False); x.axvline(0, color=TINTA, lw=.8); x.set_xlim(min(0, v.min()) - (.6 if x is ax[0] else 0), v.max() * 1.18); x.set_title(t, fontsize=10, loc="left", color=TINTA)
         for i, z in zip(y, v): x.text(max(z, 0) + v.max() * .015, i, br(z, 1).replace("-", "−"), va="center", fontsize=9.5)
-    _fim(fig, "f5_contabil_e_realizavel", "A maior parte da economia no papel não aparece quando se conta o que daria para realizar", "R$ bilhões por ano, em reais de 2025. O FPM perdido na fusão não é economia: vai para outras cidades do mesmo Estado.", topo=.82, rodape=SRC)
+    _fim(fig, "f5_contabil_e_realizavel", "A conta teórica encolhe muito nos cenários; nenhum deles é previsão", "R$ bilhões por ano, em reais de 2025. O FPM perdido na fusão não é economia: vai para outras cidades do mesmo Estado.", topo=.82, rodape=SRC)
 
 
 def polos():
