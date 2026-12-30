@@ -413,3 +413,11 @@
 | `README.md` | alterado | Texto mais acessível, 13 gráficos, dois diagramas e glossário; nenhum resultado novo |
 | `code/federa/readme_figuras.py`, `code/run_readme.py`, `relatorios/leiame/` | novo | Seis gráficos, feitos a partir de `processed/` |
 | `code/tests/test_readme.py` | novo | Links, imagens e números iguais aos das tabelas |
+
+## Mapa no topo e modo escuro (30/12/2026, branch `readme-mapa-no-topo`)
+
+| Arquivo | Situação | Motivo |
+|:---|:---|:---|
+| `README.md` | alterado | Mapa aberto no topo; gráfico da regra trocado por seis cidades reais; novo gráfico com todas as cidades |
+| `code/federa/readme_figuras.py`, `relatorios/leiame/` | alterado | Gráficos novos e versão escura de todos, em `relatorios/leiame/escuro/` |
+| `code/tests/test_readme.py` | alterado | Confere as duas versões e os números dos exemplos |

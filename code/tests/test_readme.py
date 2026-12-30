@@ -15,7 +15,8 @@ def tem(*t):
 
 
 def test_imagens_tem_texto_alternativo_e_links_existem():
-    im = re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", T); assert len(im) >= 11 and all(len(a) > 60 for a, _ in im)
+    im = re.findall(r'<source media="\(prefers-color-scheme: dark\)" srcset="([^"]+)">\s*<img src="([^"]+)" alt="([^"]+)">', T); assert len(im) == T.count("<picture>") == T.count("<img ") == 14 and all(len(a) > 60 for _, _, a in im) and T.index("r3_mapa") < T.index("## ") and "![" not in T
+    for e, c, _ in im: assert (config.ROOT / e).exists() and (config.ROOT / c).exists() and Path(e).name == Path(c).name, c
     for x in re.findall(r"\]\(([^)]+)\)", T):
         if not x.startswith(("http", "#")): assert (config.ROOT / x.split("#")[0]).exists(), x
     anc = {re.sub(r"[^\w\- ]", "", h.lower()).replace(" ", "-") for h in re.findall(r"^#+ (.+)$", re.sub(r"```.*?```", "", T, flags=re.S), re.M)}
@@ -29,7 +30,10 @@ def test_quem_recebe():
 
 
 def test_regra_e_tempo():
-    q = ler(7, "base_fase7").tcu_cota_unitaria_uf.median(); v = lambda x: float(fpm.coeficiente([x])[0]) * q; assert v(1000) == v(10180); tem(f"R$ {br(v(1000) / 1000)} com mil habitantes", f"R$ {br(v(10180) / 10180)} com 10,2 mil", "86,4%", "3,6%"); assert fpm.PARTES == {"capitais": .10, "interior": .864, "reserva": .036}
+    from federa import readme_figuras as G
+    d = G.exemplos(); a, b, c, z = (d.iloc[i] for i in (0, 1, 2, 5)); assert (d.tcu_situacao == "igual à regra").all() and d.mi.iloc[:3].max() - d.mi.iloc[:3].min() < .01
+    tem(f"{a.municipio}, com {br(a.pop2025)} moradores, {b.municipio}, com {br(b.pop2025)}, e {c.municipio}, com {br(c.pop2025)}, recebem R$ {br(a.mi)} milhões cada", f"R$ {br(a.pc)}, R$ {br(b.pc)} e R$ {br(c.pc)}", f"{z.municipio}, com {br(z.pop2025)}, recebe R$ {br(z.mi)} milhões, ou R$ {br(z.pc)} por morador", "86,4%", "3,6%")
+    p = ler(7, "base_fase7"); p = p.assign(pc=p.fpm_atual / p.pop2025); m = p.loc[p.pc.idxmax()]; assert m.pop2025 == p.pop2025.min(); tem(f"R$ {br(m.pc)} em {m.municipio}", *(f"R$ {br(p[p.municipio == k].pc.iloc[0])} em {k}" for k in ("Guarulhos", "São Paulo"))); assert fpm.PARTES == {"capitais": .10, "interior": .864, "reserva": .036}
     t = ler(7, "fpm_crescimento_real"); tem(*(f"{br(a)} em {int(b)}" for a, b in zip(t.fpm_real_bi, t.ano)))
 
 
