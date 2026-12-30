@@ -24,7 +24,7 @@
 | `test_transform.py` | 4 | 4 |
 | `test_painel_tela.js` | 8 | 8 |
 
-Na execução de 30/12/2026, `test_sem_acaso_e_sem_pesos_devolve_o_ips` reprovou na branch, que não traz as colunas do IPS, e passou numa cópia temporária com o arquivo completo (hash do manifesto conferido).
+Na execução de 30/12/2026, `test_sem_acaso_e_sem_pesos_devolve_o_ips` reprovou na branch, que não traz as colunas do IPS, e passou numa cópia temporária com o arquivo completo. O CSV dessa cópia tem o hash do manifesto; o parquet não tem, mas suas 273 colunas numéricas são iguais às do CSV.
 
 A lista completa está em `registro_de_testes.csv`.
 
