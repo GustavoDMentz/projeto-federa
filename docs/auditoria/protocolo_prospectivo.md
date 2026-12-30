@@ -41,3 +41,13 @@ Registrado em 29/12/2026, antes de existirem contas municipais de 2026 completas
 ## Poder
 
 Com nove anos de dados, o salto tem erro-padrão de 1,4% na despesa (cruzar o limite rende cerca de 15% de FPM). Com três anos, o erro deve ser perto de 1,7 vez maior, e um efeito de 2,8% dificilmente seria confirmado. **Não confirmar não será prova de ausência.** Esta conta supõe a mesma variância e usa só a raiz do número de anos.
+
+# Versão 2 (30/12/2026)
+
+O texto acima não foi alterado. Mudam só estes pontos, antes de existir qualquer conta de 2026:
+
+- **H3 deixa de ser testada.** Quem mantém o projeto decidiu não adotar margem de equivalência, e sem margem não há teste. A seção "O que falta decidir" fica encerrada. O IPS também não terá margem.
+- **População de 2026 eliminada**, como as de 2024 e 2025. Ela passa nos dois números da regra 2, mas herda o acúmulo do Censo 2022: 536 cidades de 2% a 6% acima dos seis primeiros limites, contra 342 a 436 de 2013 a 2021.
+- **Esclarecimento da regra 2.** Passar no teste numérico não basta: a estimativa também não pode carregar acúmulo de um Censo ou contagem. A versão 1 já aplicava isso a 2024 e 2025.
+
+H1, H2 e as demais regras continuam iguais. Detalhes em [`fechamento/relatorio.md`](fechamento/relatorio.md).

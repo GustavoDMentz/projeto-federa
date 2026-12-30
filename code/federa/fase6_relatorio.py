@@ -13,6 +13,12 @@ ic = lambda r, k=1., d=1: f"{sg(r.ic_inf * k, d)} a {sg(r.ic_sup * k, d)}"
 pv = lambda p: "menos de 0,001" if p < .001 else br(p, 3) if p < .1 else br(p, 2)
 
 
+def _viradas():
+    """Resultado ano a ano da C12, lido de processed/fechamento/."""
+    t = pd.read_csv(config.PROCESSED / "fechamento" / "c12_pares.csv"); t = t[t.variavel == "l_desp"].set_index("par"); e = lambda p: f"{sg(t.efeito_10pct[p])}% ({ic(t.loc[p])})"; p = lambda k: br(t.p_contra_os_outros[k], 2)
+    return f"- **Ano a ano (acrescentado depois).** Comparando só anos vizinhos, o efeito na despesa é de {e('2017-2018')} na virada do plano de contas, {e('2018-2019')} na da Lei Complementar 165 e {e('os outros seis')} nos outros pares. Nenhuma das duas viradas se distingue das demais (p de {p('2017-2018')} e {p('2018-2019')}). As três explicações continuam sem se separar. Ver `docs/auditoria/fechamento/relatorio.md`."
+
+
 def _escolas():
     """Resultado da C20 (Ideb na mesma cidade), lido de processed/novos_dados/."""
     t = pd.read_csv(config.PROCESSED / "novos_dados" / "ideb_fpm.csv"); q = t[t.papel == "principal"].set_index("etapa"); f = lambda e: f"{sg(q.efeito_10pct[e], 3)} ponto (IC de 95%: {ic(q.loc[e], 1, 3)})"; s = t[t.papel == "secundário"]
@@ -292,6 +298,7 @@ Efeito de 10% a mais de FPM na mesma cidade, com IC de 95% e erro agrupado por m
 - **O conjunto fica acima dos dois períodos** porque a comparação entre as médias de 2014 a 2018 e de 2019 a 2022 dá valores bem maiores.
 - **Três explicações possíveis, que os dados não separam:** resposta lenta ao dinheiro; troca do plano de contas em 2018; e a Lei Complementar 165, que desde 2019 protege quem cai de faixa e muda quem recebe mais.
 - **O que foi investigado.** Somar a despesa por natureza em vez de por função, que não sofreu a mesma troca de nomes, dá {c1(fm.loc[('Despesa por natureza: 2014 a 2022', 'l_desp_natureza')])}% no conjunto e {c1(fm.loc[('Despesa por natureza: só dentro dos períodos', 'l_desp_natureza')])}% dentro dos períodos: a mesma distância. Cortar em anos vizinhos também reduz o efeito ({br(ed_[2017], 1)}% com corte em 2017, {br(ed_[2018], 1)}% em 2018, {br(ed_[2019], 1)}% em 2019, {br(ed_[2020], 1)}% em 2020). As maiores distâncias aparecem em 2018 e 2019, os anos das duas mudanças, mas uma resposta lenta também as produziria. Só com o plano de contas antigo, ou só com o novo, o efeito é {c1(fm.loc[('Só 2014 a 2017 (plano de contas antigo)', 'l_desp')])}% e {c1(fm.loc[('Só 2018 a 2022 (plano de contas novo)', 'l_desp')])}%.
+{_viradas()}
 
 ## 6.3 Atrasos e retas próprias
 

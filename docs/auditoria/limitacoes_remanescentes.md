@@ -2,7 +2,7 @@
 
 ## Problemas de identificação, sem solução com os dados atuais
 
-1. **Quanto a despesa responde ao FPM.** O sinal é positivo em quase todos os modelos; o tamanho não está definido. Resposta lenta, troca do plano de contas e a Lei Complementar 165 não se separam.
+1. **Quanto a despesa responde ao FPM.** O sinal é positivo em quase todos os modelos; o tamanho não está definido. Resposta lenta, troca do plano de contas e a Lei Complementar 165 não se separam, nem olhando ano a ano ([C12](fechamento/relatorio.md)).
 2. **O que explica os 85% a mais de gasto.** Abaixo de 10.188 habitantes o FPM por morador é função do tamanho. Nenhuma regressão com estes dados separa escala, dinheiro e necessidade.
 3. **Efeito do FPM nas cidades de até 8,5 mil habitantes.** Não há degrau na regra.
 4. **Exclusão do instrumento.** Outras regras mudam perto dos mesmos limites. O teste sem três limites ajuda, mas não prova.
@@ -12,8 +12,9 @@
 ## Incertezas estatísticas
 
 7. Só a receita é confirmada pela única comparação prevista antes, e ela não resiste quando os três métodos são julgados juntos (54 testes).
-8. Ganhos sociais pequenos ou lentos não estão descartados. Falta uma margem que diga o que seria irrelevante.
+8. Ganhos sociais pequenos ou lentos não estão descartados. Por decisão de quem mantém o projeto, não há margem que diga o que seria irrelevante; por isso, nada é declarado igual.
 9. No sorteio local, o p da despesa vai de 0,016 a 0,12 conforme o método.
+19. **A confirmação com dados novos pode demorar muito.** As populações de 2024 a 2026 herdam o acúmulo do Censo 2022, e o FPM de 2027 já não serve.
 
 ## Dados
 

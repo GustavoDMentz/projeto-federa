@@ -6,7 +6,7 @@ lang: pt-BR
 
 # Resultado
 
-**As 22 correções foram tratadas: 19 implementadas e validadas e 3 em parte.** Na primeira entrega eram 17, 3 e 2 bloqueadas por falta de dados; C19 e C20 vieram em 30/12/2026 ([relatório](novos_dados/relatorio.md)). Nenhum número central mudou de sinal. O que mais mudou foi o que se pode afirmar com eles.
+**As 22 correções foram tratadas: 20 implementadas e validadas, 1 em parte (C21) e 1 encerrada por limitação metodológica (C12).** Na primeira entrega eram 17, 3 e 2 bloqueadas por falta de dados. Em 30/12/2026 vieram C19 e C20 ([relatório](novos_dados/relatorio.md)) e o fechamento de C12, C15 e C21 ([relatório](fechamento/relatorio.md)). Nenhum número central mudou de sinal. O que mais mudou foi o que se pode afirmar com eles.
 
 | Afirmação antes | Afirmação agora | Classe |
 |:---|:---|:---|
@@ -40,13 +40,13 @@ A faixa entre modelos não é intervalo de confiança nem limite do efeito poss�
 |:---|:---|:---|
 | Erros de cálculo | C06, C07, C10 | Resolvidos |
 | Erros contábeis e conceituais | C04, C09 | Resolvidos |
-| Inferência estatística | C08, C15 | C08 resolvido; em C15 faltam as margens |
+| Inferência estatística | C08, C15 | Resolvidos. Em C15, a decisão foi não ter margem |
 | Identificação causal | C11, C12, C13 | **Mais bem descritos, não resolvidos** |
 | Metodologia | C14, C16, C17 | Resolvidos |
 | Bibliografia | C05 | Resolvido |
 | Comunicação | C01, C02, C03 | Resolvidos |
 | Novos dados | C18, C19, C20 | Obtidos. Ideb: efeito não detectado. Rais: só servidores permanentes |
-| Testes adicionais | C21, C22 | C22 feito; C21 espera dados de 2026 em diante |
+| Testes adicionais | C21, C22 | C22 feito; C21 espera contas e uma população sem acúmulo |
 
 # Erros cometidos durante a correção
 

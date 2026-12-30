@@ -395,3 +395,13 @@
 | `relatorios/fase7/relatorio_tecnico_fase7.*` | alterado | C19 | Refeito |
 | README.md, docs/ | alterado | C19, C20 | Matriz, limitações, fontes, bloqueios e guia |
 | `manifest/` | alterado | C10 | Hashes refeitos |
+
+## Fechamento (30/12/2026, branch `c12-c15-c21`)
+
+| Arquivo | Situação | Correção | Motivo |
+|:---|:---|:---|:---|
+| `code/fechamento/`, `processed/fechamento/`, `docs/auditoria/fechamento/` | novo | C12, C15, C21 | Análises, tabelas, regras e relatório |
+| `raw/ibge/populacao_tcu/estimativa2026_sidra6579.json` | novo | C21 | População de 2026, IBGE |
+| `code/tests/test_fechamento.py` | novo | C12, C15, C21 | Testes |
+| `code/federa/fase6_relatorio.py`, `relatorios/fase6/` | alterado | C12 | Resultado ano a ano |
+| `docs/`, `manifest/` | alterado | C12, C15, C21 | Matriz, protocolo (versão 2), limitações e hashes |

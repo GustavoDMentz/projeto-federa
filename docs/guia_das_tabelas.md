@@ -143,3 +143,4 @@ Abrir: `relatorios/painel/painel_federa.html`, um arquivo só, que funciona no n
 - `processed/fase7/`: `fusao_metricas`, `fusao_valor_presente`, `fusao_limiares`, `fusao_servicos_extremos`, `fusao_incerteza_conjunta`, `fusao_emancipacoes`, `fusao_unidades` (uma linha por unidade: use esta para somar) e `fpm_perdas_por_denominador`.
 - Etapas novas: `run_phase3.py --etapas diferencial`, `run_phase6.py --etapas pos_auditoria`, `run_phase7.py --etapas pos_auditoria`. Validação das fontes: `code/validacao/`.
 - `processed/novos_dados/`: `ideb_longo` (Ideb por cidade, rede e ano), `ideb_fpm` (todas as especificações da C20), `rais_validade*`, `rais_diagnostico_*`, `rais_saidas`, `rais_salarios` e `transicao_com_taxa_medida` (C19), `deslocamento_*`. Regras e leitura em `docs/auditoria/novos_dados/`.
+- `processed/fechamento/`: `c12_pares` e `c12_blocos` (efeito por par de anos e entre blocos) e `c21_populacao` (cidades perto dos limites, população de 2013 a 2026).
