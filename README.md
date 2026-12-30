@@ -137,7 +137,6 @@ A ODbL pede que bases derivadas dela, quando publicadas, mantenham a mesma licen
 - Fichas individuais dos municípios (o painel já traz uma versão resumida)
 - Relatório técnico único, reunindo as fases
 - Infraestrutura pública: estava no plano, mas ainda não foi definida e não está na base
-- Ideb por ano e servidores por área e salário (Rais)
 - População de 2023: o IBGE não publicou estimativa para esse ano
 
 ## Como o trabalho foi feito

@@ -18,8 +18,8 @@
 ## Dados
 
 10. Pares de internação entre Estados são estimados; o principal destino erra em 59% das cidades com dez ou mais saídas.
-11. Sem Rais: transição, salários e idade dos servidores são suposições.
-12. Sem Ideb anual: falta um resultado social que varie com o tempo na mesma cidade.
+11. A taxa de saída vem de um só ano da Rais (2024) e só de servidores permanentes. A Rais registra cerca de metade dos temporários e comissionados informados à Munic. O critério de cobertura foi trocado depois de o original falhar. Não se sabe que regra salarial valeria após uma fusão.
+12. No Ideb da mesma cidade, de 2015 a 2021, não se detectou efeito. O teste não exclui ganhos de até 0,05 ponto (anos iniciais) ou 0,07 (finais) para 10% a mais de FPM. Alguns recortes secundários são positivos.
 13. Os indicadores do IPS misturam anos de 2010 a 2025 e não são redistribuídos aqui.
 14. Contas declaradas pelas prefeituras, sem auditoria.
 

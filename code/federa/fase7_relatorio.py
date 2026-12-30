@@ -12,6 +12,15 @@ sg = lambda v, d=0: (("+" if round(v, d) > 0 else "") + br(0. if round(v, d) == 
 b0, b1, b2 = (lambda v, d=d: br(0. if round(v, d) == 0 else v, d).replace("-", "−") for d in (0, 1, 2))
 
 
+def _nd(k):
+    """Textos da C19 (Rais e deslocamento), lidos de processed/novos_dados/."""
+    N = lambda n: pd.read_csv(config.PROCESSED / "novos_dados" / f"{n}.csv")
+    if k == "saida": return br(N("rais_saidas").taxa_pct[0], 1)
+    if k == "tempo": v = N("deslocamento_resumo").set_index("medida").valor; return f"Pela rede de transporte público do IBGE de 2016, a mediana é de {b0(v.minutos_mediana)} minutos, sem contar esperas, e {b0(v.pop_mais_de_60min_pct)}% dos moradores ficam a mais de 1 hora; {int(v.absorvidas - v.com_caminho)} das {br(v.absorvidas, 0)} cidades não têm caminho registrado."
+    s = N("rais_salarios"); f = lambda r, i: br(s[s.regra == r].custo_mi.iloc[i] / 1e3, 1); m, q = "Ao maior valor do grupo", "Ao valor da sede, sem reduzir ninguém"
+    return f"Igualar a remuneração por hora dos permanentes ao valor da sede, sem reduzir ninguém, custaria R$ {f(q, 0)} bilhão por ano; ao maior valor do grupo, R$ {f(m, 0)} bilhões. Contando só ocupações com três ou mais pessoas em cada cidade, R$ {f(q, 1)} e R$ {f(m, 1)} bilhão. São contas condicionais, em reais de 2024, para {b0(s.pop_coberta_pct[0])}% da população envolvida, fora da economia simulada. Mostram que a padronização pode consumir boa parte dela ou superá-la. Detalhes em `docs/auditoria/novos_dados/relatorio.md`."
+
+
 def gerar():
     r = ler("fpm_resumo"); R = r.set_index("cenario"); X = lambda k: R.loc[F.NOMES[k]]; so = ler("fpm_sorteio_pesos"); s0, s1 = so.iloc[0], so.iloc[1]; em = ler("fpm_escala_de_empate").set_index("criterio"); pas = ler("gradual_passado").set_index("destino"); cr = ler("fpm_crescimento_real").set_index("ano"); tr = ler("gradual_trajetorias"); tm = ler("gradual_tempo_ate_igualar"); fb = ler("fpm_fundeb").set_index("cenario"); al = ler("fpm_alcance_da_fase6").set_index("cenario"); fx = ler("fpm_por_faixa"); uf = ler("fpm_por_estado"); q5 = ler("fpm_por_pobreza"); M = ler("fpm_municipios")
     a = ler("compartilhar_resumo"); A = a.iloc[0]; z = ler("fusao_resumo").set_index("cenario"); Z = z.loc["Todas até 5 mil hab."]; Zp = z.iloc[0]; ff = ler("fusao_por_funcao"); f5 = ff[ff.cenario == "Todas até 5 mil hab."].set_index("funcao"); pi = ler("fusao_pec188_criterio").iloc[0]; rx = ler("fusao_referencia_externa"); x5 = rx[rx.cenario == "Todas até 5 mil hab."].set_index("funcao"); el = ler("escala_elasticidades"); ts = ler("compartilhar_sensibilidade"); po = ler("polos_resumo").set_index("cenario"); P = lambda k: po.loc[C.NOMES[k]]; ps = ler("polos_sensibilidade"); qd = ler("economias_quadro"); G = qd.despesa_municipal_bi.iloc[0]
@@ -138,7 +147,7 @@ Antes das simulações 4 e 5, é preciso separar três contas que costumam apare
 
 1. **Contábil.** Supõe que o grupo passaria a gastar, por habitante, como uma cidade do tamanho somado. É a conta que aparece no debate público.
 2. **Com a mesma receita.** Quando cidades se juntam, somam população **e** receita. A Fase II mostrou que o gasto administrativo acompanha a receita. Descontando isso, o ganho de escala encolhe.
-3. **Realizável.** Do anterior, só o que cabe no tempo. O gasto com pessoal cai apenas com saídas sem reposição (de 2% a 5% ao ano). Os outros gastos capturam de 50% a 100% do ganho, em três anos. Há custo de transição. Na Câmara, a faixa vai da curva com receita até a soma das Câmaras que deixam de existir, menos as cadeiras novas, porque ali a estrutura some de uma vez. **Essas faixas são suposições**, porque não foi usada nenhuma base pública de servidores por área e idade.
+3. **Realizável.** Do anterior, só o que cabe no tempo. O gasto com pessoal cai apenas com saídas sem reposição (de 2% a 5% ao ano). Os outros gastos capturam de 50% a 100% do ganho, em três anos. Há custo de transição. Na Câmara, a faixa vai da curva com receita até a soma das Câmaras que deixam de existir, menos as cadeiras novas, porque ali a estrutura some de uma vez. **Essas faixas são suposições**, mas a Rais 2024 mede {_nd("saida")}% de saídas ao ano entre os administrativos permanentes das cidades envolvidas, dentro da faixa.
 
 Quanto se economiza quando uma cidade de até 30,6 mil habitantes dobra de tamanho:
 
@@ -211,7 +220,9 @@ Lima e Leite [6] compararam áreas que viraram município nos anos 1990 com áre
 
 Duas cidades de coeficiente 0,6 viram uma de 0,6. Como a cota de cada Estado é fixa, o que elas deixam de receber vai para as outras do mesmo Estado. Na fusão até 5 mil, são R$ {b1(Z.fpm_perdido_bi)} bilhões, repartidos entre {b0(Z.outras_que_ganham)} cidades. **Em {b0(Z.unidades_saldo_negativo)} de {b0(Z.unidades_avaliadas)} fusões, a perda de FPM supera a economia do cenário com serviços sem mudança.** Quem recebe também gasta: não há por que esperar queda no gasto municipal do país. Para os moradores dessas cidades, a fusão pela lei atual seria um mau negócio, salvo se a lei preservasse a soma das cotas.
 
-**Distância.** {b0(Z.pop_absorvida_a_mais_de_30km_pct)}% dos moradores absorvidos ficariam a mais de 30 km da nova sede, em linha reta. O custo desse deslocamento não está na conta.
+**Distância.** {b0(Z.pop_absorvida_a_mais_de_30km_pct)}% dos moradores absorvidos ficariam a mais de 30 km da nova sede, em linha reta. {_nd("tempo")} O custo desse deslocamento não está na conta.
+
+**Salários.** {_nd("salarios")}
 
 # 7. Compensar os polos regionais
 
@@ -269,7 +280,7 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 - **Vizinhança** pela malha simplificada do IBGE, e distância em linha reta entre os centros dos territórios, não entre as sedes.
 - **Compensação aos polos:** só internações do SUS de 2024. Ambulatório e escolas não entram; pares de cidades entre Estados (1,3%) são estimados.
 - **Infraestrutura pública** segue sem definição e não entrou.
-- **O que melhoraria os resultados:** vínculos de servidores por área e idade (Rais, não coletada nesta fase) no lugar da suposição de saídas; e contas de cidades que de fato se fundiram, que não existem no Brasil recente.
+- **O que melhoraria os resultados:** a regra salarial que valeria depois da fusão e dados melhores de servidores temporários, que a Rais registra pela metade; e contas de cidades que de fato se fundiram, que não existem no Brasil recente.
 
 # 12. O que falta dos entregáveis do projeto
 

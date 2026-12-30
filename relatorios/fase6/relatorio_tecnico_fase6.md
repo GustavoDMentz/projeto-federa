@@ -552,7 +552,7 @@ Juntando os três métodos, nenhum resultado do salto, a única comparação pre
 - **População do Censo 2010:** foi usada a do resultado do universo, que difere pouco da enviada ao TCU. Só entra nos testes de acúmulo.
 - **Contas declaradas pelas prefeituras.** Linhas ausentes de administração, Legislativo, saúde e educação não viram zero. Em assistência, previdência e urbanismo, ausência em declaração entregue conta como zero.
 - **O IPS mistura anos de 2010 a 2025.** O indicador de expectativa de vida, de 2010, não pode responder ao FPM recente; a versão sem indicadores sobrepostos o retira.
-- **Escolas:** o Ideb por ano daria um teste melhor em educação, mas `download.inep.gov.br` não está liberado neste ambiente.
+- **Escolas (análise exploratória, acrescentada depois).** Na mesma cidade, de 2015 a 2021, 10% a mais de FPM se associa a +0,026 ponto (IC de 95%: −0,001 a +0,053) no Ideb dos anos iniciais e +0,028 ponto (IC de 95%: −0,010 a +0,067) nos finais. Nenhum dos dois passa na correção para dois testes (p de 0,12 e 0,15). O efeito não foi detectado, o que não prova que seja zero: 5 de 16 recortes secundários são positivos com p abaixo de 0,05, e dentro de cada período o efeito não se distingue de zero. Ver `docs/auditoria/novos_dados/relatorio.md`.
 - **Infraestrutura pública** segue sem definição e não entrou.
 
 # 10. Próximo passo

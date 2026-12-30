@@ -150,7 +150,7 @@ Antes das simulações 4 e 5, é preciso separar três contas que costumam apare
 
 1. **Contábil.** Supõe que o grupo passaria a gastar, por habitante, como uma cidade do tamanho somado. É a conta que aparece no debate público.
 2. **Com a mesma receita.** Quando cidades se juntam, somam população **e** receita. A Fase II mostrou que o gasto administrativo acompanha a receita. Descontando isso, o ganho de escala encolhe.
-3. **Realizável.** Do anterior, só o que cabe no tempo. O gasto com pessoal cai apenas com saídas sem reposição (de 2% a 5% ao ano). Os outros gastos capturam de 50% a 100% do ganho, em três anos. Há custo de transição. Na Câmara, a faixa vai da curva com receita até a soma das Câmaras que deixam de existir, menos as cadeiras novas, porque ali a estrutura some de uma vez. **Essas faixas são suposições**, porque não foi usada nenhuma base pública de servidores por área e idade.
+3. **Realizável.** Do anterior, só o que cabe no tempo. O gasto com pessoal cai apenas com saídas sem reposição (de 2% a 5% ao ano). Os outros gastos capturam de 50% a 100% do ganho, em três anos. Há custo de transição. Na Câmara, a faixa vai da curva com receita até a soma das Câmaras que deixam de existir, menos as cadeiras novas, porque ali a estrutura some de uma vez. **Essas faixas são suposições**, mas a Rais 2024 mede 3,9% de saídas ao ano entre os administrativos permanentes das cidades envolvidas, dentro da faixa.
 
 Quanto se economiza quando uma cidade de até 30,6 mil habitantes dobra de tamanho:
 
@@ -300,7 +300,9 @@ Lima e Leite [6] compararam áreas que viraram município nos anos 1990 com áre
 
 Duas cidades de coeficiente 0,6 viram uma de 0,6. Como a cota de cada Estado é fixa, o que elas deixam de receber vai para as outras do mesmo Estado. Na fusão até 5 mil, são R$ 10,8 bilhões, repartidos entre 3.384 cidades. **Em 780 de 828 fusões, a perda de FPM supera a economia do cenário com serviços sem mudança.** Quem recebe também gasta: não há por que esperar queda no gasto municipal do país. Para os moradores dessas cidades, a fusão pela lei atual seria um mau negócio, salvo se a lei preservasse a soma das cotas.
 
-**Distância.** 14% dos moradores absorvidos ficariam a mais de 30 km da nova sede, em linha reta. O custo desse deslocamento não está na conta.
+**Distância.** 14% dos moradores absorvidos ficariam a mais de 30 km da nova sede, em linha reta. Pela rede de transporte público do IBGE de 2016, a mediana é de 50 minutos, sem contar esperas, e 39% dos moradores ficam a mais de 1 hora; 114 das 1.067 cidades não têm caminho registrado. O custo desse deslocamento não está na conta.
+
+**Salários.** Igualar a remuneração por hora dos permanentes ao valor da sede, sem reduzir ninguém, custaria R$ 1,1 bilhão por ano; ao maior valor do grupo, R$ 3,6 bilhões. Contando só ocupações com três ou mais pessoas em cada cidade, R$ 0,6 e R$ 1,8 bilhão. São contas condicionais, em reais de 2024, para 87% da população envolvida, fora da economia simulada. Mostram que a padronização pode consumir boa parte dela ou superá-la. Detalhes em `docs/auditoria/novos_dados/relatorio.md`.
 
 # 7. Compensar os polos regionais
 
@@ -383,7 +385,7 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 - **Vizinhança** pela malha simplificada do IBGE, e distância em linha reta entre os centros dos territórios, não entre as sedes.
 - **Compensação aos polos:** só internações do SUS de 2024. Ambulatório e escolas não entram; pares de cidades entre Estados (1,3%) são estimados.
 - **Infraestrutura pública** segue sem definição e não entrou.
-- **O que melhoraria os resultados:** vínculos de servidores por área e idade (Rais, não coletada nesta fase) no lugar da suposição de saídas; e contas de cidades que de fato se fundiram, que não existem no Brasil recente.
+- **O que melhoraria os resultados:** a regra salarial que valeria depois da fusão e dados melhores de servidores temporários, que a Rais registra pela metade; e contas de cidades que de fato se fundiram, que não existem no Brasil recente.
 
 # 12. O que falta dos entregáveis do projeto
 

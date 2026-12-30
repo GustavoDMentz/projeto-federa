@@ -101,4 +101,7 @@ Taxa de Congestionamento → Índice de Atendimento à Demanda. As colunas `ips2
 | PIB e administração pública, 2009 a 2021 | IBGE/SIDRA 5938 | `raw/ibge/fase6/pib_<ano>.json` | 5.565 a 5.570 | ok |
 | Óbitos infantis, nascidos vivos, pré-natal | Ministério da Saúde, SIM e Sinasc, TabNet | `raw/datasus/sim_sinasc_2009_2024.parquet` | 5.570, 2009 a 2024 | ok |
 | Contas municipais (DCA), 2014 a 2018 | Tesouro Nacional, API SICONFI, anexos I-C, I-D e I-E | `raw/siconfi/dca/<ano>_<anexo>.jsonl.gz` | 5.201 a 5.557 municípios por ano com contas | ok; 83.565 consultas, 0 falhas |
-| Ideb por município | Inep | nenhum | nenhuma | domínio não liberado |
+| Ideb por município, 2005 a 2025 | Inep, planilhas de 2025 | `processed/novos_dados/ideb_longo.parquet` | 5.570 | ok |
+| Vínculos de servidores municipais, 2024 | Ministério do Trabalho, Rais, vínculos públicos | fora do repositório | 5.565 | só permanentes; ver `docs/auditoria/novos_dados/relatorio.md` |
+| Servidores por tipo de vínculo, 2024 | IBGE, Munic 2024 | fora do repositório | 5.545 | ok, usado para conferir a Rais |
+| Tempo e tarifa entre cidades, 2016 | IBGE, Ligações Rodoviárias e Hidroviárias | fora do repositório | 5.386 | ok, só transporte público |

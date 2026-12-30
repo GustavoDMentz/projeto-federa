@@ -1,0 +1,4 @@
+63c8723359603e4db0166ce38919d87406e76e3a7d9410d56cb9b37f9169a8a7  docs/especificacoes_antes_dos_resultados.md
+2026-12-30T12:25:16-03:00
+46ce5b226f75e4387af74655e838291eea1fcfdc9ca738c803b1cf826ed6a890  docs/especificacoes_adendo_1.md
+2026-12-30T13:02:55-03:00
