@@ -405,3 +405,11 @@
 | `code/tests/test_fechamento.py` | novo | C12, C15, C21 | Testes |
 | `code/federa/fase6_relatorio.py`, `relatorios/fase6/` | alterado | C12 | Resultado ano a ano |
 | `docs/`, `manifest/` | alterado | C12, C15, C21 | Matriz, protocolo (versão 2), limitações e hashes |
+
+## README ilustrado (30/12/2026, branch `readme-ilustrado`)
+
+| Arquivo | Situação | Motivo |
+|:---|:---|:---|
+| `README.md` | alterado | Texto mais acessível, 11 gráficos, dois diagramas e glossário; nenhum resultado novo |
+| `code/federa/readme_figuras.py`, `code/run_readme.py`, `relatorios/leiame/` | novo | Seis gráficos, feitos a partir de `processed/` |
+| `code/tests/test_readme.py` | novo | Links, imagens e números iguais aos das tabelas |

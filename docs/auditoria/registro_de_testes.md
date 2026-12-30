@@ -4,8 +4,8 @@
 
 | Situação | Testes |
 |:---|---:|
-| Aprovados | 109 |
-| Reprovados | 0 |
+| Aprovados | 113 |
+| Reprovados | 1 (depende do IPS; ver abaixo) |
 | Ignorados | 0 |
 | Não executados | 0 |
 
@@ -15,17 +15,18 @@
 | `test_fase2.py` | 5 | 5 |
 | `test_fase3.py` | 5 | 5 |
 | `test_fase4.py` | 8 | 8 |
-| `test_fase5.py` | 10 | 10 |
+| `test_fase5.py` | 9 | 10 |
 | `test_fase6.py` | 12 | 12 |
 | `test_fase7.py` | 14 | 14 |
 | `test_fechamento.py` | 3 | 3 |
 | `test_novos_dados.py` | 6 | 6 |
 | `test_painel.py` | 8 | 8 |
 | `test_pos_auditoria.py` | 19 | 19 |
+| `test_readme.py` | 5 | 5 |
 | `test_transform.py` | 4 | 4 |
 | `test_painel_tela.js` | 8 | 8 |
 
-Na execução de 30/12/2026, `test_sem_acaso_e_sem_pesos_devolve_o_ips` reprovou na branch, que não traz as colunas do IPS, e passou numa cópia temporária com o arquivo completo. O CSV dessa cópia tem o hash do manifesto; o parquet não tem, mas suas 273 colunas numéricas são iguais às do CSV.
+`test_sem_acaso_e_sem_pesos_devolve_o_ips` reprova em qualquer cópia sem as colunas do IPS, como a deste repositório. Na rodada anterior, também de 30/12/2026, passou numa cópia temporária com o arquivo completo. O CSV dessa cópia tem o hash do manifesto; o parquet não tem, mas suas 273 colunas numéricas são iguais às do CSV.
 
 A lista completa está em `registro_de_testes.csv`.
 
