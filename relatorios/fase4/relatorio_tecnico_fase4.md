@@ -37,7 +37,23 @@ Cada fonte tem o seu ano. Eles não foram misturados numa mesma matriz.
 
 **Internações.** O TabNet só entrega tabelas somadas, então nenhum registro de paciente foi baixado. Ele não oferece a tabela pronta de cidade de residência por cidade do hospital. Ela foi montada em duas etapas: primeiro se descobriu a cidade de cada hospital, depois se pediu, para cada cidade com hospital, a residência dos pacientes. Foram 14,04 milhões de internações, em 3.134 cidades com internação pelo SUS. O total e o número de cada cidade do hospital são iguais aos publicados.
 
-**Entre Estados.** 1,3% das internações foram em outro Estado. O TabNet informa quantas saíram de cada cidade e quantas chegaram a cada cidade, mas não o par. O par foi **estimado** pela proximidade e pelas citações da REGIC, respeitando os dois totais. A matriz publicada não traz esse par: mostra só o total de saídas.
+**Entre Estados.** 1,3% das internações foram em outro Estado. O TabNet informa quantas saíram de cada cidade e quantas chegaram a cada cidade, mas não o par. O par foi **estimado** pela proximidade e pelas citações da REGIC, em separado para média e alta complexidade. **Correção depois da auditoria (C06):** a versão anterior dizia respeitar os dois totais, mas perdia 5.395 internações no destino e errava a complexidade. Agora os totais fecham em todas as cidades (`sih_margens`). A matriz publicada não traz esse par: mostra só o total de saídas.
+
+**Fechar os totais não prova que os pares estejam certos.** Os arquivos reduzidos do SIH trazem o par real, e foram somados só para esta conferência:
+
+| Matriz | No par certo (%) | Alta complexidade no par certo (%) | Principal destino certo (%) | Entre Estados certo (%) | Erro no saldo bruto (R$ mi) | Saldo com sinal errado (cidades) |
+|:---|---:|---:|---:|---:|---:|---:|
+| Versão auditada | 61 | 30 | 39 | 85 | 1.710 | 29 |
+| Corrigida (principal) | 63 | 50 | 41 | 87 | 1.082 | 20 |
+| REGIC pesa 10 vezes mais | 63 | 50 | 42 | 87 | 1.110 | 20 |
+| Só distância | 63 | 53 | 40 | 87 | 1.004 | 23 |
+| Distância mais curta (30 km) | 63 | 50 | 39 | 89 | 1.081 | 22 |
+| Distância mais longa (150 km) | 61 | 48 | 41 | 87 | 1.058 | 23 |
+
+- **A estimativa acerta o tamanho e erra o endereço.** Só 63% das internações entre Estados caem no par certo, e em 59% das cidades com dez ou mais saídas o principal destino estimado é outro. Entre Estados, sem olhar a cidade, o acerto é de 87%.
+- **O que não muda:** os 412 polos são os mesmos com os pares reais, e a diferença de gasto das cidades de até 5 mil fica em 88,6% (com a matriz estimada, 88,7%).
+- **O que muda:** o saldo financeiro de cada cidade. Entre a versão auditada e a corrigida, 21 cidades trocam de sinal na conta bruta e 21 na líquida; em 118 a mudança passa de 1% do gasto ou inverte um dos sinais. A lista, com o valor pelos pares reais, está em `sih_mudancas_municipios`. Não use o saldo de uma cidade sem olhar essa tabela.
+- **Os totais conferem.** Em alta complexidade, todas as cidades batem com o microdado. Em média, o microdado tem 133.536 registros a mais, que são continuações de internações longas (AIH tipo 5) e que o TabNet não conta. Isso foi verificado em três Estados, com igualdade exata.
 
 **Privacidade.** Na matriz de internações, fluxos com menos de 5 casos aparecem somados por cidade de origem. Os microdados de 2010 foram somados por município e não foram guardados. A matriz publicada só mostra fluxos com 5 ou mais registros na amostra; os menores aparecem somados por cidade de origem.
 
@@ -58,7 +74,7 @@ Cada fonte tem o seu ano. Eles não foram misturados numa mesma matriz.
 | 50 a 100 mil | 338 | 329 | 35 | 83 | 67 | 26 | 114 |
 | 100 a 500 mil | 278 | 273 | 29 | 50 | 44 | 17 | 158 |
 | mais de 500 mil | 41 | 41 | 8 | 12 | 22 | 0 | 30 |
-| Brasil | 5.570 | 3.134 | 36 | 57 | 45 | 2.847 | 412 |
+| Brasil | 5.570 | 3.134 | 36 | 57 | 46 | 2.847 | 412 |
 
 Dependente: 80% ou mais das internações dos moradores em outra cidade. Polo: pelo menos 2 mil internações de gente de fora no ano, que somem 25% ou mais do total da cidade. Distância mediana em linha reta.
 
@@ -68,10 +84,10 @@ Dependente: 80% ou mais das internações dos moradores em outra cidade. Polo: p
 |:--------------------------|-----------:|-----------:|-----------:|-----------:|
 | Recife/PE | 226 | 67 | 184 | 93 |
 | Belo Horizonte/MG | 134 | 46 | 663 | 52 |
-| Salvador/BA | 99 | 39 | 413 | 100 |
-| Goiânia/GO | 90 | 56 | 245 | 144 |
-| Porto Alegre/RS | 76 | 42 | 326 | 35 |
-| Fortaleza/CE | 74 | 34 | 181 | 53 |
+| Salvador/BA | 99 | 39 | 413 | 99 |
+| Goiânia/GO | 90 | 56 | 245 | 143 |
+| Porto Alegre/RS | 76 | 42 | 326 | 36 |
+| Fortaleza/CE | 74 | 34 | 181 | 52 |
 | Belém/PA | 65 | 45 | 136 | 55 |
 | São Luís/MA | 65 | 49 | 214 | 68 |
 | Campo Largo/PR | 62 | 86 | 252 | 22 |
@@ -147,8 +163,8 @@ No país, 254 prestam, 3.569 dependem e 1.747 têm situação mista. Na primeira
 
 | Cenário | Despesa inteira (R$ bi por ano) | Só recurso próprio (R$ bi por ano) |
 |:------------------------------------------|------------:|------------:|
-| Hospitais, conta principal | 32,5 | 14,4 |
-| Hospitais, toda internação com o mesmo peso | 29,0 | 12,8 |
+| Hospitais, conta principal | 32,6 | 14,5 |
+| Hospitais, toda internação com o mesmo peso | 29,1 | 12,9 |
 | Hospitais, com a proporção de todos os hospitais da cidade | 38,0 | 17,6 |
 | Hospitais, sem os fluxos entre Estados | 30,9 | 13,5 |
 | Escolas de ensino básico | 8,2 | |
@@ -172,7 +188,7 @@ O resultado depende de quem é chamado de polo. Com os 212 polos da pesquisa do 
 
 **Muda pouco, e para cima.** Com as internações reais, a diferença fica entre 87% e 89%, conforme o cenário. A da Fase III é de 85% (IC de 80 a 90). A primeira versão, com a suposição, dava de 84% a 91%.
 
-**Por que não cai.** As cidades de até 5 mil habitantes usam mais serviço fora do que prestam. O ajuste soma cerca de R$ 395 por morador ao custo delas, na mediana. Mas as cidades de 20 a 50 mil também internam 48% dos seus moradores fora, e a comparação quase não se altera.
+**Por que não cai.** As cidades de até 5 mil habitantes usam mais serviço fora do que prestam. O ajuste soma cerca de R$ 399 por morador ao custo delas, na mediana. Mas as cidades de 20 a 50 mil também internam 48% dos seus moradores fora, e a comparação quase não se altera.
 
 **O tamanho do ajuste também não permitiria outra conclusão.** A cidade mediana de até 5 mil habitantes gasta R$ 8.761 por morador, contra R$ 4.593 na de 20 a 50 mil. Toda a despesa hospitalar municipal do país é de R$ 593 por habitante.
 
@@ -182,7 +198,7 @@ O resultado depende de quem é chamado de polo. Com os 212 polos da pesquisa do 
 
 | Hipótese | Situação |
 |:---------------------------------------------------|:-------------------------------------------|
-| O gasto maior das pequenas vem de atenderem gente de fora | **Rejeitada.** Elas quase não atendem |
+| O gasto maior das pequenas vem de atenderem gente de fora | **Sem apoio.** Elas quase não atendem |
 | Descontar o uso regional reduz a diferença de custo por porte | **Rejeitada** na despesa municipal: 87% a 89% |
 | Os polos gastam mais com hospitais | **Incerta**: sim com os polos da pesquisa do IBGE, sem diferença clara com os das internações reais |
 | Os polos pagam pelos vizinhos com dinheiro próprio | **Não confirmada** na média; a comparação tem limites (seção 5) |
@@ -193,10 +209,10 @@ O resultado depende de quem é chamado de polo. Com os 212 polos da pesquisa do 
 
 # 8. Limitações e o que ficou de fora
 
-- **Acesso ao DATASUS.** tabnet.datasus.gov.br abriu em 28/12/2026, depois de liberado. dadosabertos.saude.gov.br e apidadosabertos.saude.gov.br derrubaram a conexão em todas as tentativas, e ftp.datasus.gov.br não funciona neste ambiente. Por isso foram usadas tabelas somadas, e não os registros individuais.
+- **Acesso ao DATASUS.** tabnet.datasus.gov.br abriu em 28/12/2026, depois de liberado. dadosabertos.saude.gov.br e apidadosabertos.saude.gov.br derrubaram a conexão em todas as tentativas, e ftp.datasus.gov.br não funcionava naquele momento. Por isso foram usadas tabelas somadas. Na revisão de 29/12/2026 o FTP abriu, e os registros serviram só para validar a matriz entre Estados.
 - **Um ano só.** As internações são de 2024 e foram usadas com despesas de 2019 a 2025.
 - **Só o SUS.** Internações particulares e por plano de saúde não aparecem.
-- **O par de cidades entre Estados é estimado.** Tirar esses fluxos da conta quase não muda a diferença de custo por porte (88,6% em vez de 88,7%).
+- **O par de cidades entre Estados é estimado, e o principal destino erra em mais da metade das cidades com dez ou mais saídas** (seção 1). Tirar esses fluxos da conta quase não muda a diferença de custo por porte (88,6% em vez de 88,7%).
 - **APAC sem o par.** Dá para saber quanto cada cidade usa e quanto atende em alta complexidade sem internação, não de onde para onde.
 - **O mesmo percentual de gente de fora vale para toda a despesa hospitalar da cidade**, inclusive ambulatórios e pronto atendimento. Onde a prefeitura não gere contrato de internação, usou-se o percentual de todos os hospitais da cidade.
 - **Residência é a que o hospital informou.** Quem dá o endereço de um parente na cidade do hospital conta como morador de lá.

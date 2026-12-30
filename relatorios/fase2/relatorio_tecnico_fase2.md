@@ -13,7 +13,7 @@ Três achados pedem cuidado antes de qualquer conclusão:
 
 - **A pobreza não está concentrada nas menores.** Em até 5 mil habitantes, 26% dos moradores do município mediano vivem com até meio salário mínimo por pessoa. Entre 17 e 30,6 mil, são 49%.
 - **Dividir o FPM só pela população também não ajuda os mais pobres.** O valor por habitante no quinto mais pobre da população cairia de R$ 1.464 para R$ 928, e 1.596 municípios perderiam mais de 20% da receita corrente.
-- **O Censo 2022 tem um acúmulo de municípios logo acima dos limites do FPM.** Há 546 municípios até 2% acima e 189 até 2% abaixo. Isso compromete o desenho de regressão descontínua previsto para a Fase VI quando ele usar essa população.
+- **O Censo 2022 tem um acúmulo de municípios logo acima dos limites do FPM.** Há 537 municípios até 2% acima e 182 até 2% abaixo. Isso compromete o desenho de regressão descontínua previsto para a Fase VI quando ele usar essa população.
 
 Tudo neste relatório é descritivo. Nenhum resultado é estimativa causal, e nada aqui mede a qualidade da gestão.
 
@@ -86,7 +86,7 @@ R$ de 2025, média de 2019 a 2025 sem 2023 (não há população oficial).
 
 ![FPM de um município com coeficiente 0,6, por Estado](figuras/f8_cota_por_estado.png)
 
-**Acúmulo no Censo 2022.** Somando os 17 limites, há 546 municípios até 2% acima e 189 até 2% abaixo. Na estimativa de 2021 eram 298 e 232. Em limites falsos, deslocados 5% e 10%, os dois lados do Censo ficam parecidos (razão entre 0,87 e 1,07). O padrão é forte, mas os dados não dizem a causa: pode vir de contestações, de esforço local maior para completar a coleta onde faltava pouco ou de outro mecanismo. Não autoriza acusar nenhum município.
+**Acúmulo no Censo 2022.** Somando os 15 primeiros limites, há 537 municípios até 2% acima e 182 até 2% abaixo. Na estimativa de 2021 eram 290 e 221. Em limites falsos, deslocados 5% e 10%, os dois lados do Censo ficam parecidos (razão entre 0,85 e 1,08). O padrão é forte, mas os dados não dizem a causa: pode vir de contestações, de esforço local maior para completar a coleta onde faltava pouco ou de outro mecanismo. Não autoriza acusar nenhum município.
 
 ![Municípios por distância ao limite de faixa](figuras/f9_concentracao_nos_limites.png)
 
@@ -107,7 +107,7 @@ R$ de 2025, média de 2019 a 2025 sem 2023 (não há população oficial).
 
 As duas últimas colunas são a proporção de municípios. As demais são do município mediano, com receitas brutas de 2019 a 2025.
 
-- No município mediano do país, 88% da receita corrente vem de transferências, e em 72% dos municípios a receita própria fica abaixo de 10%.
+- No município mediano do país, 88% da receita corrente vem de transferências correntes de todas as origens (73% diretamente da União e do Estado; o resto é quase todo Fundeb), e em 72% dos municípios a receita própria fica abaixo de 10%.
 - A dependência do FPM é um traço das pequenas. A dependência de transferências em geral vai muito além delas: acima de 500 mil habitantes ainda é de 58%.
 
 ## 2.5 Concentração por faixa

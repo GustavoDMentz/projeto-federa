@@ -21,9 +21,9 @@ lang: pt-BR
 | Cidade | IPS original | Intervalo | Pelo dinheiro (3) | Pelo uso regional (5) | Com condições sociais (3b) |
 |:--------------------|----------:|:------------------|----------:|----------:|----------:|
 | Curitiba/PR | 6º | 2º a 108º | 3º | 2º | 860º |
-| Presidente Lucena/RS | 13º | 3º a 219º | 50º | 47º | 325º |
+| Presidente Lucena/RS | 13º | 3º a 219º | 50º | 46º | 325º |
 | Alto Alegre/RS | 16º | 7º a 765º | 91º | 95º | 32º |
-| Porto Alegre/RS | 352º | 66º a 1.328º | 301º | 233º | 3.510º |
+| Porto Alegre/RS | 352º | 66º a 1.328º | 301º | 232º | 3.510º |
 
 **Porto Alegre não está entre as 20 primeiras.** É a 352ª do país.
 
@@ -152,7 +152,7 @@ A curva compara cada cidade com o IPS típico de quem tem a mesma capacidade. A 
 | SFA: custo | 0,11 | 25 | 1 | 1.487 |
 | SFA com IPS sem sobreposição | 0,42 | 37 | 2 | 1.138 |
 | SFA sem ambiente | 0,70 | 52 | 2 | 756 |
-| DEA e SFA sem o gasto de saúde com gente de fora | 1,00 | 97 | 18 | 28 |
+| DEA e SFA sem o gasto de saúde com gente de fora | 1,00 | 97 | 18 | 27 |
 
 ## 2.6 Uso regional de serviços
 
@@ -160,15 +160,15 @@ A curva compara cada cidade com o IPS típico de quem tem a mesma capacidade. A 
 
 | Variante | Correlação | Seguem no quinto superior (%) | Das 20 primeiras, quantas ficam | Troca típica de posições |
 |:--------------------------|-----------:|-----------:|-----------:|-----------:|
-| comparado ao ranking 3 | 1,00 | 97 | 19 | 30 |
+| comparado ao ranking 3 | 1,00 | 97 | 19 | 31 |
 | comparado ao IPS original | 0,98 | 87 | 13 | 204 |
 | conta completa: também soma o que os moradores usam fora | 1,00 | 99 | 20 | 18 |
 | só recurso próprio do polo (desconta repasses do SUS) | 1,00 | 99 | 19 | 16 |
 | conta completa com escolas e serviços urbanos | 1,00 | 99 | 20 | 18 |
-| comparado só com cidades de uso regional parecido (internações fora e de fora) | 0,97 | 87 | 8 | 112 |
-| + condições sociais, como na variante do ranking 3 | 0,52 | 39 | 2 | 1.020 |
+| comparado só com cidades de uso regional parecido (internações fora e de fora) | 0,97 | 87 | 8 | 113 |
+| + condições sociais, como na variante do ranking 3 | 0,52 | 39 | 2 | 1.021 |
 
-**O ajuste é pequeno.** Ele muda a posição de uma cidade típica em 30 lugares; nas 253 que prestam serviços à região, em 49, e 36% delas sobem, que são as que atendem gente de fora em hospital pago pela prefeitura. Cobrar também de quem usa fora, ou incluir escolas e serviços urbanos, dá quase a mesma ordem. As razões: hospitais estaduais não passam pela prefeitura, e o IPS responde pouco ao dinheiro.
+**O ajuste é pequeno.** Ele muda a posição de uma cidade típica em 31 lugares; nas 253 que prestam serviços à região, em 50, e 36% delas sobem, que são as que atendem gente de fora em hospital pago pela prefeitura. Cobrar também de quem usa fora, ou incluir escolas e serviços urbanos, dá quase a mesma ordem. As razões: hospitais estaduais não passam pela prefeitura, e o IPS responde pouco ao dinheiro.
 
 # 3. As 20 primeiras do IPS original
 
@@ -214,15 +214,15 @@ A curva compara cada cidade com o IPS típico de quem tem a mesma capacidade. A 
 | Luzerna/SC | 16º | 1º a 139º | 14º | 1º a 127º |
 | Itupeva/SP | 21º | 6º a 120º | 21º | 6º a 120º |
 | Rafard/SP | 11º | 2º a 111º | 11º | 2º a 103º |
-| Presidente Lucena/RS | 50º | 9º a 474º | 47º | 9º a 482º |
+| Presidente Lucena/RS | 50º | 9º a 474º | 46º | 9º a 482º |
 | Adamantina/SP | 8º | 2º a 34º | 5º | 1º a 25º |
-| Maringá/PR | 9º | 1º a 64º | 7º | 1º a 53º |
-| Alto Alegre/RS | 91º | 41º a 1.491º | 95º | 42º a 1.495º |
+| Maringá/PR | 9º | 1º a 64º | 7º | 1º a 54º |
+| Alto Alegre/RS | 91º | 41º a 1.491º | 95º | 42º a 1.496º |
 | Ribeirão Preto/SP | 4º | 1º a 42º | 8º | 2º a 44º |
 | Brasília/DF | s/d | s/d | s/d | s/d |
 | Barra Bonita/SP | 7º | 2º a 68º | 9º | 2º a 67º |
 | Araraquara/SP | 10º | 2º a 68º | 10º | 2º a 65º |
-| Porto Alegre/RS | 301º | 60º a 1.165º | 233º | 48º a 1.037º |
+| Porto Alegre/RS | 301º | 60º a 1.165º | 232º | 48º a 1.036º |
 
 | Cidade | Capacidade fiscal | Com condições sociais (3b) | Intervalo de 95% |
 |:--------------------------|-----------:|-----------:|-----------:|
@@ -258,7 +258,7 @@ A curva compara cada cidade com o IPS típico de quem tem a mesma capacidade. A 
 | Curitiba/PR | 54º a 295º | 133º a 4.731º |
 | Nova Lima/MG | 2.622º a 3.153º | 1.135º a 5.406º |
 | Cornélio Procópio/PR | 90º a 308º | 213º a 5.302º |
-| Gabriel Monteiro/SP | 27º a 442º | 101º a 4.528º |
+| Gabriel Monteiro/SP | 27º a 442º | 101º a 4.527º |
 | Luzerna/SC | 37º a 1.083º | 118º a 4.783º |
 | Itupeva/SP | 894º a 1.841º | 167º a 4.655º |
 | Rafard/SP | 105º a 416º | 69º a 4.725º |
@@ -270,7 +270,7 @@ A curva compara cada cidade com o IPS típico de quem tem a mesma capacidade. A 
 | Brasília/DF | s/d | s/d |
 | Barra Bonita/SP | 81º a 272º | 763º a 5.283º |
 | Araraquara/SP | 188º a 392º | 135º a 4.990º |
-| Porto Alegre/RS | 51º a 423º | 147º a 5.181º |
+| Porto Alegre/RS | 51º a 423º | 146º a 5.181º |
 
 ![Top 20 por critério](figuras/f2_top20_por_criterio.png)
 
@@ -280,7 +280,7 @@ A curva compara cada cidade com o IPS típico de quem tem a mesma capacidade. A 
 
 **Curitiba/PR.** É a posição mais resistente das quatro ao dinheiro e ao uso regional: 3º e 2º. Com receita por habitante perto da mediana do país, tem um dos IPS mais altos. Mas as suas condições sociais são muito melhores que a média; diante delas, fica em 860º (de 349º a 1.946º). Sem os indicadores sobrepostos, cai para 210º. Contra as 15 mais parecidas, faz +3,2 pontos (IC de 2,0 a 4,5).
 
-**Porto Alegre/RS.** É a 352ª no IPS e a 23ª entre as 41 de mais de 500 mil habitantes. A capacidade fiscal é quase igual à de Curitiba (R$ 5.357 e R$ 5.294 por habitante), mas 4,4 pontos a menos de IPS. Curitiba ficou acima em praticamente todas as simulações. As maiores distâncias para Curitiba estão em qualidade do meio ambiente (15,2 pontos), segurança pessoal (14,7 pontos), acesso ao conhecimento básico (12,4 pontos), moradia (9,9 pontos). O ajuste regional a ajuda um pouco, de 301º para 233º, porque 42% das internações na cidade são de gente de fora. Diante das suas condições sociais, fica em 3.510º, e contra as mais parecidas a diferença não é clara (-1,1 ponto, IC de -3,0 a 1,1).
+**Porto Alegre/RS.** É a 352ª no IPS e a 23ª entre as 41 de mais de 500 mil habitantes. A capacidade fiscal é quase igual à de Curitiba (R$ 5.357 e R$ 5.294 por habitante), mas 4,4 pontos a menos de IPS. Curitiba ficou acima em praticamente todas as simulações. As maiores distâncias para Curitiba estão em qualidade do meio ambiente (15,2 pontos), segurança pessoal (14,7 pontos), acesso ao conhecimento básico (12,4 pontos), moradia (9,9 pontos). O ajuste regional a ajuda um pouco, de 301º para 232º, porque 42% das internações na cidade são de gente de fora. Diante das suas condições sociais, fica em 3.510º, e contra as mais parecidas a diferença não é clara (-1,1 ponto, IC de -3,0 a 1,1).
 
 **Presidente Lucena/RS.** Tem 3.077 habitantes. É a primeira do país sem os indicadores sobrepostos, então a nota não depende deles. O ponto fraco é o tamanho: só o acaso a levaria de 3º a 127º. Com capacidade fiscal alta (558º), desce para 50º no ajuste.
 
@@ -372,7 +372,7 @@ Entre parênteses, quantos pontos de IPS cada indicador soma ou tira em relaçã
 **Presidente Lucena/RS** (3.077 habitantes; 13º no país, 1º no Estado)
 
 - **A nota:** sobe com densidade de internet banda larga fixa (+1,2), mortalidade entre 15 e 50 anos (+0,9), violência notificada contra negros (+0,8). Perde com paridade de negros na câmara municipal (-0,5), supressão da vegetação primária e secundária (-0,3).
-- **Dinheiro:** R$ 9.383 por habitante (558º). Descontado isso, fica em 50º; com o uso regional, em 47º.
+- **Dinheiro:** R$ 9.383 por habitante (558º). Descontado isso, fica em 50º; com o uso regional, em 46º.
 - **Parecidas:** +5,8 pontos em relação às 15 mais parecidas (IC de 2,1 a 8,2). Gasta R$ 8.702 por habitante; elas, R$ 8.781.
 - **Cuidado:** o acaso dos eventos raros sozinho a levaria de 3º a 127º; diante das suas condições sociais, fica em 325º.
 
@@ -517,7 +517,7 @@ A tabela `cidades_parecidas` traz a lista de cada cidade.
 | O ranking do IPS mostra a ordem real das cidades | **Rejeitada.** Mostra faixas; 36% não têm nem o lado da lista definido |
 | As primeiras do IPS só estão lá porque têm mais dinheiro | **Rejeitada.** 13 de 18 continuam entre as 20 com a capacidade fiscal descontada |
 | As primeiras do IPS estão lá porque vivem condições sociais melhores | **Compatível com os dados, em boa parte.** Só 2 de 18 continuam entre as 20; 18 das 18 seguem no quinto superior pela posição estimada |
-| Descontar o atendimento regional muda a ordem | **Rejeitada** na despesa municipal: correlação de 1,00, e nas cidades que prestam serviços à região a troca típica é de 49 posições |
+| Descontar o atendimento regional muda a ordem | **Rejeitada** na despesa municipal: correlação de 1,00, e nas cidades que prestam serviços à região a troca típica é de 50 posições |
 | Cidades grandes têm desempenho melhor | **Só na nota bruta.** Com condições parecidas, a vantagem some |
 | Cidades pequenas são mal colocadas | **Rejeitada:** 23% das de até 5 mil estão no quinto superior do IPS, mas com posição instável |
 | A definição de capacidade fiscal não importa | **Rejeitada** se as transferências saem; sustentada entre as definições que as incluem |

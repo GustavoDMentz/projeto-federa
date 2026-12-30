@@ -7,15 +7,15 @@ lang: pt-BR
 
 # Resumo
 
-**O dinheiro extra do FPM aumenta a receita e a despesa da prefeitura. A administração cresce junto, no ritmo do resto, e não fica com a maior parte. Os indicadores sociais não mostram melhora mensurável.** Isso vale para cidades de cerca de 8,5 a 61 mil habitantes.
+**O dinheiro extra do FPM aumenta a receita. A despesa também sobe em quase todos os modelos, mas o tamanho depende do modelo e do período. Melhora nos indicadores sociais não foi detectada, o que não prova que não exista.** Isso vale para cidades de cerca de 8,5 a 61 mil habitantes.
 
-Esta é a segunda versão. A primeira usava as contas de 2019 a 2022; esta soma 2014 a 2018, anos em que o salto do FPM nos limites era pago por inteiro. O que mudou está na seção 1.
+Esta é a terceira versão. A primeira usava as contas de 2019 a 2022; a segunda somou 2014 a 2018; esta incorpora uma auditoria independente. **O que a auditoria mudou está na seção 6**, com a família completa de modelos. Os números antigos estão em `docs/auditoria/`.
 
 Para cada 10% a mais de FPM (perto de R$ 104 por habitante ao ano), comparando cada cidade com ela mesma:
 
 - **Receita corrente:** +2,9% (IC 95% de +2,4 a +3,5). As outras duas comparações dão +3,0% e +2,9%. É o resultado mais firme.
-- **Despesa total:** +2,1% (+1,6 a +2,7). Parte aparece no mesmo ano e parte no seguinte.
-- **Administração e Legislativo:** +2,2% (+1,0 a +3,3), o mesmo ritmo da despesa. A fatia deles não muda: +0,04 ponto percentual (−0,17 a +0,25).
+- **Despesa total:** +2,1% (+1,6 a +2,7) no modelo da segunda versão, e +1,4 (+0,8 a +1,9)% quando só se comparam anos do mesmo período. **Nenhum dos dois é o valor definitivo.** Parte aparece no mesmo ano e parte no seguinte.
+- **Administração e Legislativo:** +2,2% (+1,0 a +3,3), perto do ritmo da despesa. Mudança na fatia deles não foi detectada: +0,04 ponto percentual (−0,17 a +0,25).
 - **IPS 2026:** +0,12 ponto (−0,09 a +0,33), na única comparação com precisão para isso. Não se distingue de zero.
 
 **O teste clássico previsto no projeto é viável só em parte.** A comparação de cidades logo abaixo e logo acima dos limites funciona com as estimativas de população de 2013 a 2021. Não funciona com o Censo 2010, o Censo 2022 e a Contagem de 2007, em que há cerca de três cidades logo acima do limite para cada uma logo abaixo.
@@ -49,11 +49,11 @@ IC de 95% entre parênteses. † não se distingue de zero. O salto é o efeito 
 **Ficou mais firme**
 
 - **Receita.** O salto no limite, o teste previsto no projeto, agora também mostra a alta. Trazido para 10% de FPM, dá +2,9%, quase igual às outras duas comparações.
-- **Despesa.** A comparação de cada cidade com ela mesma dava +0,7%, dentro da margem de erro. Agora dá +2,1%, bem acima dela.
+- **Despesa (leitura revista na seção 6).** A comparação de cada cidade com ela mesma dava +0,7%, dentro da margem de erro. Agora dá +2,1%, bem acima dela.
 
 **Mudou de resposta**
 
-- **Gasto com administração e Legislativo.** A primeira versão dizia que ele não subia na comparação de cada cidade com ela mesma. Com nove anos, sobe +2,2%. O sinal vem dos anos novos; de 2019 a 2022, sozinhos, ele continua sem aparecer. A outra conclusão se mantém: a fatia não muda.
+- **Gasto com administração e Legislativo.** A primeira versão dizia que ele não subia na comparação de cada cidade com ela mesma. Com nove anos, sobe +2,2%. O sinal vem dos anos novos; de 2019 a 2022, sozinhos, ele continua sem aparecer. Mudança na fatia continua sem ser detectada.
 
 **Continua fraco ou ficou mais fraco**
 
@@ -62,7 +62,7 @@ IC de 95% entre parênteses. † não se distingue de zero. O salto é o efeito 
 - **O teste do ano anterior,** feito agora pela primeira vez, falhou na forma simples e passou na forma completa (seção 5.5).
 - **O salto no limite** ainda não confirma sozinho a alta da despesa (IC de 0,0 a +5,6).
 
-Na mesma cidade, o conjunto pode dar mais do que cada período, porque também compara a cidade de 2014 a 2018 com ela mesma de 2019 a 2022. É aí que a troca do plano de contas mais poderia pesar.
+Na mesma cidade, o conjunto dá mais do que cada período, porque também compara a cidade de 2014 a 2018 com ela mesma de 2019 a 2022. A seção 6 mede quanto do resultado vem daí.
 
 **Não mudou:** os resultados sociais, que já usavam o FPM de 2014 a 2022, e a falta de resposta para as minicidades.
 
@@ -214,7 +214,7 @@ Foram usadas três comparações. A primeira era a prevista; as outras duas entr
 | Saúde | +0,2 (−3,8 a +4,2) | +1,5 (+0,4 a +2,7) | +0,8 (−0,2 a +1,9) | 0,083 |
 | Educação | +1,0 (−3,2 a +5,1) | +1,7 (+0,2 a +3,1) | +1,4 (+0,7 a +2,2) | 0,19 |
 | Urbanismo, habitação, saneamento e transporte | −2,1 (−13,3 a +9,0) | +4,4 (+1,1 a +7,7) | +4,7 (+2,1 a +7,4) | 0,093 |
-| Pessoal | +2,8 (−0,5 a +6,0) | +1,8 (+0,7 a +3,0) | +1,4 (+0,6 a +2,1) | 0,017 |
+| Pessoal | +2,4 (−0,9 a +5,6) | +1,9 (+0,9 a +3,0) | +1,4 (+0,6 a +2,1) | 0,007 |
 | Investimentos | +3,2 (−7,1 a +13,5) | +4,4 (+1,5 a +7,2) | +6,1 (+2,8 a +9,5) | 0,030 |
 
 Entre parênteses, IC de 95%. Reais de 2025, 2014 a 2022.
@@ -234,7 +234,7 @@ Entre parênteses, IC de 95%. Reais de 2025, 2014 a 2022.
 | Educação | 33,6 | −0,4 (−1,4 a +0,5) | −0,35 (−0,62 a −0,08) |
 | Urbanismo, habitação, saneamento e transporte | 11,5 | +0,1 (−0,6 a +0,9) | +0,21 (−0,02 a +0,44) |
 | Investimentos | 6,6 | −0,1 (−0,7 a +0,4) | +0,11 (−0,05 a +0,26) |
-| Pessoal | 55,7 | 0,0 (−1,1 a +1,1) | −0,30 (−0,64 a +0,04) |
+| Pessoal | 54,0 | 0,0 (−1,0 a +1,0) | −0,23 (−0,53 a +0,07) |
 
 **Não. Ela recebe a sua parte, não a maior parte.** Administração e Legislativo são 17% da despesa dessas cidades. Supondo que o dinheiro extra seja todo gasto, a parcela dele que iria para lá seria, no máximo:
 
@@ -274,7 +274,7 @@ Resultados de 2022 a 2025. "p corrigido" leva em conta que foram feitos 15 teste
 - **O salto no limite não informa quase nada aqui.** Como a vantagem some em um ou dois anos, cruzar o limite rendeu só 2,1% a mais de FPM no acumulado de 2014 a 2022. É pouco para mover um índice social.
 - **Os dentes de serra são mais informativos.** Eles acumulam nove anos. Um efeito de 0,3 ponto no IPS para cada 10% de FPM seria visto. O intervalo vai até +0,33 ponto, contra um desvio padrão de 4,4 entre cidades.
 - **Uma exceção.** Sem os limites 10.188, 30.564 e 50.940, o IPS sobe +0,35 ponto (p = 0,019, sem correção). É uma variação entre várias, e o método do salto não a confirma. Fica como indício a testar, não como resultado.
-- **Ano a ano, com mais dados.** Nos exercícios de 2009, 2010 e 2014 a 2021, mortalidade infantil, pré-natal e PIB por habitante também não mudam. A produção da administração pública no PIB sobe +0,7% (+0,3 a +1,1), coerente com mais gasto público. Parte dessa medida é rateada pelo IBGE, então vale como apoio. Sem 2009 e 2010, as conclusões são as mesmas (+0,9%, +0,4 a +1,4, na produção da administração pública).
+- **Ano a ano, com mais dados.** Nos exercícios de 2009, 2010 e 2014 a 2021, também não se detecta mudança em mortalidade infantil, pré-natal e PIB por habitante. A produção da administração pública no PIB sobe +0,7% (+0,3 a +1,1), coerente com mais gasto público. Parte dessa medida é rateada pelo IBGE, então vale como apoio. Sem 2009 e 2010, as conclusões são as mesmas (+0,9%, +0,4 a +1,4, na produção da administração pública).
 
 **"Não mensurável" não é "não existe".** Efeitos lentos, sobre itens que o IPS não mede ou menores que os citados podem existir. Litschig e Morrison [7], com o mesmo tipo de limite nos anos 1980, acharam cerca de 20% a mais de despesa em quatro anos, 7% a mais de escolaridade e 4 pontos a menos de pobreza. O país, o tamanho do salto e a duração eram outros.
 
@@ -287,7 +287,7 @@ Resultados de 2022 a 2025. "p corrigido" leva em conta que foram feitos 15 teste
 - **Receita, despesa e administração têm o pico nos limites da lei** quando cada cidade é comparada com ela mesma. Deslocar os degraus enfraquece muito a associação, que some a partir de 5%. É o melhor argumento a favor dessa comparação.
 - **Nos dentes de serra, o gasto administrativo tem o pico 1% ao lado,** praticamente no limite. Na primeira versão estava mais longe, e por isso não era tratado como resultado.
 - **O IPS também tem o pico no zero,** mas a altura cabe na margem de erro e há outro pico quase igual perto de -9%.
-- No método do salto, 0 de 24 testes em limites falsos deram p abaixo de 0,05.
+- No método do salto, 0 de 24 testes de resultados em limites falsos deram p abaixo de 0,05. Essa conta deixa de fora o próprio FPM: com ele, são 1 de 28 (FPM no limite falso de −6%, p = 0,011), que não resiste à correção.
 
 ## 5.2 Método do salto
 
@@ -312,7 +312,7 @@ Resultados de 2022 a 2025. "p corrigido" leva em conta que foram feitos 15 teste
 
 Asterisco: p abaixo de 0,05, sem correção. "Sem cidades com proteção" retira cidades por algo que depende da própria história do FPM; serve só de referência.
 
-O FPM salta em todas as versões. A receita sobe em todas, e em 12 de 16 o p fica abaixo de 0,05. **Ela perde força nas janelas mais estreitas e sem as cidades coladas ao limite,** onde sobram poucas. Despesa, administração e fatia quase nunca se distinguem de zero por este método. O IPS, nunca. Tratando a faixa de 1% de cada lado como sorteio, a receita dá p = 0,039, a despesa 0,24 e o IPS 0,73.
+O FPM salta em todas as versões. A receita sobe em todas, e em 12 de 16 o p fica abaixo de 0,05. **Ela perde força nas janelas mais estreitas e sem as cidades coladas ao limite,** onde sobram poucas. Despesa, administração e fatia quase nunca se distinguem de zero por este método. O IPS, nunca. Tratando a faixa de 1% de cada lado como sorteio, a receita dá p = 0,006, a despesa 0,12 e o IPS 0,38 (seção 6.5).
 
 ## 5.3 Dentes de serra
 
@@ -331,7 +331,7 @@ Asterisco: p abaixo de 0,05, sem correção.
 - **O ponto fraco dos dentes de serra é a divisão por porte.** Só com cidades de 8,5 a 17 mil habitantes, a receita sobe +3,5%. De 17 a 61 mil, o efeito some (+0,3%, p = 0,80). Com poucos degraus em cada faixa, a curva da população se confunde com eles. Só a faixa inteira deve ser lida.
 - **Ano a ano,** a receita sobe em todos os nove exercícios, de +2,2% a +3,7%.
 - **Sem 10.188, 30.564 e 50.940,** a receita sobe +2,5% (p = menos de 0,001) e a despesa, +1,9% (p = 0,002).
-- **A fatia da administração fica parada em todas as versões.**
+- **Mudança na fatia da administração não foi detectada em nenhuma versão.**
 - Nas características anteriores, nenhum de 20 testes dá p abaixo de 0,05.
 
 ## 5.4 Mesma cidade ao longo do tempo
@@ -349,7 +349,7 @@ Efeito de 10% a mais de FPM, com IC de 95%.
 - **A receita sobe de 2,6% a 2,9% em todas as versões,** inclusive nas duas faixas de porte. Isso resolve a dúvida que os dentes de serra deixam.
 - **A despesa sobe de 1,9% a 2,3%,** também em todas.
 - **Administração e Legislativo sobem em todas,** mas de 17 a 61 mil habitantes o intervalo toca o zero.
-- **A fatia da administração não muda em nenhuma.**
+- **Mudança na fatia da administração não foi detectada em nenhuma.**
 
 ## 5.5 O dinheiro vem antes do gasto?
 
@@ -370,47 +370,194 @@ Mesma cidade ao longo do tempo, contas de 2014 a 2021. Efeito do degrau, para 10
 - **A receita sobe no próprio ano. A despesa sobe parte no ano e parte no seguinte,** e pessoal, mais no seguinte.
 - **Com cinco anos no modelo,** um dos 12 testes de degraus futuros dá p abaixo de 0,05: a despesa, com o degrau do ano seguinte (p = 0,035). O acaso explica um caso assim, mas fica registrado.
 
-# 6. Quanto confiar
+# 6. O que a auditoria mudou
 
-| Pergunta | Resposta | Firmeza |
+*Tudo nesta seção é exploratório: foi feito depois de ver os resultados. A lista de modelos está completa, com e sem significância.*
+
+## 6.1 A despesa, em todos os modelos
+
+| Especificação | Receita (%) | Despesa (%) | p, despesa | p por Estado, despesa |
+|:---|---:|---:|---:|---:|
+| Versão auditada: 2014 a 2022 | +2,9 (+2,4 a +3,5) | +2,1 (+1,6 a +2,7) | menos de 0,001 | menos de 0,001 |
+| Região intermediária por ano | +2,9 (+2,4 a +3,5) | +2,0 (+1,5 a +2,6) | menos de 0,001 | menos de 0,001 |
+| Reta própria de cada cidade | +2,4 (+1,7 a +3,0) | +1,3 (+0,8 a +1,9) | menos de 0,001 | 0,001 |
+| Efeito fixo por cidade e período (só dentro dos períodos) | +2,3 (+1,8 a +2,9) | +1,4 (+0,8 a +1,9) | menos de 0,001 | menos de 0,001 |
+| Só 2014 a 2018 | +2,2 (+1,6 a +2,9) | +1,6 (+1,0 a +2,2) | menos de 0,001 | menos de 0,001 |
+| Só 2019 a 2022 | +2,6 (+1,8 a +3,4) | +0,8 (−0,2 a +1,8) | 0,12 | 0,14 |
+| 2014 a 2018 com reta própria | +2,5 (+1,8 a +3,2) | +1,7 (+1,0 a +2,5) | menos de 0,001 | 0,001 |
+| Só 2014 a 2017 (plano de contas antigo) | +2,1 (+1,3 a +2,9) | +1,8 (+1,0 a +2,5) | menos de 0,001 | 0,004 |
+| Só 2018 a 2022 (plano de contas novo) | +2,8 (+1,6 a +3,9) | +1,0 (+0,2 a +1,9) | 0,017 | 0,026 |
+| Curva da população com 4 graus | +2,9 (+2,4 a +3,5) | +2,1 (+1,6 a +2,7) | menos de 0,001 | menos de 0,001 |
+| Curva da população com 10 graus | +3,0 (+2,4 a +3,5) | +2,1 (+1,6 a +2,7) | menos de 0,001 | menos de 0,001 |
+| Curva da população com 20 graus | +2,7 (+2,0 a +3,3) | +2,1 (+1,5 a +2,7) | menos de 0,001 | menos de 0,001 |
+| 20 graus e reta própria | +2,0 (+1,4 a +2,7) | +1,1 (+0,6 a +1,7) | menos de 0,001 | 0,001 |
+| Sem o primeiro limite | +2,9 (+2,3 a +3,5) | +2,1 (+1,4 a +2,8) | menos de 0,001 | menos de 0,001 |
+| Só o primeiro limite | +1,9 (+0,5 a +3,3) | +2,1 (+1,1 a +3,2) | menos de 0,001 | 0,002 |
+| Sem cidades protegidas pela LC 165 (diagnóstico: seleção depois do fato) | +2,7 (+2,2 a +3,2) | +1,9 (+1,4 a +2,4) | menos de 0,001 | menos de 0,001 |
+| Coeficiente oficial do TCU | +2,9 (+2,4 a +3,4) | +2,1 (+1,5 a +2,7) | menos de 0,001 | menos de 0,001 |
+| Erro agrupado por região intermediária | +2,9 (+2,4 a +3,5) | +2,1 (+1,5 a +2,7) | menos de 0,001 | menos de 0,001 |
+| Erro agrupado por Estado | +2,9 (+2,1 a +3,7) | +2,1 (+1,1 a +3,1) | menos de 0,001 | menos de 0,001 |
+| Sem 2014 | +3,1 (+2,5 a +3,6) | +2,0 (+1,4 a +2,6) | menos de 0,001 | menos de 0,001 |
+| Sem 2015 | +2,9 (+2,3 a +3,5) | +2,2 (+1,6 a +2,7) | menos de 0,001 | menos de 0,001 |
+| Sem 2016 | +2,9 (+2,3 a +3,5) | +2,0 (+1,4 a +2,6) | menos de 0,001 | menos de 0,001 |
+| Sem 2017 | +3,0 (+2,4 a +3,6) | +2,1 (+1,5 a +2,7) | menos de 0,001 | menos de 0,001 |
+| Sem 2018 | +3,0 (+2,4 a +3,5) | +2,3 (+1,7 a +2,9) | menos de 0,001 | menos de 0,001 |
+| Sem 2019 | +3,0 (+2,4 a +3,5) | +2,2 (+1,6 a +2,8) | menos de 0,001 | menos de 0,001 |
+| Sem 2020 | +2,9 (+2,4 a +3,5) | +2,0 (+1,5 a +2,6) | menos de 0,001 | menos de 0,001 |
+| Sem 2021 | +2,7 (+2,2 a +3,3) | +2,0 (+1,4 a +2,5) | menos de 0,001 | menos de 0,001 |
+| Sem 2022 | +2,9 (+2,3 a +3,5) | +2,3 (+1,7 a +2,9) | menos de 0,001 | menos de 0,001 |
+
+Efeito de 10% a mais de FPM na mesma cidade, com IC de 95% e erro agrupado por município, salvo indicação. "p por Estado" troca sinais entre os 26 Estados e serve para quem desconfia de poucos grupos.
+
+- **A receita é estável.** A despesa vai de 0,8% a 2,3% nesta tabela. **Essa distância é sensibilidade ao modelo.** Não é intervalo de confiança nem limite para o efeito verdadeiro.
+- **Usar o coeficiente oficial do TCU no lugar do deduzido não muda nada:** +2,1 (+1,5 a +2,7)%. De 2014 a 2022, 99,6% a 99,9% dos coeficientes deduzidos coincidem com os oficiais.
+
+## 6.2 Dentro e entre os períodos
+
+| Resultado (%) | Conjunto | Dentro dos períodos | Entre períodos | p da diferença |
+|:---|---:|---:|---:|---:|
+| Receita corrente | +2,9 | +2,3 (EP 0,3) | +3,9 (EP 0,6) | 0,014 |
+| Despesa total | +2,1 | +1,4 (EP 0,3) | +3,3 (EP 0,6) | 0,004 |
+| Administração e Legislativo | +2,2 | +1,6 (EP 0,5) | +3,3 (EP 1,2) | 0,21 |
+| Saúde | +0,8 | +0,9 (EP 0,5) | +0,4 (EP 1,1) | 0,65 |
+| Educação | +1,4 | +0,5 (EP 0,3) | +3,0 (EP 0,9) | 0,012 |
+| Pessoal | +1,4 | +1,1 (EP 0,3) | +1,7 (EP 0,9) | 0,50 |
+| Investimentos | +6,1 | +2,3 (EP 1,6) | +12,5 (EP 3,7) | 0,012 |
+
+- **O conjunto fica acima dos dois períodos** porque a comparação entre as médias de 2014 a 2018 e de 2019 a 2022 dá valores bem maiores.
+- **Três explicações possíveis, que os dados não separam:** resposta lenta ao dinheiro; troca do plano de contas em 2018; e a Lei Complementar 165, que desde 2019 protege quem cai de faixa e muda quem recebe mais.
+- **O que foi investigado.** Somar a despesa por natureza em vez de por função, que não sofreu a mesma troca de nomes, dá +2,2 (+1,6 a +2,7)% no conjunto e +1,4 (+0,9 a +1,9)% dentro dos períodos: a mesma distância. Cortar em anos vizinhos também reduz o efeito (1,7% com corte em 2017, 1,4% em 2018, 1,4% em 2019, 1,6% em 2020). As maiores distâncias aparecem em 2018 e 2019, os anos das duas mudanças, mas uma resposta lenta também as produziria. Só com o plano de contas antigo, ou só com o novo, o efeito é +1,8 (+1,0 a +2,5)% e +1,0 (+0,2 a +1,9)%.
+
+## 6.3 Atrasos e retas próprias
+
+| Resultado (%) | Modelo | No ano | Um ano antes | Dois anos antes | Soma |
+|:---|:---|---:|---:|---:|---:|
+| Receita corrente | nível | +2,9 | 0,0 | +0,1 | +3,1 (+2,4 a +3,8) |
+| Receita corrente | reta própria | +2,4 | −0,1 | +0,2 | +2,5 (+1,6 a +3,4) |
+| Receita corrente | dentro dos períodos | +2,4 | −0,1 | +0,1 | +2,5 (+1,7 a +3,2) |
+| Despesa total | nível | +1,6 | +1,0 | 0,0 | +2,6 (+1,9 a +3,4) |
+| Despesa total | reta própria | +1,1 | +0,8 | −0,1 | +1,8 (+1,0 a +2,7) |
+| Despesa total | dentro dos períodos | +1,1 | +0,9 | −0,1 | +1,9 (+1,1 a +2,6) |
+| Administração e Legislativo | nível | +1,8 | +0,8 | −0,2 | +2,4 (+1,0 a +3,9) |
+| Administração e Legislativo | reta própria | +0,8 | +0,6 | −0,2 | +1,1 (−0,6 a +2,8) |
+| Administração e Legislativo | dentro dos períodos | +1,4 | +0,8 | −0,2 | +2,0 (+0,5 a +3,5) |
+| Pessoal | nível | +0,9 | +0,9 | +0,4 | +2,2 (+1,2 a +3,2) |
+| Pessoal | reta própria | +1,0 | +0,8 | +0,2 | +1,9 (+1,1 a +2,8) |
+| Pessoal | dentro dos períodos | +0,8 | +0,9 | +0,3 | +2,0 (+1,3 a +2,7) |
+| Investimentos | nível | +5,4 | +1,8 | −1,7 | +5,6 (+1,3 a +9,8) |
+| Investimentos | reta própria | +2,2 | +0,4 | −2,4 | +0,2 (−5,1 a +5,5) |
+| Investimentos | dentro dos períodos | +2,0 | +0,6 | −3,0 | −0,4 (−4,9 a +4,1) |
+
+A reta própria de cada cidade pode tirar crescimento que não tem a ver com o FPM, mas também pode tirar efeito verdadeiro que se acumula. Esta conta sem ruído, com as trajetórias reais do FPM, mostra o que cada modelo devolveria:
+
+| Se o dinheiro virasse gasto... | Verdade | Conjunto | Reta própria | Dentro dos períodos |
+|:---|---:|---:|---:|---:|
+| todo no mesmo ano | 1,9 | 1,9 | 1,9 | 1,9 |
+| metade no ano, metade no seguinte | 1,9 | 1,4 | 1,2 | 1,3 |
+| um quarto por ano, em quatro anos | 1,9 | 0,8 | 0,4 | 0,6 |
+
+- Se o efeito fosse todo no mesmo ano, os modelos dariam o mesmo número. Eles não dão. **Um efeito único, imediato e igual em todos os anos não explica os resultados.** O efeito também pode ser diferente em cada período.
+- Com efeito lento, a reta própria e a separação por período dão menos que a verdade. A queda observada é compatível com isso e também com confusão.
+
+## 6.4 As contas do ano anterior
+
+| Resultado do ano anterior | Reta própria | Com o degrau anterior | Associação (%) | p |
+|:---|:---|:---|---:|---:|
+| Receita corrente do ano anterior | não | não | +1,9 (+1,3 a +2,5) | menos de 0,001 |
+| Receita corrente do ano anterior | não | sim | +0,5 (−0,3 a +1,2) | 0,22 |
+| Receita corrente do ano anterior | sim | não | +0,5 (−0,2 a +1,2) | 0,20 |
+| Receita corrente do ano anterior | sim | sim | 0,0 (−0,7 a +0,8) | 0,92 |
+| Despesa total do ano anterior | não | não | +1,4 (+0,8 a +2,0) | menos de 0,001 |
+| Despesa total do ano anterior | não | sim | +0,2 (−0,4 a +0,8) | 0,44 |
+| Despesa total do ano anterior | sim | não | +0,1 (−0,4 a +0,6) | 0,69 |
+| Despesa total do ano anterior | sim | sim | −0,2 (−0,7 a +0,4) | 0,56 |
+
+A associação com o passado some com o degrau anterior no modelo ou com a reta própria. Persistência do degrau e confusão continuam possíveis.
+
+## 6.5 O sorteio na faixa de 1%
+
+| Resultado | Diferença | p, trajetórias (principal) | p, dentro de limite e ano | p, erro agrupado | p, versão auditada |
+|:---|---:|---:|---:|---:|---:|
+| Receita corrente | +0,040 | 0,006 | menos de 0,001 | menos de 0,001 | 0,047 |
+| Despesa total | +0,023 | 0,12 | 0,029 | 0,016 | 0,24 |
+| Administração e Legislativo | +0,040 | 0,047 | 0,027 | 0,036 | 0,33 |
+| Pessoal | +0,024 | 0,15 | 0,025 | 0,018 | 0,23 |
+| Investimentos | +0,044 | 0,24 | 0,25 | 0,20 | 0,46 |
+| IPS 2026 (nota geral) | +0,098 | 0,38 | 0,44 | 0,50 | 0,72 |
+| Serviços municipais (10 indicadores) | −0,120 | 0,57 | 0,62 | 0,62 | 0,81 |
+
+**A versão auditada tinha um erro.** O texto prometia trocas dentro de cada limite e ano; o código embaralhava médias das cidades no país todo. Em simulações sem efeito, esse procedimento deu falso alarme em 0% das vezes, quando o certo seria 5%: ele escondia efeitos. O novo teste principal troca trajetórias inteiras entre cidades com os mesmos limites e anos, como o texto dizia. Foi escolhido por preservar a ligação entre os anos, não pelo valor p. Só 664 de 802 cidades têm com quem trocar. **Para a despesa, os testes discordam, e ela não deve ser dada como confirmada por aqui.**
+
+## 6.6 Não detectar não é provar que não existe
+
+| Resultado | Efeito de 10% de FPM | Efeito que seria visto | Menor margem para dizer 'igual' | Em desvios-padrão |
+|:---|---:|---:|---:|---:|
+| IPS 2026 (nota geral) | +0,12 (−0,09 a +0,33) | 0,30 | 0,30 | 0,07 |
+| Serviços municipais (10 indicadores) | +0,17 (−0,20 a +0,54) | 0,53 | 0,48 | 0,06 |
+| Alfabetização, 2022 (%) | −0,02 (−0,14 a +0,11) | 0,18 | 0,12 | 0,02 |
+| Lixo coletado, 2022 (%) | +0,99 (+0,21 a +1,77) | 1,12 | 1,64 | 0,09 |
+| Mortalidade infantil, 2022 a 2024 (por mil) | −0,32 (−0,84 a +0,19) | 0,74 | 0,76 | 0,13 |
+| Administração e Legislativo | +0,04 (−0,17 a +0,25) | 0,30 | 0,21 | 0,04 |
+
+- **Ausência de evidência:** nenhum ganho social resiste à correção por vários testes.
+- **Evidência de ausência:** só existiria se alguém tivesse fixado antes que diferença é pequena demais para importar. Ninguém fixou. As margens da tabela foram calculadas depois e são descrição, não teste.
+- **Poder:** o desenho enxergaria no IPS um efeito de 0,30 ponto. Lembre que 10% de FPM são só de 2% a 3% da receita.
+
+## 6.7 Quantos testes foram feitos
+
+| Família | Testes | p abaixo de 0,05 | Resistem a Holm |
+|:---|---:|---:|---:|
+| salto (previsto) | 18 | 1 | 1 |
+| dentes de serra (acrescentado) | 18 | 11 | 7 |
+| mesma cidade (acrescentado) | 18 | 14 | 9 |
+| os três juntos | 54 | 26 | 13 |
+| resultados sociais, dentes de serra | 15 | 2 | 0 |
+| limites falsos, com o próprio FPM | 28 | 1 | 0 |
+
+Juntando os três métodos, nenhum resultado do salto, a única comparação prevista, resiste à correção. Os que resistem vêm das comparações acrescentadas.
+
+# 7. Quanto confiar
+
+| Pergunta | Resposta | Classe e firmeza |
 |:------------------------------------------|:------------------------------------------------|:------------------------|
-| O FPM extra aumenta a receita total? | Sim, sem compensação visível | Alta, de 8,5 a 61 mil habitantes |
-| Aumenta a despesa? | Sim, entre o mesmo ano e o seguinte | Boa: duas de três comparações |
-| Aumenta o gasto administrativo? | Sim, no ritmo da despesa | Média: na mesma cidade, o sinal vem de 2014 a 2018 |
-| Vai principalmente para a administração? | Não | Boa |
-| Aumenta o investimento? | Provavelmente, mas o sinal não é estável entre períodos | Baixa a média |
-| Melhora o IPS e os serviços? | Nada mensurável | Média: descarta efeitos grandes, não os pequenos |
-| Vale para as cidades de até 8,5 mil habitantes? | Não dá para saber por este método | Sem identificação |
+| O FPM extra aumenta a receita total? | Sim, sem compensação visível; boa parte é contábil | Causal, sob hipóteses. Alta na direção |
+| Aumenta a despesa? | Provavelmente; o tamanho depende do modelo e do período | Causal provisório. Média |
+| Aumenta o gasto administrativo? | Provavelmente, no ritmo da despesa | Causal provisório. O sinal vem de 2014 a 2018 |
+| Vai principalmente para a administração? | Sem sinal disso | Causal provisório. Média |
+| Aumenta o investimento? | Sinal instável: quase todo vem da emenda entre períodos | Hipótese exploratória. Baixa |
+| Melhora o IPS e os serviços? | Não detectado | Causal provisório. Pouco compatível com efeitos grandes; os pequenos são possíveis |
+| Vale para as cidades de até 8,5 mil habitantes? | Não dá para saber por este método | Não identificado |
 | O Censo 2022 permite o teste? | Não | Boa |
 
-# 7. Hipóteses testadas
+# 8. Hipóteses testadas
 
 | Hipótese | Resultado |
 |:--|:--|
 | Os limites do FPM permitem um teste causal | **Sustentada em parte:** só com as estimativas de 2013 a 2021 |
 | O acúmulo de 2022 é um caso isolado | **Rejeitada:** aparece em 2007 e 2010 |
 | Cidades dos dois lados do limite eram diferentes antes (nas estimativas) | **Rejeitada** |
-| O FPM extra é compensado por menos imposto próprio | **Rejeitada** dentro da precisão dos dados |
-| O FPM extra vai principalmente para administração e Legislativo | **Rejeitada** entre 8,5 e 61 mil habitantes |
-| O FPM extra melhora os indicadores sociais | **Não sustentada:** nenhum efeito mensurável |
+| O FPM extra é compensado por menos imposto próprio | **Sem apoio** dentro da precisão dos dados |
+| O FPM extra vai principalmente para administração e Legislativo | **Sem apoio** entre 8,5 e 61 mil habitantes |
+| O FPM extra melhora os indicadores sociais | **Não detectada.** Isso não prova que o efeito seja zero |
 | O gasto maior das minicidades vem do FPM extra, e não da falta de escala | **Não testável** por este desenho |
 
-# 8. Limitações
+# 9. Limitações
 
 - **O segundo e o terceiro métodos não estavam no plano original.** Foram acrescentados na primeira versão, e a análise da seção 5.5, nesta. Os testes com limites falsos servem para compensar isso.
 - **Dois planos de contas.** As contas de 2014 a 2017 usam outra classificação. A comparação é sempre dentro do mesmo ano, mas uma diferença de lançamento ligada ao porte ainda poderia pesar.
 - **Faltam mais contas em 2014,** e o Legislativo não aparece em cerca de 15% das declarações daquele ano.
+- **Pessoal sem a parte intraorçamentária.** Até a segunda versão, pessoal incluía a contribuição patronal ao regime próprio e a despesa total, não. Agora os dois a excluem.
 - **Efeito local.** Vale para diferenças de FPM criadas pelos degraus. Não diz o que aconteceria se o FPM inteiro das pequenas mudasse.
-- **O coeficiente de cada cidade foi deduzido do valor pago,** porque o site do TCU não está liberado. Cidades com nota judicial na planilha de população ficaram fora.
+- **O coeficiente de cada cidade foi deduzido do valor pago** e conferido com as planilhas oficiais do TCU de 2014 a 2025 (`coeficientes_tcu_resumo`). Cidades com nota judicial na planilha de população ficaram fora.
 - **População do Censo 2010:** foi usada a do resultado do universo, que difere pouco da enviada ao TCU. Só entra nos testes de acúmulo.
 - **Contas declaradas pelas prefeituras.** Linhas ausentes de administração, Legislativo, saúde e educação não viram zero. Em assistência, previdência e urbanismo, ausência em declaração entregue conta como zero.
 - **O IPS mistura anos de 2010 a 2025.** O indicador de expectativa de vida, de 2010, não pode responder ao FPM recente; a versão sem indicadores sobrepostos o retira.
 - **Escolas:** o Ideb por ano daria um teste melhor em educação, mas `download.inep.gov.br` não está liberado neste ambiente.
 - **Infraestrutura pública** segue sem definição e não entrou.
 
-# 9. Próximo passo
+# 10. Próximo passo
 
-- **Fase VII (contrafactuais):** é o passo natural. As simulações podem supor que FPM a mais ou a menos muda a receita na mesma medida, sem compensação, e que a despesa acompanha em até um ano. Não há base aqui para supor ganho social por real transferido, nem para usar estes efeitos em cidades de até 8,5 mil habitantes.
+- **Fase VII (contrafactuais):** é o passo natural. As simulações podem supor que FPM a mais ou a menos muda a receita sem compensação visível. O repasse para a despesa é incerto e deve entrar como faixa. Não há base aqui para supor ganho social por real transferido, nem para usar estes efeitos em cidades de até 8,5 mil habitantes.
 
 # Referências
 
@@ -420,7 +567,7 @@ Mesma cidade ao longo do tempo, contas de 2014 a 2021. Efeito do degrau, para 10
 4. Brasil. [Lei Complementar 165/2019](https://www2.camara.leg.br/legin/fed/leicom/2019/leicomplementar-165-3-janeiro-2019-787590-publicacaooriginal-157210-pl.html). Lei Complementar 198/2023, citada na Fase II.
 5. Brasil. Constituição, arts. 29 e 29-A, na redação da [Emenda Constitucional 25/2000](https://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-25-14-fevereiro-2000-374042-publicacaooriginal-1-pl.html) (os tetos de gasto da Câmara foram alterados depois).
 6. Eggers, A.; Freier, R.; Grembi, V.; Nannicini, T. [Regression discontinuity designs based on population thresholds: pitfalls and solutions](https://econpapers.repec.org/RePEc:wly:amposc:v:62:y:2018:i:1:p:210-229). American Journal of Political Science, 62(1), 2018. (Citado pela referência; texto não consultado.)
-7. Litschig, S.; Morrison, K. [The impact of intergovernmental transfers on education outcomes and poverty reduction](https://ideas.repec.org/a/aea/aejapp/v5y2013i4p206-40.html). American Economic Journal: Applied Economics, 5(4), 2013. (Lido o resumo.)
+7. Litschig, S.; Morrison, K. [The impact of intergovernmental transfers on education outcomes and poverty reduction](https://ideas.repec.org/a/aea/aejapp/v5y2013i4p206-40.html). American Economic Journal: Applied Economics, 5(4), 2013. (Lido o manuscrito de fevereiro de 2013.)
 8. Métodos: Calonico, Cattaneo e Titiunik (regressão local com correção de viés, pacote `rdrobust`); Cattaneo, Jansson e Ma (densidade, pacote `rddensity`). Citados pelos pacotes usados.
 9. Dados: IBGE (populações enviadas ao TCU de 2006 a 2025, Contagem 2007, Censos 2010 e 2022, PIB dos Municípios), Tesouro Nacional (FPM por município e DCA/SICONFI), Ministério da Saúde (SIM e Sinasc, TabNet), Instituto IPS Brasil (IPS 2026).
 

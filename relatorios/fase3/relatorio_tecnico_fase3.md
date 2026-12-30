@@ -9,11 +9,11 @@ lang: pt-BR
 
 **Gastar mais por habitante quase não se associa a resultados sociais melhores, quando se comparam municípios em condições parecidas.** No IPS publicado há uma associação pequena: 10% mais gasto por habitante correspondem a +0,13 ponto. Ela desaparece quando se retiram do índice dois indicadores de emprego formal com ensino superior, que contam também os servidores das prefeituras.
 
-**Municípios pequenos são menos eficientes? Depende da pergunta, e as duas respostas precisam aparecer juntas.**
+**Municípios pequenos são menos eficientes? Estes dados não respondem.** O que eles mostram são duas associações:
 
-- **No custo por habitante, sim.** Com os mesmos resultados, as mesmas condições sociais e o mesmo Estado, os municípios de até 5 mil habitantes gastam 85% a mais por habitante que os de 20 a 50 mil (IC 95% de 80 a 90%). Este é o resultado mais firme do relatório.
-- **No resultado obtido com o mesmo gasto, não.** As pequenas ficam iguais ou um pouco acima: +0,39 ponto em serviços municipais (IC de -0,19 a 0,96) e +1,12 no IPS sem sobreposição (IC de 0,74 a 1,50).
-- **O que não dá para separar aqui** é quanto do custo extra é falta de escala e quanto é despesa que segue o FPM maior por habitante, mostrado na Fase II.
+- **Gasto por habitante maior.** Com os mesmos resultados, as mesmas condições sociais e o mesmo Estado, os municípios de até 5 mil habitantes gastam 85% a mais por habitante que os de 20 a 50 mil (IC 95% de 80 a 90%). É a associação mais firme do relatório. Não mede desperdício, ineficiência nem custo inevitável de ser pequena.
+- **Resultado menor com o mesmo gasto não foi detectado.** As estimativas para as pequenas são: +0,39 ponto em serviços municipais (IC de -0,19 a 0,96) e +1,12 no IPS sem sobreposição (IC de 0,74 a 1,50).
+- **A causa da diferença não é identificável aqui.** Escala, dinheiro disponível e necessidades não medidas andam juntos. A seção 3.1 mostra por que acrescentar receita, FPM ou população ao modelo não separa essas causas.
 
 **Os retornos diminuem, mas só para os serviços municipais.** Até R$ 4.887 por habitante ao ano, cada R$ 1.000 a mais se associa a 0,53 ponto. Acima disso, a associação é próxima de zero.
 
@@ -125,11 +125,52 @@ Com erro espacial (seis vizinhos mais próximos), a dependência que resta é nu
 Diferenças em relação aos municípios de 20 a 50 mil habitantes, com ambiente e Estado iguais. Entre parênteses, IC de 95%.
 
 - **"Mesmo gasto" exige cuidado.** Só 31% das cidades de até 5 mil habitantes gastam dentro do que é usual entre 20 e 50 mil. Olhando apenas a faixa em que os dois grupos se encontram (R$ 6.050 a R$ 7.583; 346 pequenas e 78 médias), as pequenas também não ficam atrás: +1,57 em serviços (IC de 0,49 a 2,64). São, porém, as pequenas que menos gastam contra as médias que mais gastam.
-- **O custo extra está em todas as áreas** nos municípios de até 5 mil habitantes: +168% em administração e Legislativo, +71% em saúde, +52% em educação e +99% nas demais.
+- **O gasto extra está em todas as áreas** nos municípios de até 5 mil habitantes: +168% em administração e Legislativo, +71% em saúde, +52% em educação e +99% nas demais.
 - **Na fronteira de custo, dobrar a população se associa a 13% a menos de gasto por habitante** (elasticidade de -0,21, IC de -0,22 a -0,20). O ganho se concentra até 20 mil habitantes. Acima de 50 mil, as diferenças são de poucos pontos.
 - **Só com o gasto de 2023 a 2025**, o custo extra das menores é de 89%. O resultado não depende da janela.
 - **A vantagem das pequenas no IPS vem, em boa parte, de eventos raros.** Sem homicídios, acidentes, violência notificada, suicídio e mortalidade infantil, ela cai de +0,69 para +0,04 no IPS publicado e de +1,12 para +0,48 no sem sobreposição. Em cidade pequena é comum haver zero casos, a notificação pode ser menor, e o índice transforma essas taxas de forma que favorece o zero.
 - **Acima de 500 mil habitantes** o resultado depende do índice: +0,44 no IPS publicado e -1,67 no sem sobreposição. São só 40 municípios.
+
+## 3.1 Por que os 85% não podem ser divididos em causas
+
+*Análise acrescentada depois da auditoria (correção C13, achados A06 e N3).*
+
+| Modelo | Diferença até 5 mil (%) | IC 95% | Leitura |
+|:---|---:|:---|:---|
+| Principal | 84,8 | 79,9 a 89,7 | Associação ajustada por resultados, condições sociais e Estado |
+| Sem os resultados sociais | 84,7 | 79,9 a 89,7 | Associação |
+| Só Estado | 87,2 | 82,4 a 92,1 | Associação |
+| Gasto sem previdência e encargos | 91,6 | 86,2 a 97,1 | Associação |
+| + log dos tributos próprios por habitante | 92,2 | 87,7 a 96,7 | Controle por dinheiro que não vem do FPM |
+| + log da população | 2,7 | -6,9 a 13,4 | Repete o tamanho: a faixa e a população medem a mesma coisa |
+| + log do FPM por habitante | 11,3 | 2,6 a 20,6 | Repete o tamanho: abaixo de 10.188 habitantes o FPM é um valor fixo dividido pela população |
+| + log da receita corrente por habitante | 2,1 | 1,0 a 3,3 | Repete o gasto: a prefeitura gasta quase tudo o que arrecada |
+
+- **A queda nas três últimas linhas não é parcela explicada.** Elas não dizem que "88% da diferença vem do FPM", que "o custo de escala é de 2%" nem que as pequenas são tão eficientes quanto as outras.
+- **População e FPM por habitante são quase a mesma variável.** Até 10.188 habitantes a cota é fixa no Estado. Nas cidades de até 5 mil, população e Estado explicam 98% da variação do FPM por habitante.
+- **Falta comparação (suporte comum).** Só 0,2% das pequenas recebem tão pouco FPM por habitante quanto 95% das cidades de referência. O número com FPM no modelo é projeção de uma reta para onde não há dados.
+- **Receita e gasto são quase uma identidade.** A prefeitura mediana gasta de 87% a 92% da receita corrente em todas as faixas. Controlar a receita é quase controlar o próprio gasto.
+- **Uma simulação mostra o limite do método.** Foram criados dois mundos opostos com os dados reais de porte e FPM:
+
+| Mundo simulado | Custo extra inevitável de verdade | Sem controle (%) | Com receita (%) | Com FPM (%) |
+|:---|---:|---:|---:|---:|
+| Nenhum custo extra: a prefeitura gasta tudo o que recebe | 0% | 88,2 | 0,1 | 9,3 |
+| Todo o custo extra é inevitável: a receita se ajusta para cobri-lo | 100% | 75,5 | 5,0 | 13,1 |
+
+Os modelos com receita ou FPM dão valores baixos nos dois mundos. Quem só vê o valor baixo não sabe em qual está.
+
+**Quatro histórias compatíveis com os dados.** Em cada uma a seta indica o que causa o quê.
+
+| História | Caminho | O que o controle por receita faria |
+|:---|:---|:---|
+| Escala inevitável | tamanho → custo → gasto → receita ajustada ao gasto | Apagaria um efeito real |
+| O gasto segue o dinheiro | tamanho → FPM por habitante → receita → gasto | Bloquearia o único caminho |
+| As duas | os dois caminhos ao mesmo tempo | Não separaria um do outro |
+| Fator oculto | capacidade de gestão ou necessidade → receita e gasto | Criaria um viés novo |
+
+Separar essas histórias exigiria variação do FPM que não viesse do tamanho, e abaixo de 10.188 habitantes ela não existe.
+
+**A diferença em si é estável.** Com o Censo 2022 como população em todos os anos ela é de 85%; só com 2024 e 2025, de 89%.
 - Um estudo de 1999, com dados de 1991, já apontava economias de escala e custo médio maior nos municípios pequenos do Nordeste e do Sudeste [2].
 
 # 4. Fronteiras de eficiência
@@ -213,8 +254,8 @@ Média da faixa; 100 = fronteira.
 
 | Hipótese | Resultado |
 |:------------------------------|:------------------------------------------------|
-| Municípios pequenos são menos eficientes | **Sustentada no custo por habitante; não sustentada no resultado com o mesmo gasto**, com o DEA de segunda etapa em sentido contrário. A parte do custo que é escala e a que é dinheiro disponível não se separam |
-| Municípios grandes são mais eficientes | **Rejeitada como regra.** O custo por habitante para de cair de forma relevante perto de 50 mil, e o resultado com o mesmo gasto é igual ou menor |
+| Municípios pequenos são menos eficientes | **Não identificada.** Gastam mais por habitante com resultados parecidos (associação); com o mesmo gasto não se detecta resultado menor, e o DEA de segunda etapa aponta o contrário. Escala, dinheiro disponível e necessidade não se separam |
+| Municípios grandes são mais eficientes | **Sem apoio como regra.** O gasto por habitante para de cair de forma relevante perto de 50 mil, e o resultado com o mesmo gasto é igual ou menor |
 | Mais gasto por habitante traz IPS melhor | **Não sustentada** como associação geral: no IPS publicado, depende de dois indicadores de emprego |
 | Os retornos do gasto diminuem | **Sustentada para serviços municipais**, com evidência moderada; **sem sinal** no IPS |
 | O IPS publicado serve direto para medir eficiência | **Rejeitada:** dez indicadores se sobrepõem ao gasto ou aos controles |
