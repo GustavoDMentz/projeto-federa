@@ -421,3 +421,5 @@
 | `README.md` | alterado | Mapa aberto no topo; gráfico da regra trocado por seis cidades reais; novo gráfico com todas as cidades |
 | `code/federa/readme_figuras.py`, `relatorios/leiame/` | alterado | Gráficos novos e versão escura de todos, em `relatorios/leiame/escuro/` |
 | `code/tests/test_readme.py` | alterado | Confere as duas versões e os números dos exemplos |
+
+Depois (30/12/2026): no modo escuro, o mapa passou a usar a mesma ordem de cores do claro, em que mais escuro é mais dinheiro.

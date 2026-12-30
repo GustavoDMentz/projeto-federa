@@ -13,7 +13,7 @@ from .executivo_dados import FAIXAS
 
 FIG = config.ROOT / "relatorios" / "leiame"; CLARO = "#9cc3f2"; FUNDO, FIO = "white", "#d4d4d4"
 ler = lambda f, n: pd.read_parquet(config.PROCESSED / f"fase{f}" / f"{n}.parquet")
-ESCURO = dict(AZUL="#4a90e2", LARANJA="#e8703a", TINTA="#e6edf3", CINZA="#9da7b3", CLARO="#a9cbf7", FUNDO="#0d1117", FIO="#3d444d", GRADE="#262c36", RAMPA=["#16283f", "#1d4476", "#2563b0", "#4a90e2", "#93c0f4", "#e3effd"])
+ESCURO = dict(AZUL="#4a90e2", LARANJA="#e8703a", TINTA="#e6edf3", CINZA="#9da7b3", CLARO="#a9cbf7", FUNDO="#0d1117", FIO="#3d444d", GRADE="#262c36", RAMPA=["#e8f1fd", "#bcd7f8", "#86b6f0", "#4a90e2", "#2163b8", "#123f82"])
 EXEMPLOS = [1000, 5000, 10000, 20000, 50000, 100000]          # em São Paulo, a cidade mais próxima de cada tamanho que recebe exatamente a regra
 
 
@@ -79,7 +79,7 @@ def mapa():
         for p in ([g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]): Q.append(np.array(p[0])[:, :2]); K.append(c)
     fig, ax = plt.subplots(figsize=(8.8, 8.2)); ax.add_collection(PolyCollection(Q, facecolors=K, edgecolors=FUNDO, linewidths=.1)); ax.set_xlim(-74.5, -33); ax.set_ylim(-34, 5.6); ax.set_aspect(1.03); ax.axis("off")
     R = ["até 500", "500 a 1.000", "1.000 a 2.000", "2.000 a 4.000", "4.000 a 8.000", "mais de 8.000"]; n = np.bincount(np.searchsorted(CORTES, np.array(list(m.values()))), minlength=6); ax.legend([Patch(color=c) for c in RAMPA], [f"{r}  ({br(k)} cidades)" for r, k in zip(R, n)], title="R$ por morador em 2025", loc="lower left", frameon=False, fontsize=9.5, title_fontsize=10, alignment="left")
-    _fim(fig, "r3_mapa_fpm_por_morador", "O FPM por morador varia muito de uma cidade para a vizinha", "Áreas grandes chamam mais atenção no mapa, mas não têm mais gente", "Tesouro Nacional e IBGE", .93)
+    _fim(fig, "r3_mapa_fpm_por_morador", "O FPM por morador varia muito de uma cidade para a vizinha", "Quanto mais escuro, mais dinheiro por morador. Área grande não quer dizer mais gente.", "Tesouro Nacional e IBGE", .93)
 
 
 def tempo():
