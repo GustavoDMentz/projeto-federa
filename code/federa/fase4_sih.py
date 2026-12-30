@@ -50,14 +50,16 @@ def interestadual(b, M, T, Q, regic=1., km0=60., corte=.01):
     Fechar as margens é necessário, mas não prova que os pares sejam os reais: ver docs/auditoria/validacao_fontes_primarias.md."""
     p = b.set_index("cod_ibge"); L = ler("matriz_saude_ensino_regic2018"); L = L[L.destino > 0].assign(w=lambda t: t.saude_alta_pct + t.saude_baixa_media_pct); X = []; tot = 0.
     for c in ("media", "alta"):
-        sai, ent = _margem(b, M, T, Q, c); K = L.pivot_table(index="origem", columns="destino", values="w", aggfunc="sum").reindex(index=sai.index, columns=ent.index).fillna(0).to_numpy() if len(L) else 0.
+        sai, ent = _margem(b, M, T, Q, c)
+        if sai.empty: X.append(pd.DataFrame({"origem": pd.Series(dtype=int), "destino": pd.Series(dtype=int), c: pd.Series(dtype=float)})); continue      # ninguém saiu do Estado nesta complexidade
+        K = L.pivot_table(index="origem", columns="destino", values="w", aggfunc="sum").reindex(index=sai.index, columns=ent.index).fillna(0).to_numpy() if len(L) else 0.
         o, d = p.loc[sai.index], p.loc[ent.index]; km = hav(o.lon.to_numpy()[:, None], o.lat.to_numpy()[:, None], d.lon.to_numpy()[None], d.lat.to_numpy()[None]); a, e = sai.to_numpy(), ent.to_numpy() * sai.sum() / ent.sum()
         W = (regic * K + 20 * np.exp(-km / km0) + 1e-4) * (o.uf.astype(object).to_numpy()[:, None] != d.uf.astype(object).to_numpy()[None]); W = _ajuste(W, a, e, 1e-6, 500)
         if corte:
             k = (W > corte) | (W == W.max(1, keepdims=True)) | (W == W.max(0, keepdims=True)); F = _ajuste(np.where(k, W, 0.), a, e)
             W = F if np.abs(F.sum(1) / a - 1).max() < 1e-6 else _ajuste(W, a, e)              # se o que ficou não comporta as margens, usa todas as células
         i, j = np.nonzero(W > 0); X.append(pd.DataFrame({"origem": sai.index[i], "destino": ent.index[j], c: W[i, j]})); tot += sai.sum()
-    X = pd.concat(X).groupby(["origem", "destino"], as_index=False)[["media", "alta"]].sum(); X["internacoes"] = X.media + X.alta; X["gestao"] = "não separada"
+    X = pd.concat(X).astype({"origem": int, "destino": int}).groupby(["origem", "destino"], as_index=False)[["media", "alta"]].sum(); X["internacoes"] = X.media + X.alta; X["gestao"] = "não separada"
     return X, float(tot), float(X.internacoes.sum())
 
 

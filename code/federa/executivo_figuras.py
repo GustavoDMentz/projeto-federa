@@ -80,7 +80,7 @@ def regras(n):
 def economia(n):
     m = lambda k: n.met.central[k]; L = [("Teórica, todas as áreas", m("Economia contábil teórica")), ("Condicionada à receita", m("Economia condicionada à receita")), ("10º ano, serviços\nsem mudança", m("Realizável no 10º ano, serviços fixos")), ("10º ano, serviços\npela curva", m("Realizável no 10º ano, serviços pela curva com receita"))]
     s = n.vp[n.vp.camara == "Câmara desde o 1º ano"]; fig, ax = plt.subplots(1, 2, figsize=(8.4, 3.2)); _barras(ax[0], [x for x, _ in L], [x for _, x in L], lambda x: br(x, 1), "Fundir as cidades de até 5 mil:\nR$ bilhões por ano", (0, 22), [CLARO, AZUL, AZUL, AZUL])
-    t = s[s.servicos.str.startswith("+") | (s.servicos == "não mudam")]; v = t.valor_presente_5pct_bi.values; _pontos(ax[1], ["Serviços " + ("sem mudança" if k == "não mudam" else k.replace("+", "+ ")) for k in t.servicos], v, v, v, lambda x: sinal(x), "Soma de 20 anos em valor presente,\n5% ao ano (R$ bilhões)", (-34, 40))
+    t = s[s.servicos.str.startswith("+") | (s.servicos == "não mudam")]; v = t.valor_presente_5pct_bi.values; _pontos(ax[1], ["Serviços " + ("sem mudança" if k == "não mudam" else k.replace("+", "+ ")) for k in t.servicos], v, v, v, lambda x: sinal(x), "Soma de 20 anos em valor presente,\n5% ao ano (R$ bilhões)", (-46, 42))
     _fim(fig, "e5_economia", "A economia de fundir cidades depende do que acontece com os serviços", "Cenários condicionais, em reais de 2025. Nenhum é previsão.", "Fontes: Tesouro Nacional, IBGE. Suposições sobre servidores, serviços e transição.", .82)
 
 

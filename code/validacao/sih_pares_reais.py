@@ -32,7 +32,7 @@ def antiga():
     i, j = np.nonzero(W > .05); fa = (T.alta.sum() - M.alta.sum()) / s.sum(); return pd.DataFrame(dict(origem=s.index[i], destino=e.index[j], internacoes=W[i, j])).assign(alta=lambda t: t.internacoes * fa, media=lambda t: t.internacoes * (1 - fa), gestao="não separada")
 
 
-V = {"versão auditada": antiga(), "corrigida (principal)": I.interestadual(b, M, T, Q)[0], "só REGIC": I.interestadual(b, M, T, Q, regic=1., km0=.001)[0], "só distância": I.interestadual(b, M, T, Q, regic=0.)[0], "distância mais curta (30 km)": I.interestadual(b, M, T, Q, km0=30.)[0], "distância mais longa (150 km)": I.interestadual(b, M, T, Q, km0=150.)[0], "pares reais": O.assign(gestao="não separada")}
+V = {"versão auditada": antiga(), "corrigida (principal)": I.interestadual(b, M, T, Q)[0], "REGIC pesa 10 vezes mais": I.interestadual(b, M, T, Q, regic=10.)[0], "só distância": I.interestadual(b, M, T, Q, regic=0.)[0], "distância mais curta (30 km)": I.interestadual(b, M, T, Q, km0=30.)[0], "distância mais longa (150 km)": I.interestadual(b, M, T, Q, km0=150.)[0], "pares reais": O.assign(gestao="não separada")}
 v = pd.read_parquet(I.RAWD / "sih_valor_medio_2024.parquet").set_index("Complexidade"); cm = (v["Valor total"] / v["Internações"])[["Média complexidade", "Alta complexidade"]].to_numpy(); saldo, E, G = {}, [], []
 for n, X in V.items():
     X = X.reset_index(drop=True); m = I.municipios(b, M, X, T, H, cm).set_index("cod_ibge"); _, _, cu = I.custos(b, M, X, T, cm); cu = cu.set_index("cod_ibge"); saldo[n] = pd.DataFrame(dict(bruto=cu.bruto_de_fora_mi - cu.bruto_usado_fora_mi, liquido=cu.liquido_de_fora_mi - cu.liquido_usado_fora_mi, polo=m.papel_internacoes.eq("polo").reindex(cu.index)))

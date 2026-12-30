@@ -154,6 +154,16 @@ def limites_falsos():
     t = pd.concat(L); t["nome"] = t.variavel.map(nomes); D.salvar(t, "limites_falsos_serra")
 
 
+def trocar_trajetorias(a, c, estr, n, g):
+    """Sorteia `n` vezes a troca das trajetórias inteiras de `a` entre unidades `c` com a mesma sequência de estratos (limite e ano). Linhas ordenadas por unidade e ano."""
+    pad = estr.groupby(c).agg("|".join); lin = [np.flatnonzero(c == j) for j in range(c.max() + 1)]; T = np.repeat(a[:, None], n, 1)
+    for J in pad.groupby(pad).indices.values():
+        if len(J) < 2: continue
+        O = np.stack([a[lin[j]] for j in J]); I = np.stack([lin[j] for j in J])
+        for r in range(n): T[I, r] = O[g.permutation(len(J))]
+    return T, pad
+
+
 def aleatorizacao(n=2000, janela=.01, semente=20261229):
     """Janela muito estreita, tratada como sorteio (correção C08, achado A02).
 
@@ -169,11 +179,7 @@ def aleatorizacao(n=2000, janela=.01, semente=20261229):
             g = np.random.default_rng(semente); q = d[(d.dist.abs() <= janela) & np.isfinite(d[y].astype(float)) & d[R.PRE].notna().all(axis=1)].sort_values(["cod_ibge", "ano"]).reset_index(drop=True)
             X = np.column_stack([R.dummies(q.uf, q.ano.astype(str), q.limite.astype(str)), ((q[R.PRE] - q[R.PRE].mean()) / q[R.PRE].std()).values]); U, sv, _ = np.linalg.svd(X, full_matrices=False); U = U[:, sv > 1e-9 * sv[0]]; res = lambda A: A - U @ (U.T @ A)
             e = res(q[y].astype(float).values); a = q.acima.values.astype(float); c = pd.factorize(q.cod_ibge)[0]; G = c.max() + 1; estr = q.limite.astype(str) + "_" + q.ano.astype(str); est = lambda A: (e @ (B := res(A))) / np.einsum("ij,ij->j", B, B); real = float(est(a[:, None])[0]); p = lambda A: (1 + (np.abs(est(A)) >= abs(real) - 1e-12).sum()) / (n + 1)
-            pad = estr.groupby(c).agg("|".join); lin = [np.flatnonzero(c == j) for j in range(G)]; T = np.repeat(a[:, None], n, 1)
-            for J in pad.groupby(pad).indices.values():
-                if len(J) < 2: continue
-                O = np.stack([a[lin[j]] for j in J]); I = np.stack([lin[j] for j in J])
-                for r in range(n): T[I, r] = O[g.permutation(len(J))]
+            T, pad = trocar_trajetorias(a, c, estr, n, g)
             S = np.empty((len(q), n))
             for i in estr.groupby(estr).indices.values(): S[i] = np.stack([a[i][g.permutation(len(i))] for _ in range(n)], 1)
             v = np.bincount(c, a) / np.bincount(c); V = np.stack([v[g.permutation(G)][c] for _ in range(n)], 1); w = res(a); ep = (np.bincount(c, w * (e - real * w)) ** 2).sum() ** .5 / (w @ w) * (G / (G - 1)) ** .5

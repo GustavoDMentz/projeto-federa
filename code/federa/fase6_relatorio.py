@@ -93,7 +93,7 @@ IC de 95% entre parênteses. † não se distingue de zero. O salto é o efeito 
 
 **Mudou de resposta**
 
-- **Gasto com administração e Legislativo.** A primeira versão dizia que ele não subia na comparação de cada cidade com ela mesma. Com nove anos, sobe {sg(100 * fe.loc['l_admleg'].efeito_10pct)}%. O sinal vem dos anos novos; de 2019 a 2022, sozinhos, ele continua sem aparecer. A outra conclusão se mantém: a fatia não muda.
+- **Gasto com administração e Legislativo.** A primeira versão dizia que ele não subia na comparação de cada cidade com ela mesma. Com nove anos, sobe {sg(100 * fe.loc['l_admleg'].efeito_10pct)}%. O sinal vem dos anos novos; de 2019 a 2022, sozinhos, ele continua sem aparecer. Mudança na fatia continua sem ser detectada.
 
 **Continua fraco ou ficou mais fraco**
 
@@ -214,7 +214,7 @@ Resultados de 2022 a 2025. "p corrigido" leva em conta que foram feitos {len(D.S
 - **O salto no limite não informa quase nada aqui.** Como a vantagem some em um ou dois anos, cruzar o limite rendeu só {br(100 * (np.exp(ex.efeito_corrigido) - 1), 1)}% a mais de FPM no acumulado de 2014 a 2022. É pouco para mover um índice social.
 - **Os dentes de serra são mais informativos.** Eles acumulam nove anos. Um efeito de {br(ip.menor_efeito_detectavel, 1)} ponto no IPS para cada 10% de FPM seria visto. O intervalo vai até {sg(ip.ic_sup, 2)} ponto, contra um desvio padrão de {br(ip.dp, 1)} entre cidades.
 - **Uma exceção.** Sem os limites 10.188, 30.564 e 50.940, o IPS sobe {sg(sem3.loc[('social', 'ips')].efeito_10pct, 2)} ponto (p = {pv(sem3.loc[('social', 'ips')].p_valor)}, sem correção). É uma variação entre várias, e o método do salto não a confirma. Fica como indício a testar, não como resultado.
-- **Ano a ano, com mais dados.** Nos exercícios de 2009, 2010 e 2014 a 2021, mortalidade infantil, pré-natal e PIB por habitante também não mudam. A produção da administração pública no PIB sobe {sg(100 * s.loc[('anual', 'l_adm_vab')].efeito_10pct)}% ({ic(s.loc[('anual', 'l_adm_vab')], 100)}), coerente com mais gasto público. Parte dessa medida é rateada pelo IBGE, então vale como apoio. Sem 2009 e 2010, as conclusões são as mesmas ({sg(100 * slim.loc['l_adm_vab'].efeito_10pct)}%, {ic(slim.loc['l_adm_vab'], 100)}, na produção da administração pública).
+- **Ano a ano, com mais dados.** Nos exercícios de 2009, 2010 e 2014 a 2021, também não se detecta mudança em mortalidade infantil, pré-natal e PIB por habitante. A produção da administração pública no PIB sobe {sg(100 * s.loc[('anual', 'l_adm_vab')].efeito_10pct)}% ({ic(s.loc[('anual', 'l_adm_vab')], 100)}), coerente com mais gasto público. Parte dessa medida é rateada pelo IBGE, então vale como apoio. Sem 2009 e 2010, as conclusões são as mesmas ({sg(100 * slim.loc['l_adm_vab'].efeito_10pct)}%, {ic(slim.loc['l_adm_vab'], 100)}, na produção da administração pública).
 
 **"Não mensurável" não é "não existe".** Efeitos lentos, sobre itens que o IPS não mede ou menores que os citados podem existir. Litschig e Morrison [7], com o mesmo tipo de limite nos anos 1980, acharam cerca de 20% a mais de despesa em quatro anos, 7% a mais de escolaridade e 4 pontos a menos de pobreza. O país, o tamanho do salto e a duração eram outros.
 
@@ -244,7 +244,7 @@ Asterisco: p abaixo de 0,05, sem correção.
 - **O ponto fraco dos dentes de serra é a divisão por porte.** Só com cidades de 8,5 a 17 mil habitantes, a receita sobe {sg(100 * po.loc[('8,5 a 17 mil', 'l_rec')].efeito_10pct)}%. De 17 a 61 mil, o efeito some ({sg(100 * po.loc[('17 a 61 mil', 'l_rec')].efeito_10pct)}%, p = {pv(po.loc[('17 a 61 mil', 'l_rec')].p_valor)}). Com poucos degraus em cada faixa, a curva da população se confunde com eles. Só a faixa inteira deve ser lida.
 - **Ano a ano,** a receita sobe em todos os nove exercícios, de {sg(100 * min(po.loc[(str(a), 'l_rec')].efeito_10pct for a in D.ANOS_FISCAIS))}% a {sg(100 * max(po.loc[(str(a), 'l_rec')].efeito_10pct for a in D.ANOS_FISCAIS))}%.
 - **Sem 10.188, 30.564 e 50.940,** a receita sobe {sg(100 * sem3.loc[('fiscal', 'l_rec')].efeito_10pct)}% (p = {pv(sem3.loc[('fiscal', 'l_rec')].p_valor)}) e a despesa, {sg(100 * sem3.loc[('fiscal', 'l_desp')].efeito_10pct)}% (p = {pv(sem3.loc[('fiscal', 'l_desp')].p_valor)}).
-- **A fatia da administração fica parada em todas as versões.**
+- **Mudança na fatia da administração não foi detectada em nenhuma versão.**
 - Nas características anteriores, {'nenhum' if not (sc.p_valor < .05).any() else int((sc.p_valor < .05).sum())} de {len(sc)} testes dá p abaixo de 0,05.
 
 ## 5.4 Mesma cidade ao longo do tempo
@@ -255,7 +255,7 @@ Efeito de 10% a mais de FPM, com IC de 95%.
 - **A receita sobe de {br(100 * min(fg.loc[(g, 'l_rec')].efeito_10pct for g in GR), 1)}% a {br(100 * max(fg.loc[(g, 'l_rec')].efeito_10pct for g in GR), 1)}% em todas as versões,** inclusive nas duas faixas de porte. Isso resolve a dúvida que os dentes de serra deixam.
 - **A despesa sobe de {br(100 * min(fg.loc[(g, 'l_desp')].efeito_10pct for g in GR), 1)}% a {br(100 * max(fg.loc[(g, 'l_desp')].efeito_10pct for g in GR), 1)}%,** também em todas.
 - **Administração e Legislativo sobem em todas,** mas de 17 a 61 mil habitantes o intervalo toca o zero.
-- **A fatia da administração não muda em nenhuma.**
+- **Mudança na fatia da administração não foi detectada em nenhuma.**
 
 ## 5.5 O dinheiro vem antes do gasto?
 
@@ -285,7 +285,7 @@ Efeito de 10% a mais de FPM na mesma cidade, com IC de 95% e erro agrupado por m
 {tab_en}
 - **O conjunto fica acima dos dois períodos** porque a comparação entre as médias de 2014 a 2018 e de 2019 a 2022 dá valores bem maiores.
 - **Três explicações possíveis, que os dados não separam:** resposta lenta ao dinheiro; troca do plano de contas em 2018; e a Lei Complementar 165, que desde 2019 protege quem cai de faixa e muda quem recebe mais.
-- **O que foi investigado.** Somar a despesa por natureza em vez de por função, que não sofreu a mesma troca de nomes, dá {c1(fm.loc[('Despesa por natureza: 2014 a 2022', 'l_desp_natureza')])}% no conjunto e {c1(fm.loc[('Despesa por natureza: só dentro dos períodos', 'l_desp_natureza')])}% dentro dos períodos: a mesma distância. Cortar em anos vizinhos também reduz o efeito ({br(ed_[2017], 1)}% com corte em 2017, {br(ed_[2018], 1)}% em 2018, {br(ed_[2019], 1)}% em 2019, {br(ed_[2020], 1)}% em 2020). A data não aponta um culpado.
+- **O que foi investigado.** Somar a despesa por natureza em vez de por função, que não sofreu a mesma troca de nomes, dá {c1(fm.loc[('Despesa por natureza: 2014 a 2022', 'l_desp_natureza')])}% no conjunto e {c1(fm.loc[('Despesa por natureza: só dentro dos períodos', 'l_desp_natureza')])}% dentro dos períodos: a mesma distância. Cortar em anos vizinhos também reduz o efeito ({br(ed_[2017], 1)}% com corte em 2017, {br(ed_[2018], 1)}% em 2018, {br(ed_[2019], 1)}% em 2019, {br(ed_[2020], 1)}% em 2020). As maiores distâncias aparecem em 2018 e 2019, os anos das duas mudanças, mas uma resposta lenta também as produziria. Só com o plano de contas antigo, ou só com o novo, o efeito é {c1(fm.loc[('Só 2014 a 2017 (plano de contas antigo)', 'l_desp')])}% e {c1(fm.loc[('Só 2018 a 2022 (plano de contas novo)', 'l_desp')])}%.
 
 ## 6.3 Atrasos e retas próprias
 
@@ -293,7 +293,7 @@ Efeito de 10% a mais de FPM na mesma cidade, com IC de 95% e erro agrupado por m
 A reta própria de cada cidade pode tirar crescimento que não tem a ver com o FPM, mas também pode tirar efeito verdadeiro que se acumula. Esta conta sem ruído, com as trajetórias reais do FPM, mostra o que cada modelo devolveria:
 
 {tab_mu}
-- Se o efeito fosse todo no mesmo ano, os modelos dariam o mesmo número. Eles não dão. **O efeito simples e imediato está descartado.**
+- Se o efeito fosse todo no mesmo ano, os modelos dariam o mesmo número. Eles não dão. **Um efeito único, imediato e igual em todos os anos não explica os resultados.** O efeito também pode ser diferente em cada período.
 - Com efeito lento, a reta própria e a separação por período dão menos que a verdade. A queda observada é compatível com isso e também com confusão.
 
 ## 6.4 As contas do ano anterior
