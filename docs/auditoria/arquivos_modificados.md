@@ -410,6 +410,6 @@
 
 | Arquivo | Situação | Motivo |
 |:---|:---|:---|
-| `README.md` | alterado | Texto mais acessível, 11 gráficos, dois diagramas e glossário; nenhum resultado novo |
+| `README.md` | alterado | Texto mais acessível, 13 gráficos, dois diagramas e glossário; nenhum resultado novo |
 | `code/federa/readme_figuras.py`, `code/run_readme.py`, `relatorios/leiame/` | novo | Seis gráficos, feitos a partir de `processed/` |
 | `code/tests/test_readme.py` | novo | Links, imagens e números iguais aos das tabelas |
