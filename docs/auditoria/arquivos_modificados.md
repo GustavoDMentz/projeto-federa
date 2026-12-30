@@ -379,3 +379,19 @@
 | `code/federa/fase6_figuras.py` | alterado | C02 a C04, C11 | Título do gráfico |
 | `code/federa/fase7_figuras.py` | alterado | C02 a C04, C11 | Título do gráfico |
 | `manifest/repositorio_sha256.txt` | alterado | C10 | Hashes refeitos |
+
+## Novos dados (30/12/2026, branch `novos-dados-c19-c20`)
+
+| Arquivo | Situação | Correção | Motivo |
+|:---|:---|:---|:---|
+| `.gitignore` | alterado | C19 | Dados brutos da Rais ficam fora |
+| `code/novos_dados/` | novo | C19, C20 | Leitura, análise e conferência do Ideb, da Rais e do deslocamento |
+| `processed/novos_dados/` | novo | C19, C20 | Tabelas de resultado |
+| `docs/auditoria/novos_dados/` | novo | C19, C20 | Relatório, regras escritas antes, adendo e registro |
+| `code/tests/test_novos_dados.py` | novo | C19, C20 | Testes |
+| `code/federa/fase6_relatorio.py` | alterado | C20 | Resultado do Ideb no lugar do bloqueio |
+| `code/federa/fase7_relatorio.py` | alterado | C19 | Saídas, tempo de viagem e salários |
+| `relatorios/fase6/relatorio_tecnico_fase6.*` | alterado | C20 | Refeito |
+| `relatorios/fase7/relatorio_tecnico_fase7.*` | alterado | C19 | Refeito |
+| README.md, docs/ | alterado | C19, C20 | Matriz, limitações, fontes, bloqueios e guia |
+| `manifest/` | alterado | C10 | Hashes refeitos |

@@ -6,7 +6,7 @@ lang: pt-BR
 
 # Resultado
 
-**As 22 correções foram tratadas: 17 implementadas e validadas, 3 em parte e 2 bloqueadas por falta de dados.** Nenhum número central mudou de sinal. O que mais mudou foi o que se pode afirmar com eles.
+**As 22 correções foram tratadas: 19 implementadas e validadas e 3 em parte.** Na primeira entrega eram 17, 3 e 2 bloqueadas por falta de dados; C19 e C20 vieram em 30/12/2026 ([relatório](novos_dados/relatorio.md)). Nenhum número central mudou de sinal. O que mais mudou foi o que se pode afirmar com eles.
 
 | Afirmação antes | Afirmação agora | Classe |
 |:---|:---|:---|
@@ -45,7 +45,7 @@ A faixa entre modelos não é intervalo de confiança nem limite do efeito poss�
 | Metodologia | C14, C16, C17 | Resolvidos |
 | Bibliografia | C05 | Resolvido |
 | Comunicação | C01, C02, C03 | Resolvidos |
-| Novos dados | C18, C19, C20 | C18 obtido; Rais e Ideb faltam |
+| Novos dados | C18, C19, C20 | Obtidos. Ideb: efeito não detectado. Rais: só servidores permanentes |
 | Testes adicionais | C21, C22 | C22 feito; C21 espera dados de 2026 em diante |
 
 # Erros cometidos durante a correção

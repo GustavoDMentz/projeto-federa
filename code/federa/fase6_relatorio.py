@@ -13,6 +13,12 @@ ic = lambda r, k=1., d=1: f"{sg(r.ic_inf * k, d)} a {sg(r.ic_sup * k, d)}"
 pv = lambda p: "menos de 0,001" if p < .001 else br(p, 3) if p < .1 else br(p, 2)
 
 
+def _escolas():
+    """Resultado da C20 (Ideb na mesma cidade), lido de processed/novos_dados/."""
+    t = pd.read_csv(config.PROCESSED / "novos_dados" / "ideb_fpm.csv"); q = t[t.papel == "principal"].set_index("etapa"); f = lambda e: f"{sg(q.efeito_10pct[e], 3)} ponto (IC de 95%: {ic(q.loc[e], 1, 3)})"; s = t[t.papel == "secundário"]
+    return f"- **Escolas (análise exploratória, acrescentada depois).** Na mesma cidade, de 2015 a 2021, 10% a mais de FPM se associa a {f('iniciais')} no Ideb dos anos iniciais e {f('finais')} nos finais. Nenhum dos dois passa na correção para dois testes (p de {br(q.p_holm['iniciais'], 2)} e {br(q.p_holm['finais'], 2)}). O efeito não foi detectado, o que não prova que seja zero: {(s.p_valor < .05).sum()} de {len(s)} recortes secundários são positivos com p abaixo de 0,05, e dentro de cada período o efeito não se distingue de zero. Ver `docs/auditoria/novos_dados/relatorio.md`."
+
+
 def linha(t, v, k=1., d=1, col="efeito_10pct"): r = t.loc[v]; return f"{sg(r[col] * k, d)} ({ic(r, k, d)})"
 
 
@@ -354,7 +360,7 @@ Juntando os três métodos, nenhum resultado do salto, a única comparação pre
 - **População do Censo 2010:** foi usada a do resultado do universo, que difere pouco da enviada ao TCU. Só entra nos testes de acúmulo.
 - **Contas declaradas pelas prefeituras.** Linhas ausentes de administração, Legislativo, saúde e educação não viram zero. Em assistência, previdência e urbanismo, ausência em declaração entregue conta como zero.
 - **O IPS mistura anos de 2010 a 2025.** O indicador de expectativa de vida, de 2010, não pode responder ao FPM recente; a versão sem indicadores sobrepostos o retira.
-- **Escolas:** o Ideb por ano daria um teste melhor em educação, mas `download.inep.gov.br` não está liberado neste ambiente.
+{_escolas()}
 - **Infraestrutura pública** segue sem definição e não entrou.
 
 # 10. Próximo passo

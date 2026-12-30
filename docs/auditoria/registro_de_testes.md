@@ -1,10 +1,10 @@
 # Registro dos testes
 
-Última execução: 29/12/2026, Python 3.12.3, ambiente em `requirements-lock.txt`. Refazer: `bash code/testar_tudo.sh`.
+Última execução: 30/12/2026, Python 3.12.3, ambiente em `requirements-lock.txt`. Refazer: `bash code/testar_tudo.sh`.
 
 | Situação | Testes |
 |:---|---:|
-| Aprovados | 100 |
+| Aprovados | 106 |
 | Reprovados | 0 |
 | Ignorados | 0 |
 | Não executados | 0 |
@@ -18,10 +18,13 @@
 | `test_fase5.py` | 10 | 10 |
 | `test_fase6.py` | 12 | 12 |
 | `test_fase7.py` | 14 | 14 |
+| `test_novos_dados.py` | 6 | 6 |
 | `test_painel.py` | 8 | 8 |
 | `test_pos_auditoria.py` | 19 | 19 |
 | `test_transform.py` | 4 | 4 |
 | `test_painel_tela.js` | 8 | 8 |
+
+Na execução de 30/12/2026, `test_sem_acaso_e_sem_pesos_devolve_o_ips` reprovou na branch, que não traz as colunas do IPS, e passou numa cópia temporária com o arquivo completo (hash do manifesto conferido).
 
 A lista completa está em `registro_de_testes.csv`.
 

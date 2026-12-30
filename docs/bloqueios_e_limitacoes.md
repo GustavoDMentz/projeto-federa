@@ -105,6 +105,5 @@
 
 - **Resolvido: coeficientes do TCU.** `portal.tcu.gov.br` abriu. As planilhas oficiais de 2014 a 2025 estão em `raw/tcu/` e coincidem com o coeficiente deduzido em 99,2% a 99,9% das cidades.
 - **Resolvido: microdados do SIH.** `ftp.datasus.gov.br` abriu. Os 324 arquivos reduzidos de 2024 foram somados e descartados. Servem só para validar a matriz entre Estados.
-- **Continua bloqueado aqui:** `download.inep.gov.br` (Ideb por ano) não respondeu.
-- **Não coletado:** Rais, para servidores por área, idade e salário. Sem ela não se mede transição nem padronização salarial.
+- **Resolvido em 30/12/2026: Ideb e Rais.** `download.inep.gov.br` respondeu, e a Rais veio de `ftp.mtps.gov.br`. A Rais cobre bem os servidores permanentes e mal os temporários. Ver `docs/auditoria/novos_dados/relatorio.md`.
 - **O que segue sem resposta:** ver `docs/auditoria/limitacoes_remanescentes.md`.

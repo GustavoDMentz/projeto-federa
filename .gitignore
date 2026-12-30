@@ -9,3 +9,4 @@ raw/ibge/munic/
 interim/ips_2026.*
 interim/tesouro_transferencias_mensais.*
 interim/siconfi_dca_*_long.csv.gz
+raw/novos_dados/

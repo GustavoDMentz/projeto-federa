@@ -1,0 +1,12 @@
+"""Diagnóstico POSTERIOR ao critério da C19: por que a Rais e a Munic divergem. Não substitui o critério nem libera transição e salários."""
+from pathlib import Path
+import numpy as np, pandas as pd
+B = Path(__file__).resolve().parents[2]; R = B / "processed/novos_dados"; v = pd.read_csv(R / "rais_validade_permanentes_municipios.csv"); v["valida"] = v.valida_original; v["mun"] = v.cod_ibge // 10
+d = pd.concat([pd.read_parquet(f) for f in sorted((B / "raw/novos_dados/rais").glob("agregado_2024_*.parquet"))]); a = d[d.ativo == 1]
+mu = pd.read_excel(B / "raw/novos_dados/rais/munic2024.xlsx", sheet_name="Recursos humanos", engine="openpyxl").set_index("CodMun"); q = mu.filter(like="MREH0").apply(pd.to_numeric, errors="coerce").fillna(0); perm = q.MREH011 + q.MREH012 + q.MREH031 + q.MREH032; temp = q.MREH013 + q.MREH015 + q.MREH033 + q.MREH035
+v["perm_munic"], v["outros_munic"] = v.cod_ibge.map(perm), v.cod_ibge.map(temp); s = lambda t: v.mun.map(a[t(a)].groupby("mun").n.sum()).fillna(0); E = [10, 15, 30, 31]; v["perm_rais"], v["outros_rais"] = s(lambda x: x.tipo.isin(E)), s(lambda x: ~x.tipo.isin(E)); en = v.ate5mil_papel != "sem mudança"; L = []
+for n, x in (("Todas", v), ("Grupos até 5 mil", v[en])):
+    for k in ("perm", "outros"): r = x[k + "_rais"] / x[k + "_munic"].replace(0, np.nan); L.append(dict(conjunto=n, vinculo={"perm": "permanentes (estatutários e celetistas)", "outros": "comissionados e sem vínculo permanente"}[k], rais=x[k + "_rais"].sum(), munic=x[k + "_munic"].sum(), razao_mediana=r.median(), entre_067_e_150_pct=100 * r.between(.67, 1.5).mean()))
+L = pd.DataFrame(L); L.to_csv(R / "rais_diagnostico_vinculos.csv", index=False); print(L.round(2).to_string())
+u = v[en].groupby("uf").agg(cidades=("valida", "size"), validas_pct=("valida", lambda s: 100 * s.mean()), razao_mediana=("razao", "median"), muito_baixa_pct=("razao", lambda s: 100 * (s < .33).mean())).sort_values("cidades", ascending=False).reset_index(); u.to_csv(R / "rais_diagnostico_estados.csv", index=False); print(u.round(2).to_string())
+f = pd.cut(v.razao[en].fillna(0), [-1, .1, .33, .67, 1.5, 99], labels=["até 0,10", "0,10 a 0,33", "0,33 a 0,67", "0,67 a 1,5 (válida)", "acima de 1,5"]).value_counts(sort=False); print(f.to_dict()); print("limites alternativos (só descrição): 0,5 a 2:", round(100 * v.razao[en].between(.5, 2).mean(), 1), "% | 0,75 a 1,33:", round(100 * v.razao[en].between(.75, 1.33).mean(), 1), "%"); print("tipos ativos:", (100 * a.groupby("tipo").n.sum() / a.n.sum()).round(1).to_dict())
