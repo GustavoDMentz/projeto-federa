@@ -65,11 +65,11 @@
 {"arquivo": "processed/fase3/sens_janela_2023_2025.parquet", "bytes": 3710, "sha256": "49f87dff12f8eaf0515eb11f02953b9368ec5c804c2657da291b9975b9224bdb"}
 {"arquivo": "processed/fase3/sfa_modelos.csv", "bytes": 3837, "sha256": "6f46b16c0491981dff6d5df636e46a2b81c1d791789c0b7f465c065b28afce37"}
 {"arquivo": "processed/fase3/sfa_modelos.parquet", "bytes": 9843, "sha256": "233985e3fa3ea93cb53cf110506b0fbe168006dae7c413ac89b47e6e3d9f9f54"}
-{"arquivo": "relatorios/fase3/figuras/f1_porte_custo_e_resultado.png", "bytes": 144724, "sha256": "98f0d5d01b965ff312d1789186838c6fd06247ce2726203cb22236595c3803ba"}
+{"arquivo": "relatorios/fase3/figuras/f1_porte_custo_e_resultado.png", "bytes": 151624, "sha256": "c36804fbe0257c29266d47330ec9daf809d9b404060562493b7bab5159fb0237"}
 {"arquivo": "relatorios/fase3/figuras/f2_sobreposicao.png", "bytes": 134375, "sha256": "d5e811103789c5e7303496a68c7820f5101c1806a19a5a4206378e41098d407a"}
 {"arquivo": "relatorios/fase3/figuras/f3_retorno_do_gasto.png", "bytes": 170814, "sha256": "3cde0e1ad8ffde7e36445f25029931054bf2d78bd279fd2976968a135f5f6c54"}
 {"arquivo": "relatorios/fase3/figuras/f4_concordancia.png", "bytes": 203614, "sha256": "6aab674903dd25a98daeb9bf1fd87b89fdc4ab857c6066b7daa83304013eef07"}
 {"arquivo": "relatorios/fase3/figuras/f5_estabilidade.png", "bytes": 177010, "sha256": "40183724926c5b6d45ea0d42ffb0b7459dd6072575e6e16653b2de629e06e889"}
 {"arquivo": "relatorios/fase3/figuras/f6_eficiencia_por_porte.png", "bytes": 114345, "sha256": "ae592174a031de04a658249bb98fdadee86313a173f8a524ecce0b374b577cdc"}
-{"arquivo": "relatorios/fase3/relatorio_tecnico_fase3.docx", "bytes": 855238, "sha256": "231f87a05622081c2496560c42db7ffa3a87a8a76e9b040e56dbd467719ad6ee"}
+{"arquivo": "relatorios/fase3/relatorio_tecnico_fase3.docx", "bytes": 861253, "sha256": "11e9b313c91234f49102abe03682956fd7a5d5cba785eef51a9478595e7162ce"}
 {"arquivo": "relatorios/fase3/relatorio_tecnico_fase3.md", "bytes": 26948, "sha256": "c5775817e1c287ae1dffe6fa3d98bd3f3f0c022f93f956d4a09ca831d2229f6e"}

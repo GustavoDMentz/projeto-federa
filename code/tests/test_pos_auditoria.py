@@ -117,6 +117,12 @@ def test_linguagem_proporcional_a_evidencia():
     x = md(EXEC); assert "Não identificado" in x and "Causal provisório" in x and "Simulação condicional" in x and "não é intervalo de confiança" in x and "não há previsão confiável" in x
 
 
+def test_titulos_dos_graficos():
+    """O texto foi corrigido antes dos títulos escritos dentro das figuras; achado na revisão do pull request."""
+    x = "".join(p.read_text(encoding="utf-8") for p in (config.ROOT / "code" / "federa").glob("*_figuras.py"))
+    for ruim in ("de forma mensurável", "para chegar ao mesmo resultado", "segue igual", "o que daria para realizar", "sobem com clareza", "não entrega menos"): assert ruim not in x, ruim
+
+
 if __name__ == "__main__":
     e = 0; so = sys.argv[1:]
     for n, t in list(globals().items()):

@@ -79,11 +79,11 @@
 {"arquivo": "relatorios/fase6/figuras/f1_acumulo_nos_limites.png", "bytes": 142036, "sha256": "9f5988ae2285d4a2afb75549e9ec8177bcf069a1ef554326edcc0bec66118e68"}
 {"arquivo": "relatorios/fase6/figuras/f2_previa_e_final.png", "bytes": 131885, "sha256": "3bd6f22d86759e98b0d5bc6224ba12f599b5801b81371f0b11c005ab2b928503"}
 {"arquivo": "relatorios/fase6/figuras/f3_transicao_e_duracao.png", "bytes": 163328, "sha256": "c2f2b4305fec729ebd53cdcb00585b2ff9cb97d0b6abb96b1e98fede382de0c0"}
-{"arquivo": "relatorios/fase6/figuras/f4_salto_no_limite.png", "bytes": 160403, "sha256": "c271143ed476685dbe92591c55e32db05bae73102d589d3940921ad2b6294585"}
-{"arquivo": "relatorios/fase6/figuras/f5_efeito_de_10pct.png", "bytes": 266620, "sha256": "c57cc34c6ef2ba4aadcb45f9ae0c7aeafb03a09a852973aafa7d4bd64d61957e"}
+{"arquivo": "relatorios/fase6/figuras/f4_salto_no_limite.png", "bytes": 166546, "sha256": "6854242d5063dbc2614f3dd8eefaf376c0863d39e287375206516d5e9783ec37"}
+{"arquivo": "relatorios/fase6/figuras/f5_efeito_de_10pct.png", "bytes": 267598, "sha256": "97d41b3094ebab51b424e7f1ae41846b2acaf93d7d0ff1bda7dd78615da716b2"}
 {"arquivo": "relatorios/fase6/figuras/f6_limites_falsos.png", "bytes": 195055, "sha256": "684c75944cf1ba1e458954f4d2cbb57beaae4cc9d8961023a0cf54d1fd9ce48c"}
-{"arquivo": "relatorios/fase6/figuras/f7_antes_e_depois.png", "bytes": 151415, "sha256": "e629fa3526ef0eb3a0d1d91f2feb76e3bba0933d7e422201bb923bb9063be74b"}
-{"arquivo": "relatorios/fase6/relatorio_tecnico_fase6.docx", "bytes": 1081218, "sha256": "9cdfd5ff514d5a0ca2fc19ddb95f80e20e26f0c9a3b826fd090e5d468f8b1670"}
+{"arquivo": "relatorios/fase6/figuras/f7_antes_e_depois.png", "bytes": 154461, "sha256": "79f8c14a92044bb24a3acc1af385ff81a15b3839807a32fc034e080f4dee0091"}
+{"arquivo": "relatorios/fase6/relatorio_tecnico_fase6.docx", "bytes": 1090917, "sha256": "7ac0e3e4667834e8f648e73ce3941492ca9d6a8f394ffe5c2d2b71c7be5d1540"}
 {"arquivo": "relatorios/fase6/relatorio_tecnico_fase6.md", "bytes": 49077, "sha256": "5a44d278da9ae6b8d83a9ed2c2ef39a74d2e33fbcf317504eb21362c45109e2f"}
 {"arquivo": "relatorios/fase6/versao1_2019_2022/relatorio_tecnico_fase6.docx", "bytes": 1101082, "sha256": "aea15df4b808d78c97c29c5e6108b25690b998903198d9729843360100d41048"}
 {"arquivo": "relatorios/fase6/versao1_2019_2022/relatorio_tecnico_fase6.md", "bytes": 28481, "sha256": "438107c7219662652b4f652e40cf00ea47267cf1b911069682f3b9c580c6c668"}
