@@ -378,4 +378,4 @@
 | `code/federa/fase3_figuras.py` | alterado | C02 a C04, C11 | Título do gráfico |
 | `code/federa/fase6_figuras.py` | alterado | C02 a C04, C11 | Título do gráfico |
 | `code/federa/fase7_figuras.py` | alterado | C02 a C04, C11 | Título do gráfico |
-| `manifest/repositorio_sha256.txt` | alterado | C02 a C04, C11 | Título do gráfico |
+| `manifest/repositorio_sha256.txt` | alterado | C10 | Hashes refeitos |
