@@ -1,0 +1,9 @@
+modelo,diferenca_pct,ic_inf,ic_sup,municipios,r2,leitura
+Principal,84.75883577471367,79.9155179660914,89.73253548513354,5563,0.6436217452405013,"Associação ajustada por resultados, condições sociais e Estado"
+Sem os resultados sociais,84.71465222480845,79.85867410354575,89.701736191434,5563,0.6429906850741984,Associação
+Só Estado,87.1965845963685,82.41848769121331,92.09983444146965,5563,0.5828835198026971,Associação
+Gasto sem previdência e encargos,91.57680369373952,86.21921377156012,97.08853329459598,5563,0.6446214099908386,Associação
++ log dos tributos próprios por habitante,92.17453989267511,87.74210835634221,96.71161736856988,5563,0.7559622427651854,Controle por dinheiro que não vem do FPM
++ log da população,2.7436664538012367,-6.909581077373292,13.397932016440198,5563,0.6863578763408219,Repete o tamanho: a faixa e a população medem a mesma coisa
++ log do FPM por habitante,11.25892797052057,2.6096610801552034,20.637266733390533,5563,0.7073849223605371,Repete o tamanho: abaixo de 10.188 habitantes o FPM é um valor fixo dividido pela população
++ log da receita corrente por habitante,2.1363304461648176,1.0041241185164231,3.2812282473501035,5563,0.97548520344357,Repete o gasto: a prefeitura gasta quase tudo o que arrecada

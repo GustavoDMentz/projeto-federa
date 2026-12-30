@@ -1,0 +1,7 @@
+familia,testes,p_abaixo_de_005,resistem_a_holm,quais
+salto (previsto),18,1,1,l_rec
+dentes de serra (acrescentado),18,11,7,l_rec; l_desp; l_admleg; l_adm; l_leg; l_pessoal; l_invest
+mesma cidade (acrescentado),18,14,9,l_rec; l_desp; l_admleg; l_adm; l_leg; l_educ; l_urbano; l_pessoal; l_invest
+os três juntos,54,26,13,dentes de serra: l_rec; dentes de serra: l_desp; dentes de serra: l_admleg; dentes de serra: l_adm; dentes de serra: l_leg; dentes de serra: l_pessoal; mesma cidade: l_rec; mesma cidade: l_desp; mesma cidade: l_admleg; mesma cidade: l_educ; mesma cidade: l_urbano; mesma cidade: l_pessoal; mesma cidade: l_invest
+"resultados sociais, dentes de serra",15,2,0,
+"limites falsos, com o próprio FPM",28,1,0,
