@@ -427,6 +427,7 @@ Efeito de 10% a mais de FPM na mesma cidade, com IC de 95% e erro agrupado por m
 - **O conjunto fica acima dos dois períodos** porque a comparação entre as médias de 2014 a 2018 e de 2019 a 2022 dá valores bem maiores.
 - **Três explicações possíveis, que os dados não separam:** resposta lenta ao dinheiro; troca do plano de contas em 2018; e a Lei Complementar 165, que desde 2019 protege quem cai de faixa e muda quem recebe mais.
 - **O que foi investigado.** Somar a despesa por natureza em vez de por função, que não sofreu a mesma troca de nomes, dá +2,2 (+1,6 a +2,7)% no conjunto e +1,4 (+0,9 a +1,9)% dentro dos períodos: a mesma distância. Cortar em anos vizinhos também reduz o efeito (1,7% com corte em 2017, 1,4% em 2018, 1,4% em 2019, 1,6% em 2020). As maiores distâncias aparecem em 2018 e 2019, os anos das duas mudanças, mas uma resposta lenta também as produziria. Só com o plano de contas antigo, ou só com o novo, o efeito é +1,8 (+1,0 a +2,5)% e +1,0 (+0,2 a +1,9)%.
+- **Ano a ano (acrescentado depois).** Comparando só anos vizinhos, o efeito na despesa é de +1,7% (+0,8 a +2,5) na virada do plano de contas, −0,1% (−1,5 a +1,4) na da Lei Complementar 165 e +1,1% (+0,5 a +1,7) nos outros pares. Nenhuma das duas viradas se distingue das demais (p de 0,30 e 0,14). As três explicações continuam sem se separar. Ver `docs/auditoria/fechamento/relatorio.md`.
 
 ## 6.3 Atrasos e retas próprias
 

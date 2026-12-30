@@ -15,6 +15,7 @@ Os erros não foram apagados. Aqui está o caminho de cada um: quem apontou, o q
 | [`arquivos_modificados.md`](arquivos_modificados.md) | Cada arquivo alterado e o motivo |
 | [`pacote_de_reproducao.md`](pacote_de_reproducao.md) | O que o próximo auditor recebe e como rodar |
 | [`novos_dados/`](novos_dados/) | C19 e C20: Ideb, Rais e deslocamento, com as regras escritas antes e a troca de critério |
+| [`fechamento/`](fechamento/) | C12, C15 e C21: virada de 2018 e 2019, decisão sobre a margem e população de 2026 |
 | [`parecer/`](parecer/) | Parecer independente, 14 achados (A01 a A14) |
 | [`contraditorio/`](contraditorio/) | Contraditório, novos problemas (N1 a N11), plano (C01 a C22), divergências, código e resultados |
 | [`evidencias/`](evidencias/) | Saídas das conferências em CSV |

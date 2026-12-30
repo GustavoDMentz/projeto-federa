@@ -4,7 +4,7 @@
 
 | Situação | Testes |
 |:---|---:|
-| Aprovados | 106 |
+| Aprovados | 109 |
 | Reprovados | 0 |
 | Ignorados | 0 |
 | Não executados | 0 |
@@ -18,6 +18,7 @@
 | `test_fase5.py` | 10 | 10 |
 | `test_fase6.py` | 12 | 12 |
 | `test_fase7.py` | 14 | 14 |
+| `test_fechamento.py` | 3 | 3 |
 | `test_novos_dados.py` | 6 | 6 |
 | `test_painel.py` | 8 | 8 |
 | `test_pos_auditoria.py` | 19 | 19 |

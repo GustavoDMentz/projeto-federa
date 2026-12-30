@@ -1,0 +1,2 @@
+53a7dc74104193f9d78781023d463c7690b674ca85c105d5cca73e0af84fa79f  docs/auditoria/fechamento/especificacao.md
+2026-12-30T13:42:33-03:00
