@@ -28,6 +28,9 @@ def gerar():
     st2 = st.loc[["dea_produto", "dea_insumo", "sfa_producao", "sfa_custo", "sfa_ips"]].reset_index(); st2["nome"] = st2.metodo.map(METODOS); st2["permanencia_no_quinto_superior"] *= 100
     sn2 = sn.assign(ate=100 * sn[p5], ref=100 * sn["20 a 50 mil"], gr=100 * sn["100 a 500 mil"]); hu = hs[hs.resultado == "ips_restrito"].inclinacao_gasto; exc = b[~b.na_amostra & (b.motivo_exclusao == "")]
     sob = dic[dic.no_restrito == 0]; e5, eB = es.loc[("erro espacial", "ips_restrito", 6)], es.loc[("erro espacial", "servicos", 6)]; T = lambda y, g, t: rt.loc[(y, g, t)]; ra = lambda v: f"{br(v.pontos_por_mil_reais, 2)} ({iv(v)})"
+    dmo, dmu, dsu, drg, dpo = ler("diferencial_modelos"), ler("diferencial_mundos_simulados"), ler("diferencial_suporte").set_index("variavel"), ler("diferencial_receita_e_gasto"), ler("diferencial_base_populacional").set_index("base")
+    tab_dif = "| Modelo | Diferença até 5 mil (%) | IC 95% | Leitura |\n|:---|---:|:---|:---|\n" + "".join(f"| {x.modelo} | {br(x.diferenca_pct, 1)} | {br(x.ic_inf, 1)} a {br(x.ic_sup, 1)} | {x.leitura} |\n" for x in dmo.itertuples())
+    tab_mun = "| Mundo simulado | Custo extra inevitável de verdade | Sem controle (%) | Com receita (%) | Com FPM (%) |\n|:---|---:|---:|---:|---:|\n" + "".join(f"| {x.mundo} | {x.custo_extra_inevitavel_pct}% | {br(x.sem_controle, 1)} | {br(x.com_receita, 1)} | {br(x.com_fpm, 1)} |\n" for x in dmu.itertuples())
     txt = f"""---
 title: "Projeto Federa, Fase III: eficiência do gasto público municipal"
 subtitle: "Relatório técnico"
@@ -39,11 +42,11 @@ lang: pt-BR
 
 **Gastar mais por habitante quase não se associa a resultados sociais melhores, quando se comparam municípios em condições parecidas.** No IPS publicado há uma associação pequena: 10% mais gasto por habitante correspondem a {sg(c1 * P('ips', '4').coef)} ponto. Ela desaparece quando se retiram do índice dois indicadores de emprego formal com ensino superior, que contam também os servidores das prefeituras.
 
-**Municípios pequenos são menos eficientes? Depende da pergunta, e as duas respostas precisam aparecer juntas.**
+**Municípios pequenos são menos eficientes? Estes dados não respondem.** O que eles mostram são duas associações:
 
-- **No custo por habitante, sim.** Com os mesmos resultados, as mesmas condições sociais e o mesmo Estado, os municípios de até 5 mil habitantes gastam {d0(ca.mqo_pct[p5])}% a mais por habitante que os de 20 a 50 mil (IC 95% de {iv(ca.loc[p5], d=0)}%). Este é o resultado mais firme do relatório.
-- **No resultado obtido com o mesmo gasto, não.** As pequenas ficam iguais ou um pouco acima: {sg(q('servicos', mg, p5).dif)} ponto em serviços municipais (IC de {iv(q('servicos', mg, p5))}) e {sg(q('ips_restrito', mg, p5).dif)} no IPS sem sobreposição (IC de {iv(q('ips_restrito', mg, p5))}).
-- **O que não dá para separar aqui** é quanto do custo extra é falta de escala e quanto é despesa que segue o FPM maior por habitante, mostrado na Fase II.
+- **Gasto por habitante maior.** Com os mesmos resultados, as mesmas condições sociais e o mesmo Estado, os municípios de até 5 mil habitantes gastam {d0(ca.mqo_pct[p5])}% a mais por habitante que os de 20 a 50 mil (IC 95% de {iv(ca.loc[p5], d=0)}%). É a associação mais firme do relatório. Não mede desperdício, ineficiência nem custo inevitável de ser pequena.
+- **Resultado menor com o mesmo gasto não foi detectado.** As estimativas para as pequenas são: {sg(q('servicos', mg, p5).dif)} ponto em serviços municipais (IC de {iv(q('servicos', mg, p5))}) e {sg(q('ips_restrito', mg, p5).dif)} no IPS sem sobreposição (IC de {iv(q('ips_restrito', mg, p5))}).
+- **A causa da diferença não é identificável aqui.** Escala, dinheiro disponível e necessidades não medidas andam juntos. A seção 3.1 mostra por que acrescentar receita, FPM ou população ao modelo não separa essas causas.
 
 **Os retornos diminuem, mas só para os serviços municipais.** Até R$ {d0(T('servicos', 'todos', 'baixo').ate)} por habitante ao ano, cada R$ 1.000 a mais se associa a {br(T('servicos', 'todos', 'baixo').pontos_por_mil_reais, 2)} ponto. Acima disso, a associação é próxima de zero.
 
@@ -129,11 +132,38 @@ Com erro espacial (seis vizinhos mais próximos), a dependência que resta é nu
 Diferenças em relação aos municípios de 20 a 50 mil habitantes, com ambiente e Estado iguais. Entre parênteses, IC de 95%.
 
 - **"Mesmo gasto" exige cuidado.** Só {d0(100 * fc.parte_das_menores_ate_o_maximo.iloc[0])}% das cidades de até 5 mil habitantes gastam dentro do que é usual entre 20 e 50 mil. Olhando apenas a faixa em que os dois grupos se encontram (R$ {d0(fc.gasto_min.iloc[0])} a R$ {d0(fc.gasto_max.iloc[0])}; {d0(fc.ate5mil.iloc[0])} pequenas e {d0(fc.referencia.iloc[0])} médias), as pequenas também não ficam atrás: {sg(fc.dif['servicos'])} em serviços (IC de {iv(fc.loc['servicos'])}). São, porém, as pequenas que menos gastam contra as médias que mais gastam.
-- **O custo extra está em todas as áreas** nos municípios de até 5 mil habitantes: {sg(cf.dif_pct['Administração e Legislativo'], 0)}% em administração e Legislativo, {sg(cf.dif_pct['Saúde'], 0)}% em saúde, {sg(cf.dif_pct['Educação'], 0)}% em educação e {sg(cf.dif_pct['Demais funções'], 0)}% nas demais.
+- **O gasto extra está em todas as áreas** nos municípios de até 5 mil habitantes: {sg(cf.dif_pct['Administração e Legislativo'], 0)}% em administração e Legislativo, {sg(cf.dif_pct['Saúde'], 0)}% em saúde, {sg(cf.dif_pct['Educação'], 0)}% em educação e {sg(cf.dif_pct['Demais funções'], 0)}% nas demais.
 - **Na fronteira de custo, dobrar a população se associa a {d0(100 * (1 - 2 ** K['elasticidade_custo_pop']['mediana']))}% a menos de gasto por habitante** (elasticidade de {br(K['elasticidade_custo_pop']['mediana'], 2)}, IC de {br(K['elasticidade_custo_pop']['ic_inf'], 2)} a {br(K['elasticidade_custo_pop']['ic_sup'], 2)}). O ganho se concentra até 20 mil habitantes. Acima de 50 mil, as diferenças são de poucos pontos.
 - **Só com o gasto de 2023 a 2025**, o custo extra das menores é de {d0(jan.valor.iloc[-1])}%. O resultado não depende da janela.
 - **A vantagem das pequenas no IPS vem, em boa parte, de eventos raros.** Sem homicídios, acidentes, violência notificada, suicídio e mortalidade infantil, ela cai de {sg(dc.ate5mil_mesmo_gasto['IPS publicado'])} para {sg(dc.ate5mil_mesmo_gasto['publicado sem eventos raros'])} no IPS publicado e de {sg(dc.ate5mil_mesmo_gasto['sem todos os sobrepostos'])} para {sg(dc.ate5mil_mesmo_gasto['sem sobrepostos nem eventos raros'])} no sem sobreposição. Em cidade pequena é comum haver zero casos, a notificação pode ser menor, e o índice transforma essas taxas de forma que favorece o zero.
 - **Acima de 500 mil habitantes** o resultado depende do índice: {sg(q('ips', mg, p500).dif)} no IPS publicado e {sg(q('ips_restrito', mg, p500).dif)} no sem sobreposição. São só 40 municípios.
+
+## 3.1 Por que os {d0(ca.mqo_pct[p5])}% não podem ser divididos em causas
+
+*Análise acrescentada depois da auditoria (correção C13, achados A06 e N3).*
+
+{tab_dif}
+- **A queda nas três últimas linhas não é parcela explicada.** Elas não dizem que "88% da diferença vem do FPM", que "o custo de escala é de 2%" nem que as pequenas são tão eficientes quanto as outras.
+- **População e FPM por habitante são quase a mesma variável.** Até 10.188 habitantes a cota é fixa no Estado. Nas cidades de até 5 mil, população e Estado explicam {d0(dsu.explicado_por_populacao_e_estado_pct['FPM por habitante'])}% da variação do FPM por habitante.
+- **Falta comparação (suporte comum).** Só {br(dsu.ate5mil_abaixo_do_p95_da_referencia_pct['FPM por habitante'], 1)}% das pequenas recebem tão pouco FPM por habitante quanto 95% das cidades de referência. O número com FPM no modelo é projeção de uma reta para onde não há dados.
+- **Receita e gasto são quase uma identidade.** A prefeitura mediana gasta de {d0(100 * drg.mediana.min())}% a {d0(100 * drg.mediana.max())}% da receita corrente em todas as faixas. Controlar a receita é quase controlar o próprio gasto.
+- **Uma simulação mostra o limite do método.** Foram criados dois mundos opostos com os dados reais de porte e FPM:
+
+{tab_mun}
+Os modelos com receita ou FPM dão valores baixos nos dois mundos. Quem só vê o valor baixo não sabe em qual está.
+
+**Quatro histórias compatíveis com os dados.** Em cada uma a seta indica o que causa o quê.
+
+| História | Caminho | O que o controle por receita faria |
+|:---|:---|:---|
+| Escala inevitável | tamanho → custo → gasto → receita ajustada ao gasto | Apagaria um efeito real |
+| O gasto segue o dinheiro | tamanho → FPM por habitante → receita → gasto | Bloquearia o único caminho |
+| As duas | os dois caminhos ao mesmo tempo | Não separaria um do outro |
+| Fator oculto | capacidade de gestão ou necessidade → receita e gasto | Criaria um viés novo |
+
+Separar essas histórias exigiria variação do FPM que não viesse do tamanho, e abaixo de 10.188 habitantes ela não existe.
+
+**A diferença em si é estável.** Com o Censo 2022 como população em todos os anos ela é de {d0(dpo.diferenca_pct['Censo 2022 em todos os anos'])}%; só com 2024 e 2025, de {d0(dpo.diferenca_pct['2024 e 2025'])}%.
 - Um estudo de 1999, com dados de 1991, já apontava economias de escala e custo médio maior nos municípios pequenos do Nordeste e do Sudeste [2].
 
 # 4. Fronteiras de eficiência
@@ -190,8 +220,8 @@ Média da faixa; 100 = fronteira.
 
 | Hipótese | Resultado |
 |:------------------------------|:------------------------------------------------|
-| Municípios pequenos são menos eficientes | **Sustentada no custo por habitante; não sustentada no resultado com o mesmo gasto**, com o DEA de segunda etapa em sentido contrário. A parte do custo que é escala e a que é dinheiro disponível não se separam |
-| Municípios grandes são mais eficientes | **Rejeitada como regra.** O custo por habitante para de cair de forma relevante perto de 50 mil, e o resultado com o mesmo gasto é igual ou menor |
+| Municípios pequenos são menos eficientes | **Não identificada.** Gastam mais por habitante com resultados parecidos (associação); com o mesmo gasto não se detecta resultado menor, e o DEA de segunda etapa aponta o contrário. Escala, dinheiro disponível e necessidade não se separam |
+| Municípios grandes são mais eficientes | **Sem apoio como regra.** O gasto por habitante para de cair de forma relevante perto de 50 mil, e o resultado com o mesmo gasto é igual ou menor |
 | Mais gasto por habitante traz IPS melhor | **Não sustentada** como associação geral: no IPS publicado, depende de dois indicadores de emprego |
 | Os retornos do gasto diminuem | **Sustentada para serviços municipais**, com evidência moderada; **sem sinal** no IPS |
 | O IPS publicado serve direto para medir eficiência | **Rejeitada:** dez indicadores se sobrepõem ao gasto ou aos controles |

@@ -46,6 +46,15 @@ def gerar():
     tab_d = md(pd.DataFrame([dict(n=n, **{f"d{j + 1}": f"{sg(100 * d3.loc[(v, j)].efeito_10pct)} ({ic(d3.loc[(v, j)], 100)})" for j in (-1, 0, 1)}) for v, n in (("l_fpm", "FPM (%)"), ("l_rec", "Receita (%)"), ("l_desp", "Despesa (%)"), ("l_admleg", "Adm. e Legislativo (%)"), ("l_pessoal", "Pessoal (%)"), ("l_invest", "Investimento (%)"))]), dict(n="Resultado no ano", d0="Degrau do ano anterior", d1="Degrau do próprio ano", d2="Degrau do ano seguinte"), {})
     q = ec.loc[[str(a) for a in D.ANOS_FISCAIS]].reset_index(); q["an"] = [int((an.ano == int(a)).sum()) if int(a) < 2019 else np.nan for a in q.periodo]; tab_m = md(q, dict(periodo="Exercício", municipios="Municípios", sem_contas="Sem contas", sem_contas_pct="%", p_valor="Falta depende do lado do limite? (p)"), dict(municipios=br, sem_contas=br, sem_contas_pct=lambda v: br(v, 1), p_valor=pv))
     pj = np.exp(rd.loc[("fiscal", "l_fpm")].efeito_corrigido) - 1; esc = lambda v: rd.loc[("fiscal", v)].efeito_corrigido / rd.loc[("fiscal", "l_fpm")].efeito_corrigido * np.log(1.1); t3 = teto(fe.loc["pct_admleg"].ic_sup, .1); rs = rb[rb.variavel == "l_rec"].set_index("teste")
+    fam, en, df, at, mu, eq, ft, tc = (ler(k) for k in ("despesa_familia", "despesa_entre_periodos", "despesa_defasagens", "despesa_antecipacao", "despesa_mundos_simulados", "equivalencia", "familias_de_testes", "coeficientes_tcu_resumo")); fm = fam.set_index(["especificacao", "variavel"]); V0, VP = "Versão auditada: 2014 a 2022", "Efeito fixo por cidade e período (só dentro dos períodos)"
+    c1 = lambda x: f"{sg(x.efeito_10pct)} ({sg(x.ic_inf)} a {sg(x.ic_sup)})"; ordem = list(dict.fromkeys(fam[fam.variavel == "l_desp"].especificacao)); tab_fam = "| Especificação | Receita (%) | Despesa (%) | p, despesa | p por Estado, despesa |\n|:---|---:|---:|---:|---:|\n" + "".join(f"| {k} | {c1(fm.loc[(k, 'l_rec')])} | {c1(fm.loc[(k, 'l_desp')])} | {pv(fm.loc[(k, 'l_desp')].p_valor)} | {pv(fm.loc[(k, 'l_desp')].p_sinais_por_estado)} |\n" for k in ordem)
+    e19 = en[en.corte == 2019].set_index("variavel"); tab_en = "| Resultado (%) | Conjunto | Dentro dos períodos | Entre períodos | p da diferença |\n|:---|---:|---:|---:|---:|\n" + "".join(f"| {x.nome} | {sg(x.conjunto)} | {sg(x.dentro)} (EP {br(x.ep_dentro, 1)}) | {sg(x.entre)} (EP {br(x.ep_entre, 1)}) | {pv(x.p_diferenca)} |\n" for x in e19.itertuples()); ed_ = en[en.variavel == "l_desp"].set_index("corte").dentro
+    tab_df = "| Resultado (%) | Modelo | No ano | Um ano antes | Dois anos antes | Soma |\n|:---|:---|---:|---:|---:|---:|\n" + "".join(f"| {x.nome} | {x.modelo} | {sg(x.ano)} | {sg(x.um_ano_antes)} | {sg(x.dois_anos_antes)} | {sg(x.soma)} ({sg(x.ic_inf)} a {sg(x.ic_sup)}) |\n" for x in df.itertuples())
+    tab_at = "| Resultado do ano anterior | Reta própria | Com o degrau anterior | Associação (%) | p |\n|:---|:---|:---|---:|---:|\n" + "".join(f"| {x.nome} | {'sim' if x.reta_propria else 'não'} | {'sim' if x.com_degrau_anterior else 'não'} | {c1(x)} | {pv(x.p_valor)} |\n" for x in at.itertuples())
+    tab_mu = "| Se o dinheiro virasse gasto... | Verdade | Conjunto | Reta própria | Dentro dos períodos |\n|:---|---:|---:|---:|---:|\n" + "".join(f"| {x.resposta} | {br(x.longo_prazo, 1)} | {br(x.nivel, 1)} | {br(x.reta_propria, 1)} | {br(x.dentro_dos_periodos, 1)} |\n" for x in mu.itertuples())
+    qe = eq[eq.variavel.isin(["ips", "servicos", "mort_inf", "alfabetizacao_2022", "lixo_coletado_2022", "pct_admleg"])]; tab_eq = "| Resultado | Efeito de 10% de FPM | Efeito que seria visto | Menor margem para dizer 'igual' | Em desvios-padrão |\n|:---|---:|---:|---:|---:|\n" + "".join(f"| {x.nome} | {sg(x.efeito_10pct, 2)} ({sg(x.ic_inf, 2)} a {sg(x.ic_sup, 2)}) | {br(x.menor_efeito_detectavel, 2)} | {br(x.menor_margem_de_equivalencia, 2)} | {br(x.margem_em_desvios, 2)} |\n" for x in qe.itertuples())
+    tab_ft = "| Família | Testes | p abaixo de 0,05 | Resistem a Holm |\n|:---|---:|---:|---:|\n" + "".join(f"| {x.familia} | {x.testes} | {x.p_abaixo_de_005} | {x.resistem_a_holm} |\n" for x in ft.itertuples()); a_ = al.loc
+    tab_al = "| Resultado | Diferença | p, trajetórias (principal) | p, dentro de limite e ano | p, erro agrupado | p, versão auditada |\n|:---|---:|---:|---:|---:|---:|\n" + "".join(f"| {a_[v].nome} | {sg(a_[v].diferenca, 3)} | {pv(a_[v].p_permutacao)} | {pv(a_[v].p_dentro_limite_ano)} | {pv(a_[v].p_agrupado)} | {pv(a_[v].p_versao_anterior)} |\n" for v in ("l_rec", "l_desp", "l_admleg", "l_pessoal", "l_invest", "ips", "servicos")); t22 = tc[tc.ano <= 2022]
     txt = f"""---
 title: "Projeto Federa, Fase VI: investigação causal nos limites do FPM"
 subtitle: "Relatório técnico"
@@ -55,15 +64,15 @@ lang: pt-BR
 
 # Resumo
 
-**O dinheiro extra do FPM aumenta a receita e a despesa da prefeitura. A administração cresce junto, no ritmo do resto, e não fica com a maior parte. Os indicadores sociais não mostram melhora mensurável.** Isso vale para cidades de cerca de 8,5 a 61 mil habitantes.
+**O dinheiro extra do FPM aumenta a receita. A despesa também sobe em quase todos os modelos, mas o tamanho depende do modelo e do período. Melhora nos indicadores sociais não foi detectada, o que não prova que não exista.** Isso vale para cidades de cerca de 8,5 a 61 mil habitantes.
 
-Esta é a segunda versão. A primeira usava as contas de 2019 a 2022; esta soma 2014 a 2018, anos em que o salto do FPM nos limites era pago por inteiro. O que mudou está na seção 1.
+Esta é a terceira versão. A primeira usava as contas de 2019 a 2022; a segunda somou 2014 a 2018; esta incorpora uma auditoria independente. **O que a auditoria mudou está na seção 6**, com a família completa de modelos. Os números antigos estão em `docs/auditoria/`.
 
 Para cada 10% a mais de FPM (perto de R$ {br(extra)} por habitante ao ano), comparando cada cidade com ela mesma:
 
 - **Receita corrente:** {sg(100 * fe.loc['l_rec'].efeito_10pct)}% (IC 95% de {ic(fe.loc['l_rec'], 100)}). As outras duas comparações dão {sg(100 * fr('l_rec').efeito_10pct)}% e {sg(100 * esc('l_rec'))}%. É o resultado mais firme.
-- **Despesa total:** {sg(100 * fe.loc['l_desp'].efeito_10pct)}% ({ic(fe.loc['l_desp'], 100)}). Parte aparece no mesmo ano e parte no seguinte.
-- **Administração e Legislativo:** {sg(100 * fe.loc['l_admleg'].efeito_10pct)}% ({ic(fe.loc['l_admleg'], 100)}), o mesmo ritmo da despesa. A fatia deles não muda: {sg(fe.loc['pct_admleg'].efeito_10pct, 2)} ponto percentual ({ic(fe.loc['pct_admleg'], 1, 2)}).
+- **Despesa total:** {sg(100 * fe.loc['l_desp'].efeito_10pct)}% ({ic(fe.loc['l_desp'], 100)}) no modelo da segunda versão, e {c1(fm.loc[(VP, 'l_desp')])}% quando só se comparam anos do mesmo período. **Nenhum dos dois é o valor definitivo.** Parte aparece no mesmo ano e parte no seguinte.
+- **Administração e Legislativo:** {sg(100 * fe.loc['l_admleg'].efeito_10pct)}% ({ic(fe.loc['l_admleg'], 100)}), perto do ritmo da despesa. Mudança na fatia deles não foi detectada: {sg(fe.loc['pct_admleg'].efeito_10pct, 2)} ponto percentual ({ic(fe.loc['pct_admleg'], 1, 2)}).
 - **IPS 2026:** {sg(ip.efeito_10pct, 2)} ponto ({ic(ip, 1, 2)}), na única comparação com precisão para isso. Não se distingue de zero.
 
 **O teste clássico previsto no projeto é viável só em parte.** A comparação de cidades logo abaixo e logo acima dos limites funciona com as estimativas de população de 2013 a 2021. Não funciona com o Censo 2010, o Censo 2022 e a Contagem de 2007, em que há cerca de três cidades logo acima do limite para cada uma logo abaixo.
@@ -80,7 +89,7 @@ IC de 95% entre parênteses. † não se distingue de zero. O salto é o efeito 
 **Ficou mais firme**
 
 - **Receita.** O salto no limite, o teste previsto no projeto, agora também mostra a alta. Trazido para 10% de FPM, dá {sg(100 * esc('l_rec'))}%, quase igual às outras duas comparações.
-- **Despesa.** A comparação de cada cidade com ela mesma dava {sg(100 * cp.loc[('2019 a 2022', 'mesma cidade', 'l_desp')].estimativa)}%, dentro da margem de erro. Agora dá {sg(100 * fe.loc['l_desp'].efeito_10pct)}%, bem acima dela.
+- **Despesa (leitura revista na seção 6).** A comparação de cada cidade com ela mesma dava {sg(100 * cp.loc[('2019 a 2022', 'mesma cidade', 'l_desp')].estimativa)}%, dentro da margem de erro. Agora dá {sg(100 * fe.loc['l_desp'].efeito_10pct)}%, bem acima dela.
 
 **Mudou de resposta**
 
@@ -93,7 +102,7 @@ IC de 95% entre parênteses. † não se distingue de zero. O salto é o efeito 
 - **O teste do ano anterior,** feito agora pela primeira vez, falhou na forma simples e passou na forma completa (seção 5.5).
 - **O salto no limite** ainda não confirma sozinho a alta da despesa (IC de {ic(rd.loc[('fiscal', 'l_desp')], 100)}).
 
-Na mesma cidade, o conjunto pode dar mais do que cada período, porque também compara a cidade de 2014 a 2018 com ela mesma de 2019 a 2022. É aí que a troca do plano de contas mais poderia pesar.
+Na mesma cidade, o conjunto dá mais do que cada período, porque também compara a cidade de 2014 a 2018 com ela mesma de 2019 a 2022. A seção 6 mede quanto do resultado vem daí.
 
 **Não mudou:** os resultados sociais, que já usavam o FPM de 2014 a 2022, e a falta de resposta para as minicidades.
 
@@ -218,14 +227,14 @@ Resultados de 2022 a 2025. "p corrigido" leva em conta que foram feitos {len(D.S
 - **Receita, despesa e administração têm o pico nos limites da lei** quando cada cidade é comparada com ela mesma. Deslocar os degraus enfraquece muito a associação, que some a partir de 5%. É o melhor argumento a favor dessa comparação.
 - **Nos dentes de serra, o gasto administrativo tem o pico {br(abs(pico('l_admleg')))}% ao lado,** praticamente no limite. Na primeira versão estava mais longe, e por isso não era tratado como resultado.
 - **O IPS também tem o pico no zero,** mas a altura cabe na margem de erro e há outro pico quase igual perto de -9%.
-- No método do salto, {int((nf.p_valor < .05).sum())} de {len(nf)} testes em limites falsos deram p abaixo de 0,05.
+- No método do salto, {int((nf.p_valor < .05).sum())} de {len(nf)} testes de resultados em limites falsos deram p abaixo de 0,05. Essa conta deixa de fora o próprio FPM: com ele, são {int((lf.p_valor < .05).sum())} de {len(lf)} (FPM no limite falso de −6%, p = {pv(lf[lf.variavel == 'l_fpm'].p_valor.min())}), que não resiste à correção.
 
 ## 5.2 Método do salto
 
 {tab_r}
 Asterisco: p abaixo de 0,05, sem correção. "Sem cidades com proteção" retira cidades por algo que depende da própria história do FPM; serve só de referência.
 
-O FPM salta em todas as versões. A receita sobe em todas, e em {int((rs.p_valor < .05).sum())} de {len(rs)} o p fica abaixo de 0,05. **Ela perde força nas janelas mais estreitas e sem as cidades coladas ao limite,** onde sobram poucas. Despesa, administração e fatia quase nunca se distinguem de zero por este método. O IPS, nunca. Tratando a faixa de 1% de cada lado como sorteio, a receita dá p = {pv(al.loc['l_rec'].p_permutacao)}, a despesa {pv(al.loc['l_desp'].p_permutacao)} e o IPS {pv(al.loc['ips'].p_permutacao)}.
+O FPM salta em todas as versões. A receita sobe em todas, e em {int((rs.p_valor < .05).sum())} de {len(rs)} o p fica abaixo de 0,05. **Ela perde força nas janelas mais estreitas e sem as cidades coladas ao limite,** onde sobram poucas. Despesa, administração e fatia quase nunca se distinguem de zero por este método. O IPS, nunca. Tratando a faixa de 1% de cada lado como sorteio, a receita dá p = {pv(al.loc['l_rec'].p_permutacao)}, a despesa {pv(al.loc['l_desp'].p_permutacao)} e o IPS {pv(al.loc['ips'].p_permutacao)} (seção 6.5).
 
 ## 5.3 Dentes de serra
 
@@ -259,47 +268,98 @@ Mesma cidade ao longo do tempo, contas de 2014 a 2021. Efeito do degrau, para 10
 - **A receita sobe no próprio ano. A despesa sobe parte no ano e parte no seguinte,** e pessoal, mais no seguinte.
 - **Com cinco anos no modelo,** um dos {2 * (dy[dy.modelo == 'cinco anos'].variavel.nunique() - 1)} testes de degraus futuros dá p abaixo de 0,05: a despesa, com o degrau do ano seguinte (p = {pv(d5.loc[('l_desp', 1)].p_valor)}). O acaso explica um caso assim, mas fica registrado.
 
-# 6. Quanto confiar
+# 6. O que a auditoria mudou
 
-| Pergunta | Resposta | Firmeza |
+*Tudo nesta seção é exploratório: foi feito depois de ver os resultados. A lista de modelos está completa, com e sem significância.*
+
+## 6.1 A despesa, em todos os modelos
+
+{tab_fam}
+Efeito de 10% a mais de FPM na mesma cidade, com IC de 95% e erro agrupado por município, salvo indicação. "p por Estado" troca sinais entre os 26 Estados e serve para quem desconfia de poucos grupos.
+
+- **A receita é estável.** A despesa vai de {br(fam[fam.variavel == 'l_desp'].efeito_10pct.min(), 1)}% a {br(fam[fam.variavel == 'l_desp'].efeito_10pct.max(), 1)}% nesta tabela. **Essa distância é sensibilidade ao modelo.** Não é intervalo de confiança nem limite para o efeito verdadeiro.
+- **Usar o coeficiente oficial do TCU no lugar do deduzido não muda nada:** {c1(fm.loc[('Coeficiente oficial do TCU', 'l_desp')])}%. De 2014 a 2022, {br(t22.coeficiente_igual_pct.min(), 1)}% a {br(t22.coeficiente_igual_pct.max(), 1)}% dos coeficientes deduzidos coincidem com os oficiais.
+
+## 6.2 Dentro e entre os períodos
+
+{tab_en}
+- **O conjunto fica acima dos dois períodos** porque a comparação entre as médias de 2014 a 2018 e de 2019 a 2022 dá valores bem maiores.
+- **Três explicações possíveis, que os dados não separam:** resposta lenta ao dinheiro; troca do plano de contas em 2018; e a Lei Complementar 165, que desde 2019 protege quem cai de faixa e muda quem recebe mais.
+- **O que foi investigado.** Somar a despesa por natureza em vez de por função, que não sofreu a mesma troca de nomes, dá {c1(fm.loc[('Despesa por natureza: 2014 a 2022', 'l_desp_natureza')])}% no conjunto e {c1(fm.loc[('Despesa por natureza: só dentro dos períodos', 'l_desp_natureza')])}% dentro dos períodos: a mesma distância. Cortar em anos vizinhos também reduz o efeito ({br(ed_[2017], 1)}% com corte em 2017, {br(ed_[2018], 1)}% em 2018, {br(ed_[2019], 1)}% em 2019, {br(ed_[2020], 1)}% em 2020). A data não aponta um culpado.
+
+## 6.3 Atrasos e retas próprias
+
+{tab_df}
+A reta própria de cada cidade pode tirar crescimento que não tem a ver com o FPM, mas também pode tirar efeito verdadeiro que se acumula. Esta conta sem ruído, com as trajetórias reais do FPM, mostra o que cada modelo devolveria:
+
+{tab_mu}
+- Se o efeito fosse todo no mesmo ano, os modelos dariam o mesmo número. Eles não dão. **O efeito simples e imediato está descartado.**
+- Com efeito lento, a reta própria e a separação por período dão menos que a verdade. A queda observada é compatível com isso e também com confusão.
+
+## 6.4 As contas do ano anterior
+
+{tab_at}
+A associação com o passado some com o degrau anterior no modelo ou com a reta própria. Persistência do degrau e confusão continuam possíveis.
+
+## 6.5 O sorteio na faixa de 1%
+
+{tab_al}
+**A versão auditada tinha um erro.** O texto prometia trocas dentro de cada limite e ano; o código embaralhava médias das cidades no país todo. Em simulações sem efeito, esse procedimento deu falso alarme em 0% das vezes, quando o certo seria 5%: ele escondia efeitos. O novo teste principal troca trajetórias inteiras entre cidades com os mesmos limites e anos, como o texto dizia. Foi escolhido por preservar a ligação entre os anos, não pelo valor p. Só {br(al.loc['l_desp'].municipios_com_par)} de {br(al.loc['l_desp'].municipios)} cidades têm com quem trocar. **Para a despesa, os testes discordam, e ela não deve ser dada como confirmada por aqui.**
+
+## 6.6 Não detectar não é provar que não existe
+
+{tab_eq}
+- **Ausência de evidência:** nenhum ganho social resiste à correção por vários testes.
+- **Evidência de ausência:** só existiria se alguém tivesse fixado antes que diferença é pequena demais para importar. Ninguém fixou. As margens da tabela foram calculadas depois e são descrição, não teste.
+- **Poder:** o desenho enxergaria no IPS um efeito de {br(eq[eq.variavel == 'ips'].menor_efeito_detectavel.iloc[0], 2)} ponto. Lembre que 10% de FPM são só de 2% a 3% da receita.
+
+## 6.7 Quantos testes foram feitos
+
+{tab_ft}
+Juntando os três métodos, nenhum resultado do salto, a única comparação prevista, resiste à correção. Os que resistem vêm das comparações acrescentadas.
+
+# 7. Quanto confiar
+
+| Pergunta | Resposta | Classe e firmeza |
 |:------------------------------------------|:------------------------------------------------|:------------------------|
-| O FPM extra aumenta a receita total? | Sim, sem compensação visível | Alta, de 8,5 a 61 mil habitantes |
-| Aumenta a despesa? | Sim, entre o mesmo ano e o seguinte | Boa: duas de três comparações |
-| Aumenta o gasto administrativo? | Sim, no ritmo da despesa | Média: na mesma cidade, o sinal vem de 2014 a 2018 |
-| Vai principalmente para a administração? | Não | Boa |
-| Aumenta o investimento? | Provavelmente, mas o sinal não é estável entre períodos | Baixa a média |
-| Melhora o IPS e os serviços? | Nada mensurável | Média: descarta efeitos grandes, não os pequenos |
-| Vale para as cidades de até 8,5 mil habitantes? | Não dá para saber por este método | Sem identificação |
+| O FPM extra aumenta a receita total? | Sim, sem compensação visível; boa parte é contábil | Causal, sob hipóteses. Alta na direção |
+| Aumenta a despesa? | Provavelmente; o tamanho depende do modelo e do período | Causal provisório. Média |
+| Aumenta o gasto administrativo? | Provavelmente, no ritmo da despesa | Causal provisório. O sinal vem de 2014 a 2018 |
+| Vai principalmente para a administração? | Sem sinal disso | Causal provisório. Média |
+| Aumenta o investimento? | Sinal instável: quase todo vem da emenda entre períodos | Hipótese exploratória. Baixa |
+| Melhora o IPS e os serviços? | Não detectado | Causal provisório. Pouco compatível com efeitos grandes; os pequenos são possíveis |
+| Vale para as cidades de até 8,5 mil habitantes? | Não dá para saber por este método | Não identificado |
 | O Censo 2022 permite o teste? | Não | Boa |
 
-# 7. Hipóteses testadas
+# 8. Hipóteses testadas
 
 | Hipótese | Resultado |
 |:--|:--|
 | Os limites do FPM permitem um teste causal | **Sustentada em parte:** só com as estimativas de 2013 a 2021 |
 | O acúmulo de 2022 é um caso isolado | **Rejeitada:** aparece em 2007 e 2010 |
 | Cidades dos dois lados do limite eram diferentes antes (nas estimativas) | **Rejeitada** |
-| O FPM extra é compensado por menos imposto próprio | **Rejeitada** dentro da precisão dos dados |
-| O FPM extra vai principalmente para administração e Legislativo | **Rejeitada** entre 8,5 e 61 mil habitantes |
-| O FPM extra melhora os indicadores sociais | **Não sustentada:** nenhum efeito mensurável |
+| O FPM extra é compensado por menos imposto próprio | **Sem apoio** dentro da precisão dos dados |
+| O FPM extra vai principalmente para administração e Legislativo | **Sem apoio** entre 8,5 e 61 mil habitantes |
+| O FPM extra melhora os indicadores sociais | **Não detectada.** Isso não prova que o efeito seja zero |
 | O gasto maior das minicidades vem do FPM extra, e não da falta de escala | **Não testável** por este desenho |
 
-# 8. Limitações
+# 9. Limitações
 
 - **O segundo e o terceiro métodos não estavam no plano original.** Foram acrescentados na primeira versão, e a análise da seção 5.5, nesta. Os testes com limites falsos servem para compensar isso.
 - **Dois planos de contas.** As contas de 2014 a 2017 usam outra classificação. A comparação é sempre dentro do mesmo ano, mas uma diferença de lançamento ligada ao porte ainda poderia pesar.
 - **Faltam mais contas em 2014,** e o Legislativo não aparece em cerca de 15% das declarações daquele ano.
+- **Pessoal sem a parte intraorçamentária.** Até a segunda versão, pessoal incluía a contribuição patronal ao regime próprio e a despesa total, não. Agora os dois a excluem.
 - **Efeito local.** Vale para diferenças de FPM criadas pelos degraus. Não diz o que aconteceria se o FPM inteiro das pequenas mudasse.
-- **O coeficiente de cada cidade foi deduzido do valor pago,** porque o site do TCU não está liberado. Cidades com nota judicial na planilha de população ficaram fora.
+- **O coeficiente de cada cidade foi deduzido do valor pago** e conferido com as planilhas oficiais do TCU de 2014 a 2025 (`coeficientes_tcu_resumo`). Cidades com nota judicial na planilha de população ficaram fora.
 - **População do Censo 2010:** foi usada a do resultado do universo, que difere pouco da enviada ao TCU. Só entra nos testes de acúmulo.
 - **Contas declaradas pelas prefeituras.** Linhas ausentes de administração, Legislativo, saúde e educação não viram zero. Em assistência, previdência e urbanismo, ausência em declaração entregue conta como zero.
 - **O IPS mistura anos de 2010 a 2025.** O indicador de expectativa de vida, de 2010, não pode responder ao FPM recente; a versão sem indicadores sobrepostos o retira.
 - **Escolas:** o Ideb por ano daria um teste melhor em educação, mas `download.inep.gov.br` não está liberado neste ambiente.
 - **Infraestrutura pública** segue sem definição e não entrou.
 
-# 9. Próximo passo
+# 10. Próximo passo
 
-- **Fase VII (contrafactuais):** é o passo natural. As simulações podem supor que FPM a mais ou a menos muda a receita na mesma medida, sem compensação, e que a despesa acompanha em até um ano. Não há base aqui para supor ganho social por real transferido, nem para usar estes efeitos em cidades de até 8,5 mil habitantes.
+- **Fase VII (contrafactuais):** é o passo natural. As simulações podem supor que FPM a mais ou a menos muda a receita sem compensação visível. O repasse para a despesa é incerto e deve entrar como faixa. Não há base aqui para supor ganho social por real transferido, nem para usar estes efeitos em cidades de até 8,5 mil habitantes.
 
 # Referências
 
@@ -309,7 +369,7 @@ Mesma cidade ao longo do tempo, contas de 2014 a 2021. Efeito do degrau, para 10
 4. Brasil. [Lei Complementar 165/2019](https://www2.camara.leg.br/legin/fed/leicom/2019/leicomplementar-165-3-janeiro-2019-787590-publicacaooriginal-157210-pl.html). Lei Complementar 198/2023, citada na Fase II.
 5. Brasil. Constituição, arts. 29 e 29-A, na redação da [Emenda Constitucional 25/2000](https://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-25-14-fevereiro-2000-374042-publicacaooriginal-1-pl.html) (os tetos de gasto da Câmara foram alterados depois).
 6. Eggers, A.; Freier, R.; Grembi, V.; Nannicini, T. [Regression discontinuity designs based on population thresholds: pitfalls and solutions](https://econpapers.repec.org/RePEc:wly:amposc:v:62:y:2018:i:1:p:210-229). American Journal of Political Science, 62(1), 2018. (Citado pela referência; texto não consultado.)
-7. Litschig, S.; Morrison, K. [The impact of intergovernmental transfers on education outcomes and poverty reduction](https://ideas.repec.org/a/aea/aejapp/v5y2013i4p206-40.html). American Economic Journal: Applied Economics, 5(4), 2013. (Lido o resumo.)
+7. Litschig, S.; Morrison, K. [The impact of intergovernmental transfers on education outcomes and poverty reduction](https://ideas.repec.org/a/aea/aejapp/v5y2013i4p206-40.html). American Economic Journal: Applied Economics, 5(4), 2013. (Lido o manuscrito de fevereiro de 2013.)
 8. Métodos: Calonico, Cattaneo e Titiunik (regressão local com correção de viés, pacote `rdrobust`); Cattaneo, Jansson e Ma (densidade, pacote `rddensity`). Citados pelos pacotes usados.
 9. Dados: IBGE (populações enviadas ao TCU de 2006 a 2025, Contagem 2007, Censos 2010 e 2022, PIB dos Municípios), Tesouro Nacional (FPM por município e DCA/SICONFI), Ministério da Saúde (SIM e Sinasc, TabNet), Instituto IPS Brasil (IPS 2026).
 

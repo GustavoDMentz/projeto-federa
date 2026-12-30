@@ -1,6 +1,6 @@
 """Fase VI do Projeto Federa: investigação causal nos limites do FPM.
 
-Uso:  python3 -I run_phase6.py [--etapas fontes,base,populacao,transicao,covariaveis,efeitos,dentes,robustez,limites_falsos,aleatorizacao,por_porte,periodos,dinamica,anual_limpo,relatorio]
+Uso:  python3 -I run_phase6.py [--etapas fontes,base,populacao,transicao,covariaveis,efeitos,dentes,robustez,limites_falsos,aleatorizacao,por_porte,periodos,dinamica,anual_limpo,pos_auditoria,relatorio]
 
 As contas de 2014 a 2018 vêm antes, com `federa/siconfi_crawl.py --anos 2014-2018 --pular-prontos` (cerca de 3 horas).
 Só lê as Fases I a V. Saídas: processed/fase6/, relatorios/fase6/ e manifest/fase6_saidas.jsonl. Depois de `base` e `efeitos`, as demais análises podem rodar ao mesmo tempo."""
@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent)); warnings.filterwarning
 from federa import config, fase6_dados as D
 from federa.fetch import sha256
 
-ANALISES = ["populacao", "transicao", "covariaveis", "efeitos", "dentes", "robustez", "limites_falsos", "aleatorizacao", "por_porte", "periodos", "dinamica", "anual_limpo"]
+ANALISES = ["populacao", "transicao", "covariaveis", "efeitos", "dentes", "robustez", "limites_falsos", "aleatorizacao", "por_porte", "periodos", "dinamica", "anual_limpo", "pos_auditoria"]
 
 
 def etapa_fontes(): D.fontes(); D.fontes_resultados()
@@ -34,6 +34,7 @@ if __name__ == "__main__":
     q = argparse.ArgumentParser(); q.add_argument("--etapas", default=",".join(["fontes", "base"] + ANALISES + ["relatorio"])); o = q.parse_args()
     for e in o.etapas.split(","):
         t = time.time()
-        if e in ANALISES: from federa import fase6_analises as A; getattr(A, e)()
+        if e == "pos_auditoria": from federa import fase6_pos_auditoria as X; X.rodar()
+        elif e in ANALISES: from federa import fase6_analises as A; getattr(A, e)()
         else: globals()["etapa_" + e]()
         print("ok:", e, round(time.time() - t), "s", flush=True)

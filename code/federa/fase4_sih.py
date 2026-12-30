@@ -27,14 +27,47 @@ def dados():
     return b, M.dropna(subset=["origem", "destino"]).astype({"origem": int, "destino": int}), T.dropna(subset=["origem"]).astype({"origem": int}).set_index("origem"), Q.dropna(subset=["destino"]).astype({"destino": int}).set_index("destino"), H, ign
 
 
-def interestadual(b, M, T, Q):
-    """Reparte as saídas para outros Estados entre as cidades que receberam gente de fora do Estado.
-    Peso inicial: citação na REGIC e proximidade; depois ajuste proporcional às saídas e às entradas publicadas."""
-    c = ["media", "alta"]; sai = (T[c].sub(M.groupby("origem")[c].sum(), fill_value=0)).clip(lower=0).sum(axis=1); ent = (Q[c].sub(M.groupby("destino")[c].sum(), fill_value=0)).clip(lower=0).sum(axis=1); sai, ent = sai[sai > 0], ent[ent > 0]
-    p = b.set_index("cod_ibge"); L = ler("matriz_saude_ensino_regic2018"); K = L[(L.destino > 0)].assign(w=lambda t: t.saude_alta_pct + t.saude_baixa_media_pct).pivot_table(index="origem", columns="destino", values="w", aggfunc="sum").reindex(index=sai.index, columns=ent.index).fillna(0).to_numpy()
-    o, d = p.loc[sai.index], p.loc[ent.index]; km = hav(o.lon.to_numpy()[:, None], o.lat.to_numpy()[:, None], d.lon.to_numpy()[None], d.lat.to_numpy()[None]); W = (K + 20 * np.exp(-km / 60) + 1e-4) * (o.uf.to_numpy()[:, None] != d.uf.to_numpy()[None]); a, e = sai.to_numpy(), ent.to_numpy() * sai.sum() / ent.sum()
-    for _ in range(200): W *= (a / W.sum(1))[:, None]; W *= e / W.sum(0)
-    i, j = np.nonzero(W > .05); x = pd.DataFrame({"origem": sai.index[i], "destino": ent.index[j], "internacoes": W[i, j]}); fa = (T.alta.sum() - M.alta.sum()) / max(sai.sum(), 1); return x.assign(alta=x.internacoes * fa, media=x.internacoes * (1 - fa), gestao="não separada"), float(sai.sum()), float(ent.sum())
+def _margem(b, M, T, Q, c):
+    """Saídas e entradas de outro Estado, por cidade, numa complexidade (`c`): total publicado menos o que ficou dentro do Estado."""
+    sai = T[c].sub(M.groupby("origem")[c].sum(), fill_value=0); ent = Q[c].sub(M.groupby("destino")[c].sum(), fill_value=0)
+    assert sai.min() >= 0 and ent.min() >= 0 and abs(sai.sum() - ent.sum()) < .5, f"margens de {c} não fecham"
+    return sai[sai > 0].astype(float), ent[ent > 0].astype(float)
+
+
+def _ajuste(W, a, e, tol=1e-9, passos=5000):
+    """Ajuste proporcional às duas margens; termina quando o maior desvio relativo da linha fica abaixo de `tol` (as colunas fecham em cada passo)."""
+    for k in range(passos):
+        W *= (a / W.sum(1))[:, None]; W *= e / W.sum(0)
+        if k % 20 == 19 and np.abs(W.sum(1) / a - 1).max() < tol: break
+    return W
+
+
+def interestadual(b, M, T, Q, regic=1., km0=60., corte=.01):
+    """Reparte as saídas para outros Estados entre as cidades que receberam gente de fora do Estado, em separado para média e alta complexidade.
+
+    Peso inicial: citação na REGIC (`regic`) e proximidade (`km0`); depois ajuste proporcional às saídas e às entradas publicadas.
+    Células de até `corte` internação saem e o ajuste é refeito sobre o que ficou, para as margens continuarem fechando (correção C06, achado A03).
+    Fechar as margens é necessário, mas não prova que os pares sejam os reais: ver docs/auditoria/validacao_fontes_primarias.md."""
+    p = b.set_index("cod_ibge"); L = ler("matriz_saude_ensino_regic2018"); L = L[L.destino > 0].assign(w=lambda t: t.saude_alta_pct + t.saude_baixa_media_pct); X = []; tot = 0.
+    for c in ("media", "alta"):
+        sai, ent = _margem(b, M, T, Q, c); K = L.pivot_table(index="origem", columns="destino", values="w", aggfunc="sum").reindex(index=sai.index, columns=ent.index).fillna(0).to_numpy() if len(L) else 0.
+        o, d = p.loc[sai.index], p.loc[ent.index]; km = hav(o.lon.to_numpy()[:, None], o.lat.to_numpy()[:, None], d.lon.to_numpy()[None], d.lat.to_numpy()[None]); a, e = sai.to_numpy(), ent.to_numpy() * sai.sum() / ent.sum()
+        W = (regic * K + 20 * np.exp(-km / km0) + 1e-4) * (o.uf.astype(object).to_numpy()[:, None] != d.uf.astype(object).to_numpy()[None]); W = _ajuste(W, a, e, 1e-6, 500)
+        if corte:
+            k = (W > corte) | (W == W.max(1, keepdims=True)) | (W == W.max(0, keepdims=True)); F = _ajuste(np.where(k, W, 0.), a, e)
+            W = F if np.abs(F.sum(1) / a - 1).max() < 1e-6 else _ajuste(W, a, e)              # se o que ficou não comporta as margens, usa todas as células
+        i, j = np.nonzero(W > 0); X.append(pd.DataFrame({"origem": sai.index[i], "destino": ent.index[j], c: W[i, j]})); tot += sai.sum()
+    X = pd.concat(X).groupby(["origem", "destino"], as_index=False)[["media", "alta"]].sum(); X["internacoes"] = X.media + X.alta; X["gestao"] = "não separada"
+    return X, float(tot), float(X.internacoes.sum())
+
+
+def margens(b, M, X, T, Q):
+    """Confere, por Estado e complexidade, a matriz completa contra os totais publicados na residência e na internação."""
+    A = pd.concat([M, X]); uf = b.set_index("cod_ibge").uf; L = []
+    for lado, R in (("origem", T), ("destino", Q)):
+        for c in ("media", "alta"):
+            d = (A.groupby(lado)[c].sum().reindex(R.index).fillna(0) - R[c]); g = d.groupby(uf.reindex(R.index)); L.append(pd.DataFrame(dict(lado="residência" if lado == "origem" else "internação", complexidade=c, publicado=R[c].groupby(uf.reindex(R.index)).sum(), desvio_liquido=g.sum(), desvio_absoluto=g.apply(lambda v: v.abs().sum()), maior_desvio_municipal=g.apply(lambda v: v.abs().max()))).rename_axis("uf").reset_index())
+    return pd.concat(L, ignore_index=True)
 
 
 def municipios(b, M, X, T, H, cm):
@@ -110,7 +143,7 @@ def apac(b):
 
 
 def rodar():
-    b, M, T, Q, H, ign = dados(); v = pd.read_parquet(RAWD / "sih_valor_medio_2024.parquet").set_index("Complexidade"); cm = (v["Valor total"] / v["Internações"])[["Média complexidade", "Alta complexidade"]].to_numpy(); X, sai, ent = interestadual(b, M, T, Q); m = municipios(b, M, X, T, H, cm); R, C, cu = custos(b, M, X, T, cm)
+    b, M, T, Q, H, ign = dados(); v = pd.read_parquet(RAWD / "sih_valor_medio_2024.parquet").set_index("Complexidade"); cm = (v["Valor total"] / v["Internações"])[["Média complexidade", "Alta complexidade"]].to_numpy(); X, sai, ent = interestadual(b, M, T, Q); mg = margens(b, M, X, T, Q); assert mg.maior_desvio_municipal.max() < .01, "a matriz não reproduz os totais publicados"; salvar(mg, "sih_margens"); m = municipios(b, M, X, T, H, cm); R, C, cu = custos(b, M, X, T, cm)
     nome = b.set_index("cod_ibge"); nome = nome.municipio + "/" + nome.uf; P = M.groupby(["origem", "destino"], as_index=False)[["internacoes", "media", "alta"]].sum(); P["destino_pub"] = np.where((P.internacoes < MIN) & (P.origem != P.destino), 0, P.destino); P = P.groupby(["origem", "destino_pub"], as_index=False)[["internacoes", "media", "alta"]].sum().rename(columns={"destino_pub": "destino"})
     fe = T.internacoes.sub(M.groupby("origem").internacoes.sum(), fill_value=0).clip(lower=0); P = pd.concat([P, pd.DataFrame({"origem": fe.index, "destino": -1, "internacoes": fe.values})[fe.values > 0]]); P.loc[(P.alta < MIN) & (P.destino > 0) & (P.origem != P.destino), ["media", "alta"]] = np.nan
     P.insert(1, "nome_origem", P.origem.map(nome)); P.insert(3, "nome_destino", P.destino.map({**nome.to_dict(), 0: "Outras cidades do Estado (fluxos com menos de 5 internações)", -1: "Outro Estado"})); salvar(P, "sih_matriz_internacoes_2024"); salvar(m, "sih_municipios"); salvar(cu, "sih_custo_nao_residentes"); salvar(C, "sih_conferencia_realocacao"); salvar(R, "sih_custo_ajustado_municipios")

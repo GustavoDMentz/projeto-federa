@@ -1,0 +1,14 @@
+from comum import *; import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False}); T = pd.read_csv(S/"a05_modelos.csv").set_index("modelo"); D = pd.read_csv(S/"a05c_defasagens.csv")
+N = [("principal 2014-22", "Projeto: 2014 a 2022"), ("municipio x periodo (14-18/19-22)", "Só variação dentro de cada período"), ("tendencia municipal", "Com tendência de cada cidade"), ("2014-18", "Só 2014 a 2018"), ("2014-18 com tendencia", "2014 a 2018 com tendência"), ("2019-22", "Só 2019 a 2022")]
+R_ = [(b, T.loc[a, "ef_l_desp"], T.loc[a, "ep_l_desp"]) for a, b in N]+[(b, *D[(D.y == "l_desp") & (D.modelo == a)][["soma", "ep_soma"]].values[0]) for a, b in (("conjunto", "Soma de 3 anos"), ("tendencia", "Soma de 3 anos, com tendência"))]
+fg, ax = plt.subplots(figsize=(8, 3.8)); y = np.arange(len(R_))[::-1]
+for i, (n, e, s) in zip(y, R_): ax.plot([e-1.96*s, e+1.96*s], [i, i], color="#2f6f9f", lw=2); ax.plot(e, i, "o", color="#2f6f9f"); ax.text(4, i, f"{e:.2f}".replace(".", ","), va="center")
+ax.axvline(0, color="#888", lw=1); ax.set_yticks(y, [r[0] for r in R_]); ax.set_xlim(-.5, 4.4); ax.set_xlabel("Aumento da despesa para 10% a mais de FPM (%), com IC de 95%"); fg.tight_layout(); fg.savefig(S/"fig_despesa.png", dpi=160)
+G = [("1. Escala inevitável", [("Tamanho", "Custo"), ("Custo", "Gasto"), ("Tamanho", "FPM/hab"), ("Gasto", "Receita")], "Receita é consequência do gasto necessário.\nControlá-la apaga um efeito real."), ("2. Gasto segue o dinheiro", [("Tamanho", "FPM/hab"), ("FPM/hab", "Receita"), ("Receita", "Gasto")], "Receita é mediadora.\nControlá-la bloqueia o único caminho."), ("3. Os dois juntos", [("Tamanho", "Custo"), ("Custo", "Gasto"), ("Tamanho", "FPM/hab"), ("FPM/hab", "Receita"), ("Receita", "Gasto")], "Sem variação do FPM que não venha\ndo tamanho, não há separação."), ("4. Fator oculto", [("Tamanho", "FPM/hab"), ("FPM/hab", "Receita"), ("Receita", "Gasto"), ("Capacidade", "Receita"), ("Capacidade", "Gasto"), ("Tamanho", "Capacidade")], "Capacidade não medida afeta os dois.\nControlar receita cria outro viés.")]
+P_ = {"Tamanho": (0, 1), "Custo": (1, 2), "FPM/hab": (1, 0), "Receita": (2.1, 0), "Gasto": (3, 1), "Capacidade": (1.5, 2)}; fg, axs = plt.subplots(2, 2, figsize=(9.5, 6.4))
+for ax, (t, E, c) in zip(axs.flat, G):
+    for a, b in E: ax.annotate("", P_[b], P_[a], arrowprops=dict(arrowstyle="-|>", color="#555", shrinkA=24, shrinkB=24, lw=1.4))
+    for n in {x for e in E for x in e}: ax.text(*P_[n], n, ha="center", va="center", bbox=dict(boxstyle="round,pad=.35", fc="#fff" if n != "Capacidade" else "#eee", ec="#2f6f9f"))
+    ax.set_title(t, loc="left", weight="bold"); ax.text(1.5, -.95, c, ha="center", va="center", fontsize=9); ax.set_xlim(-.5, 3.5); ax.set_ylim(-1.3, 2.4); ax.axis("off")
+fg.tight_layout(); fg.savefig(S/"fig_diagramas.png", dpi=160)

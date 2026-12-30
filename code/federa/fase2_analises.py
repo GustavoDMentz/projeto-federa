@@ -117,9 +117,8 @@ def q3(k, c):
                                salto_medio_pago_pct=100 * (ac.coef_implicito.mean() / ab.coef_implicito.mean() - 1) if len(ab) and len(ac) else np.nan,
                                fpm_pc_abaixo=ab.cota_pc.mean(), fpm_pc_acima=ac.cota_pc.mean(),
                                valor_02_mediana_uf=.2 * x.groupby("uf").cota_unitaria_uf.first().median()))
-            h2 = .02 * L
-            contagem.append(dict(ano=ano, limiar=L, n_2pct_abaixo=int(((x["pop"] > L - h2) & (x["pop"] <= L)).sum()),
-                                 n_2pct_acima=int(((x["pop"] > L) & (x["pop"] <= L + h2)).sum())))
+            contagem.append(dict(ano=ano, limiar=L, n_2pct_abaixo=int(((x["pop"] >= (L + .5) * .98) & (x["pop"] <= L)).sum()),
+                                 n_2pct_acima=int(((x["pop"] > L) & (x["pop"] <= (L + .5) * 1.02)).sum())))
     t = pd.DataFrame(linhas); n = pd.DataFrame(contagem)
     # salto conjunto (limiares de coeficiente < 3,8): regressão linear local em log, inclinações por lado, cota estadual já retirada
     pool = []
@@ -143,6 +142,12 @@ def q3(k, c):
 
 
 # ------------------------------------------------------------------ 4
+def uniao_e_estado(p):
+    """Mediana municipal da parte da receita corrente que vem direto da União e do Estado (contas 1.7.1 e 1.7.2), sem Fundeb e outros repasses (correção C01, achado A01)."""
+    d = p.rec_transf_uniao_r + p.rec_transf_estados_r; ok = d.notna() & p.rec_corrente_bruta_r.notna(); g = pd.DataFrame(dict(c=p.cod_ibge, d=d, r=p.rec_corrente_bruta_r))[ok].groupby("c").sum(); r = g.d / g.r
+    return pd.DataFrame([dict(mediana=r.median(), p25=r.quantile(.25), p75=r.quantile(.75), municipios=len(r))])
+
+
 def q4(p, c):
     g = c.groupby("faixa", observed=True)
     f = lambda col, cond: g[col].apply(lambda s: 100 * cond(s.dropna()).mean())
@@ -237,11 +242,11 @@ def concentracao_nos_limites(series: dict):
 
     Sem concentração, os dois lados têm contagens parecidas. O teste binomial é descritivo: não aponta causa."""
     from scipy.stats import binomtest
-    L0 = np.array(fpm.LIMIARES); out = []
+    L0 = np.array(fpm.LIMIARES[:15]) + .5; out = []             # mesma definição da Fase VI: 15 primeiros limites, no meio entre o último habitante da faixa e o seguinte (correção C16, achado A08)
     for nome, x in series.items():
         x = np.asarray(x, float); x = x[~np.isnan(x)]
         for tipo, f in (("limites legais", 1.0), ("placebo x0,90", .9), ("placebo x0,95", .95), ("placebo x1,05", 1.05), ("placebo x1,10", 1.1)):
             for h in (.01, .02):
-                L = np.floor(L0 * f); a = int(sum(((x > l * (1 - h)) & (x <= l)).sum() for l in L)); b = int(sum(((x > l) & (x <= l * (1 + h))).sum() for l in L))
+                L = L0 * f; a = int(sum(((x >= l * (1 - h)) & (x <= l)).sum() for l in L)); b = int(sum(((x > l) & (x <= l * (1 + h))).sum() for l in L))
                 out.append(dict(populacao=nome, limites=tipo, janela_pct=100 * h, abaixo=a, acima=b, razao=b / a, p_binomial=binomtest(b, a + b).pvalue))
     return pd.DataFrame(out)

@@ -99,7 +99,7 @@ R$ de 2025, média de 2019 a 2025 sem 2023 (não há população oficial).
 
 ![FPM de um município com coeficiente 0,6, por Estado](figuras/f8_cota_por_estado.png)
 
-**Acúmulo no Censo 2022.** Somando os 17 limites, há {i0(ce.acima)} municípios até 2% acima e {i0(ce.abaixo)} até 2% abaixo. Na estimativa de 2021 eram {i0(es.acima)} e {i0(es.abaixo)}. Em limites falsos, deslocados 5% e 10%, os dois lados do Censo ficam parecidos (razão entre {d2(plc.razao.min())} e {d2(plc.razao.max())}). O padrão é forte, mas os dados não dizem a causa: pode vir de contestações, de esforço local maior para completar a coleta onde faltava pouco ou de outro mecanismo. Não autoriza acusar nenhum município.
+**Acúmulo no Censo 2022.** Somando os 15 primeiros limites, há {i0(ce.acima)} municípios até 2% acima e {i0(ce.abaixo)} até 2% abaixo. Na estimativa de 2021 eram {i0(es.acima)} e {i0(es.abaixo)}. Em limites falsos, deslocados 5% e 10%, os dois lados do Censo ficam parecidos (razão entre {d2(plc.razao.min())} e {d2(plc.razao.max())}). O padrão é forte, mas os dados não dizem a causa: pode vir de contestações, de esforço local maior para completar a coleta onde faltava pouco ou de outro mecanismo. Não autoriza acusar nenhum município.
 
 ![Municípios por distância ao limite de faixa](figuras/f9_concentracao_nos_limites.png)
 
@@ -108,7 +108,7 @@ R$ de 2025, média de 2019 a 2025 sem 2023 (não há população oficial).
 {md(dep.reset_index(), dict(faixa='Faixa', fpm_sobre_receita='FPM ÷ receita', transferencias_sobre_receita='Transferências ÷ receita', propria_sobre_receita='Própria ÷ receita', pct_municipios_fpm_acima_50='FPM > 50% da receita', pct_municipios_propria_abaixo_10='Própria < 10%'), dict(fpm_sobre_receita=pc, transferencias_sobre_receita=pc, propria_sobre_receita=pc, pct_municipios_fpm_acima_50=p1, pct_municipios_propria_abaixo_10=p1))}
 As duas últimas colunas são a proporção de municípios. As demais são do município mediano, com receitas brutas de 2019 a 2025.
 
-- No município mediano do país, {i0(100 * dep.transferencias_sobre_receita['Brasil'])}% da receita corrente vem de transferências, e em {i0(dep.pct_municipios_propria_abaixo_10['Brasil'])}% dos municípios a receita própria fica abaixo de 10%.
+- No município mediano do país, {i0(100 * dep.transferencias_sobre_receita['Brasil'])}% da receita corrente vem de transferências correntes de todas as origens ({i0(100 * r('p4_uniao_e_estado').mediana.iloc[0])}% diretamente da União e do Estado; o resto é quase todo Fundeb), e em {i0(dep.pct_municipios_propria_abaixo_10['Brasil'])}% dos municípios a receita própria fica abaixo de 10%.
 - A dependência do FPM é um traço das pequenas. A dependência de transferências em geral vai muito além delas: acima de 500 mil habitantes ainda é de {i0(100 * dep.transferencias_sobre_receita[p500])}%.
 
 ## 2.5 Concentração por faixa

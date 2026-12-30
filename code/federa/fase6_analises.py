@@ -155,13 +155,29 @@ def limites_falsos():
 
 
 def aleatorizacao(n=2000, janela=.01, semente=20261229):
-    """Janela muito estreita, tratada como sorteio: troca o lado dos municípios dentro de cada limite e ano, em bloco por município."""
-    g = np.random.default_rng(semente); L = []
+    """Janela muito estreita, tratada como sorteio (correção C08, achado A02).
+
+    Principal: troca as trajetórias inteiras (lado do limite em cada ano) entre municípios com o mesmo conjunto de limites e anos. Preserva a
+    ligação entre os anos de cada cidade e o que foi descrito desde o início: trocas dentro de limite e ano, em bloco por município.
+    Quem não tem outro município com o mesmo padrão fica fixo (`municipios_com_par`). As outras colunas são conferências, publicadas todas:
+    `p_dentro_limite_ano` troca linhas e ignora a ligação entre anos; `p_agrupado` é o teste usual com erro agrupado por município;
+    `p_versao_anterior` é o algoritmo da versão auditada, que embaralhava médias no país todo e quase nunca rejeitava."""
+    from scipy.stats import norm
+    L = []
     for b, d, ys in (("fiscal", amostra(D.ler("base_fiscal")), PRINC), ("social", amostra(D.ler("base_social")), ["l_exposicao"] + PSOC)):
         for y in ys:
-            q = d[(d.dist.abs() <= janela) & np.isfinite(d[y].astype(float)) & d[R.PRE].notna().all(axis=1)]; X = np.column_stack([R.dummies(q.uf, q.ano.astype(str), q.limite.astype(str)), ((q[R.PRE] - q[R.PRE].mean()) / q[R.PRE].std()).values]); M = np.eye(len(q)) - X @ np.linalg.pinv(X); e = M @ q[y].astype(float).values
-            m = pd.DataFrame(dict(c=q.cod_ibge.values, a=q.acima.values.astype(float))); s = m.groupby("c").a.mean(); cod, idx = np.unique(m.c, return_inverse=True); v = s.loc[cod].values
-            est = lambda A: (e @ A) / np.einsum("ij,ij->j", A, M @ A); real = float(est(m.a.values[:, None])[0]); perm = np.stack([v[g.permutation(len(v))][idx] for _ in range(n)], axis=1); p = est(perm); L.append(dict(bloco=b, variavel=y, nome=nomes(y), janela_pct=100 * janela, diferenca=real, p_permutacao=(1 + (np.abs(p) >= abs(real)).sum()) / (n + 1), n=len(q), municipios=len(cod)))
+            g = np.random.default_rng(semente); q = d[(d.dist.abs() <= janela) & np.isfinite(d[y].astype(float)) & d[R.PRE].notna().all(axis=1)].sort_values(["cod_ibge", "ano"]).reset_index(drop=True)
+            X = np.column_stack([R.dummies(q.uf, q.ano.astype(str), q.limite.astype(str)), ((q[R.PRE] - q[R.PRE].mean()) / q[R.PRE].std()).values]); U, sv, _ = np.linalg.svd(X, full_matrices=False); U = U[:, sv > 1e-9 * sv[0]]; res = lambda A: A - U @ (U.T @ A)
+            e = res(q[y].astype(float).values); a = q.acima.values.astype(float); c = pd.factorize(q.cod_ibge)[0]; G = c.max() + 1; estr = q.limite.astype(str) + "_" + q.ano.astype(str); est = lambda A: (e @ (B := res(A))) / np.einsum("ij,ij->j", B, B); real = float(est(a[:, None])[0]); p = lambda A: (1 + (np.abs(est(A)) >= abs(real) - 1e-12).sum()) / (n + 1)
+            pad = estr.groupby(c).agg("|".join); lin = [np.flatnonzero(c == j) for j in range(G)]; T = np.repeat(a[:, None], n, 1)
+            for J in pad.groupby(pad).indices.values():
+                if len(J) < 2: continue
+                O = np.stack([a[lin[j]] for j in J]); I = np.stack([lin[j] for j in J])
+                for r in range(n): T[I, r] = O[g.permutation(len(J))]
+            S = np.empty((len(q), n))
+            for i in estr.groupby(estr).indices.values(): S[i] = np.stack([a[i][g.permutation(len(i))] for _ in range(n)], 1)
+            v = np.bincount(c, a) / np.bincount(c); V = np.stack([v[g.permutation(G)][c] for _ in range(n)], 1); w = res(a); ep = (np.bincount(c, w * (e - real * w)) ** 2).sum() ** .5 / (w @ w) * (G / (G - 1)) ** .5
+            L.append(dict(bloco=b, variavel=y, nome=nomes(y), janela_pct=100 * janela, diferenca=real, p_permutacao=p(T), p_dentro_limite_ano=p(S), p_agrupado=2 * (1 - norm.cdf(abs(real / ep))), p_versao_anterior=p(V), n=len(q), municipios=G, municipios_com_par=int((pad.map(pad.value_counts()) > 1).sum())))
     D.salvar(pd.DataFrame(L), "aleatorizacao_local")
 
 
