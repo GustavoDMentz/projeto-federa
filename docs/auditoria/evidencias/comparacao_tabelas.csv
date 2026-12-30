@@ -1,0 +1,211 @@
+tabela,situacao,colunas,celulas,maior_mudanca_relativa,detalhe
+processed/base_municipal_consolidada.parquet,igual,0.0,0.0,,
+processed/cobertura_variaveis.parquet,igual,0.0,0.0,,
+processed/fase2/cenarios_municipios.parquet,igual,0.0,0.0,,
+processed/fase2/cenarios_por_estado.parquet,igual,0.0,0.0,,
+processed/fase2/cenarios_por_faixa.parquet,igual,0.0,0.0,,
+processed/fase2/cenarios_resumo.parquet,igual,0.0,0.0,,
+processed/fase2/cenarios_sensibilidade.parquet,mudou,1.0,2.0,1.0,erro_no_total_reais
+processed/fase2/coeficientes_implicitos.parquet,igual,0.0,0.0,,
+processed/fase2/conferencia_regra_vs_pago.parquet,igual,0.0,0.0,,
+processed/fase2/declaracoes_anomalas_excluidas.parquet,igual,0.0,0.0,,
+processed/fase2/fpm_mensal_2018_2026.parquet,igual,0.0,0.0,,
+processed/fase2/indicadores_municipais.parquet,igual,0.0,0.0,,
+processed/fase2/ligacao_nomes_tesouro.parquet,igual,0.0,0.0,,
+processed/fase2/p1_fpm_por_habitante_ano.parquet,igual,0.0,0.0,,
+processed/fase2/p1_fpm_por_habitante_faixa.parquet,igual,0.0,0.0,,
+processed/fase2/p2_capacidade_faixa.parquet,igual,0.0,0.0,,
+processed/fase2/p2_modelos.parquet,igual,0.0,0.0,,
+processed/fase2/p3_acima_da_regra.parquet,igual,0.0,0.0,,
+processed/fase2/p3_concentracao_nos_limites.parquet,mudou,4.0,276.0,0.5887152548561719,"abaixo, acima, razao, p_binomial"
+processed/fase2/p3_contagem_nos_limiares.parquet,mudou,1.0,6.0,0.08333333333333333,n_2pct_acima
+processed/fase2/p3_cota_por_estado.parquet,igual,0.0,0.0,,
+processed/fase2/p3_limiares.parquet,igual,0.0,0.0,,
+processed/fase2/p3_salto_conjunto.parquet,igual,0.0,0.0,,
+processed/fase2/p3_situacao.parquet,igual,0.0,0.0,,
+processed/fase2/p4_dependencia_ano.parquet,igual,0.0,0.0,,
+processed/fase2/p4_dependencia_faixa.parquet,igual,0.0,0.0,,
+processed/fase2/p4_dependencia_municipios.parquet,igual,0.0,0.0,,
+processed/fase2/p4_uniao_e_estado.parquet,nova,,,,
+processed/fase2/p5_concentracao.parquet,igual,0.0,0.0,,
+processed/fase2/p6_custo_faixa.parquet,igual,0.0,0.0,,
+processed/fase2/p6_elasticidades.parquet,igual,0.0,0.0,,
+processed/fase2/p6_excesso_e_parte_fixa.parquet,igual,0.0,0.0,,
+processed/fase2/p6_parte_fixa.parquet,mudou,1.0,1.0,6.9656758237298766e-06,fixo_ic_sup
+processed/fase2/p7_cobertura_faixa.parquet,igual,0.0,0.0,,
+processed/fase2/p7_modelos_painel.parquet,igual,0.0,0.0,,
+processed/fase3/base_analise_fase3.parquet,igual,0.0,0.0,,
+processed/fase3/concordancia_metodos.parquet,igual,0.0,0.0,,
+processed/fase3/custo_escala.parquet,igual,0.0,0.0,,
+processed/fase3/custo_por_funcao.parquet,igual,0.0,0.0,,
+processed/fase3/dea_segunda_etapa.parquet,igual,0.0,0.0,,
+processed/fase3/dea_sensibilidade.parquet,igual,0.0,0.0,,
+processed/fase3/decomposicao_sobreposicao.parquet,igual,0.0,0.0,,
+processed/fase3/diferencial_base_populacional.parquet,nova,,,,
+processed/fase3/diferencial_modelos.parquet,nova,,,,
+processed/fase3/diferencial_mundos_simulados.parquet,nova,,,,
+processed/fase3/diferencial_receita_e_gasto.parquet,nova,,,,
+processed/fase3/diferencial_suporte.parquet,nova,,,,
+processed/fase3/eficiencia_municipios.parquet,igual,0.0,0.0,,
+processed/fase3/eficiencia_por_faixa.parquet,igual,0.0,0.0,,
+processed/fase3/espacial_modelos.parquet,igual,0.0,0.0,,
+processed/fase3/espacial_moran.parquet,igual,0.0,0.0,,
+processed/fase3/estabilidade_posicoes.parquet,igual,0.0,0.0,,
+processed/fase3/gam_ajuste.parquet,igual,0.0,0.0,,
+processed/fase3/gam_curvas.parquet,igual,0.0,0.0,,
+processed/fase3/gam_retorno_marginal.parquet,igual,0.0,0.0,,
+processed/fase3/hierarquico.parquet,igual,0.0,0.0,,
+processed/fase3/hierarquico_estados.parquet,igual,0.0,0.0,,
+processed/fase3/ips_dicionario_sobreposicao.parquet,igual,0.0,0.0,,
+processed/fase3/ips_reproducao_componentes.parquet,igual,0.0,0.0,,
+processed/fase3/porte_faixas.parquet,igual,0.0,0.0,,
+processed/fase3/reg_coeficientes.parquet,igual,0.0,0.0,,
+processed/fase3/reg_gasto.parquet,igual,0.0,0.0,,
+processed/fase3/retornos_blocos.parquet,igual,0.0,0.0,,
+processed/fase3/retornos_formas.parquet,igual,0.0,0.0,,
+processed/fase3/retornos_trechos.parquet,igual,0.0,0.0,,
+processed/fase3/sens_faixa_comum_de_gasto.parquet,igual,0.0,0.0,,
+processed/fase3/sens_janela_2023_2025.parquet,igual,0.0,0.0,,
+processed/fase3/sfa_modelos.parquet,igual,0.0,0.0,,
+processed/fase4/apac_municipios.parquet,igual,0.0,0.0,,
+processed/fase4/apac_resumo.parquet,igual,0.0,0.0,,
+processed/fase4/base_regional.parquet,igual,0.0,0.0,,
+processed/fase4/concentracao_destinos.parquet,igual,0.0,0.0,,
+processed/fase4/conferencia_realocacao.parquet,igual,0.0,0.0,,
+processed/fase4/custo_ajustado_municipios.parquet,igual,0.0,0.0,,
+processed/fase4/custo_nao_residentes.parquet,igual,0.0,0.0,,
+processed/fase4/custo_porte_ajustado.parquet,igual,0.0,0.0,,
+processed/fase4/dependencia_saude.parquet,igual,0.0,0.0,,
+processed/fase4/matriz_pendular_censo2010.parquet,igual,0.0,0.0,,
+processed/fase4/matriz_saude_ensino_regic2018.parquet,igual,0.0,0.0,,
+processed/fase4/polos_gasto.parquet,igual,0.0,0.0,,
+processed/fase4/resumo_faixas.parquet,igual,0.0,0.0,,
+processed/fase4/saldos_servicos.parquet,igual,0.0,0.0,,
+processed/fase4/sens_definicao_polo.parquet,igual,0.0,0.0,,
+processed/fase4/sih_conferencia.parquet,igual,0.0,0.0,,
+processed/fase4/sih_conferencia_realocacao.parquet,mudou,2.0,12.0,0.3006442154534035,"realocada_bi, sem_origem_bi"
+processed/fase4/sih_confronto_estimativa.parquet,mudou,1.0,2.0,0.0005398110661270962,valor
+processed/fase4/sih_custo_ajustado_municipios.parquet,mudou,7.0,38631.0,0.10016765133898217,"internações reais, bruto, principal, internações reais, líquido, principal, internações reais, bruto, todos os hospitais, internações reais, líquido, todos os hospitais, internações reais, bruto, por número de internações, internações reais, líquido, por número de internações, tudo junto, internações reais"
+processed/fase4/sih_custo_nao_residentes.parquet,mudou,5.0,15902.0,9.243195201850575,"parcela_nao_residentes, bruto_de_fora_mi, bruto_usado_fora_mi, liquido_de_fora_mi, liquido_usado_fora_mi"
+processed/fase4/sih_custo_porte.parquet,mudou,4.0,174.0,0.029137713859081087,"dif_pct, ic_inf, ic_sup, mediana"
+processed/fase4/sih_faixas.parquet,mudou,6.0,43.0,0.16806666123395794,"pct_outro_estado, km_mediana, pct_de_fora, bruto_de_fora_bi, bruto_usado_fora_bi, saldo_por_hab"
+processed/fase4/sih_gestor.parquet,igual,0.0,0.0,,
+processed/fase4/sih_margens.parquet,nova,,,,
+processed/fase4/sih_matriz_internacoes_2024.parquet,igual,0.0,0.0,,
+processed/fase4/sih_mudancas_estados.parquet,nova,,,,
+processed/fase4/sih_mudancas_municipios.parquet,nova,,,,
+processed/fase4/sih_municipios.parquet,mudou,12.0,22498.0,1000000000.0121027,"outro_estado, recebe_de_fora, recebe_alta_de_fora, internacoes_na_cidade, pct_de_fora, saldo, principal_destino, cod_principal"
+processed/fase4/sih_papel_regional.parquet,igual,0.0,0.0,,
+processed/fase4/sih_polos_gasto.parquet,mudou,3.0,12.0,0.033063802430372914,"dif, ic_inf, ic_sup"
+processed/fase4/sih_validacao_matrizes.parquet,nova,,,,
+processed/fase4/sih_validacao_totais.parquet,nova,,,,
+processed/fase4/suposicao_fracao_fora.parquet,igual,0.0,0.0,,
+processed/fase4/validacao_fontes.parquet,igual,0.0,0.0,,
+processed/fase5/anos_fiscais_excluidos.parquet,igual,0.0,0.0,,
+processed/fase5/base_rankings.parquet,mudou,15.0,50025.0,347.2429090399278,"parcela_nao_residentes, sai_bruto, entra_bruto, saldo_bruto, sai_liquido, entra_liquido, saldo_liquido, saldo_tudo"
+processed/fase5/cidades_parecidas.parquet,igual,0.0,0.0,,
+processed/fase5/cobertura.parquet,igual,0.0,0.0,,
+processed/fase5/comparacao_direta_quatro_cidades.parquet,mudou,1.0,1.0,0.0012690355329949248,prob_a_acima_de_b
+processed/fase5/conferencia_nomes.parquet,igual,0.0,0.0,,
+processed/fase5/efeito_uso_regional.parquet,mudou,2.0,5.0,0.03225806451612903,"troca_mediana, sobe_pct"
+processed/fase5/fichas_top20.parquet,mudou,10.0,85.0,0.5879784279967303,"recursos_moradores, sai_bruto, entra_bruto, r4_pos_sup, r5_escore, r5_posicao, r5_pos_sup, pct_de_fora"
+processed/fase5/folga_dos_pesos.parquet,igual,0.0,0.0,,
+processed/fase5/incerteza_ips_por_origem.parquet,igual,0.0,0.0,,
+processed/fase5/municipios_sem_ranking.parquet,igual,0.0,0.0,,
+processed/fase5/oscilacao_por_porte.parquet,igual,0.0,0.0,,
+processed/fase5/porte_nos_rankings.parquet,mudou,3.0,8.0,0.008771929824561356,"pct_no_quinto_superior, ic_inf, percentil_mediano"
+processed/fase5/quadro_municipios.parquet,mudou,11.0,20677.0,9.243195201850712,"recursos_moradores, sai_bruto, entra_bruto, r4_pos_inf, r4_pos_sup, r5_escore, r5_posicao, r5_pos_inf"
+processed/fase5/ranking_1_estadual.parquet,igual,0.0,0.0,,
+processed/fase5/ranking_1_nacional.parquet,igual,0.0,0.0,,
+processed/fase5/ranking_2_estadual.parquet,igual,0.0,0.0,,
+processed/fase5/ranking_2_nacional.parquet,igual,0.0,0.0,,
+processed/fase5/ranking_3_estadual.parquet,igual,0.0,0.0,,
+processed/fase5/ranking_3_nacional.parquet,igual,0.0,0.0,,
+processed/fase5/ranking_4_estadual.parquet,igual,0.0,0.0,,
+processed/fase5/ranking_4_nacional.parquet,igual,0.0,0.0,,
+processed/fase5/ranking_5_estadual.parquet,mudou,8.0,8789.0,4.25,"cod_ibge, municipio, porte, escore, pos_uf_inf, pos_uf_sup, faixa_posicao_uf, posicao_nacional"
+processed/fase5/ranking_5_nacional.parquet,mudou,12.0,23901.0,251000000.0,"cod_ibge, municipio, uf, porte, escore, pos_inf, pos_sup, pos_mediana"
+processed/fase5/resumo_confianca.parquet,mudou,8.0,11.0,0.0019267822736030828,"largura_top20, permanencia_quinto_superior, permanencia_top20, correlacao_mediana, quinto superior, com segurança, acima do meio, sem posição definida, abaixo do meio"
+processed/fase5/resumo_estados.parquet,mudou,1.0,2.0,0.06666666666666658,r5_no_quinto_superior_pct
+processed/fase5/sensibilidade.parquet,mudou,8.0,29.0,0.03571428571428581,"spearman, troca_mediana, troca_mediana_pct, no_quinto_superior_nos_dois, pos_alto_alegre_rs, pos_presidente_lucena, pos_curitiba, pos_porto_alegre"
+processed/fase5/top20_componentes.parquet,igual,0.0,0.0,,
+processed/fase5/top20_indicadores.parquet,igual,0.0,0.0,,
+processed/fase6/aleatorizacao_local.parquet,forma mudou,,,,"(13, 8) -> (13, 12)"
+processed/fase6/base_anual.parquet,igual,0.0,0.0,,
+processed/fase6/base_fiscal.parquet,mudou,4.0,65151.0,1130194347518.5261,"pessoal_pc, custeio_pc, l_pessoal, pct_pessoal"
+processed/fase6/base_social.parquet,igual,0.0,0.0,,
+processed/fase6/coeficientes_2008_2025.parquet,igual,0.0,0.0,,
+processed/fase6/coeficientes_tcu.parquet,nova,,,,
+processed/fase6/coeficientes_tcu_resumo.parquet,nova,,,,
+processed/fase6/comparacao_periodos.parquet,mudou,6.0,96.0,1.604470079950188,"estimativa, ep, ic_inf, ic_sup, p_valor, municipios"
+processed/fase6/continuidade_covariaveis.parquet,igual,0.0,0.0,,
+processed/fase6/declaracoes_anomalas_2014_2018.parquet,igual,0.0,0.0,,
+processed/fase6/densidade_limites_falsos.parquet,igual,0.0,0.0,,
+processed/fase6/densidade_por_ano.parquet,igual,0.0,0.0,,
+processed/fase6/despesa_antecipacao.parquet,nova,,,,
+processed/fase6/despesa_defasagens.parquet,nova,,,,
+processed/fase6/despesa_entre_periodos.parquet,nova,,,,
+processed/fase6/despesa_familia.parquet,nova,,,,
+processed/fase6/despesa_mundos_simulados.parquet,nova,,,,
+processed/fase6/dinamica_mesma_cidade.parquet,mudou,6.0,48.0,0.45834247377217874,"efeito_10pct, ep, ic_inf, ic_sup, p_valor, n"
+processed/fase6/efeito_fixo_por_grupo.parquet,igual,0.0,0.0,,
+processed/fase6/entrega_das_contas.parquet,igual,0.0,0.0,,
+processed/fase6/equivalencia.parquet,nova,,,,
+processed/fase6/familias_de_testes.parquet,nova,,,,
+processed/fase6/limites_falsos_rdd.parquet,igual,0.0,0.0,,
+processed/fase6/limites_falsos_serra.parquet,mudou,9.0,575.0,97.99627393193006,"efeito_10pct, ep, ic_inf, ic_sup, p_valor, F_primeiro_estagio, n, media"
+processed/fase6/persistencia_do_salto.parquet,igual,0.0,0.0,,
+processed/fase6/populacoes_referencia.parquet,igual,0.0,0.0,,
+processed/fase6/previa_final_municipios.parquet,igual,0.0,0.0,,
+processed/fase6/previa_final_resumo.parquet,igual,0.0,0.0,,
+processed/fase6/rdd_efeitos.parquet,mudou,12.0,24.0,1.5622370831182344,"efeito, efeito_corrigido, ep, ic_inf, ic_sup, p_valor, janela, n_abaixo"
+processed/fase6/rdd_reais_por_real.parquet,mudou,5.0,41.0,1.4479112409114931,"reais, ep, ic_inf, ic_sup, media"
+processed/fase6/regras_transicao.parquet,igual,0.0,0.0,,
+processed/fase6/resultados_anuais.parquet,igual,0.0,0.0,,
+processed/fase6/robustez_rdd.parquet,mudou,12.0,192.0,1.3354773304732395,"efeito, efeito_corrigido, ep, ic_inf, ic_sup, p_valor, janela, n_abaixo"
+processed/fase6/serra_anual_sem_2009_2010.parquet,igual,0.0,0.0,,
+processed/fase6/serra_covariaveis.parquet,igual,0.0,0.0,,
+processed/fase6/serra_efeito_fixo.parquet,mudou,9.0,16.0,0.2868278483467703,"efeito_10pct, ep, ic_inf, ic_sup, p_valor, F_primeiro_estagio, n, media"
+processed/fase6/serra_efeitos.parquet,mudou,11.0,165.0,23.97174656993059,"efeito_10pct, ep, ic_inf, ic_sup, p_valor, F_primeiro_estagio, n, media"
+processed/fase6/serra_por_porte_e_ano.parquet,igual,0.0,0.0,,
+processed/fase6/serra_reais_por_real.parquet,mudou,5.0,50.0,0.45720653727351845,"reais, ep, ic_inf, ic_sup, media"
+processed/fase7/base_fase7.parquet,igual,0.0,0.0,,
+processed/fase7/compartilhar_municipios.parquet,igual,0.0,0.0,,
+processed/fase7/compartilhar_resumo.parquet,igual,0.0,0.0,,
+processed/fase7/compartilhar_sensibilidade.parquet,igual,0.0,0.0,,
+processed/fase7/economias_quadro.parquet,mudou,1.0,5.0,0.018044315669147177,muda_de_maos_bi
+processed/fase7/escala_elasticidades.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_alcance_da_fase6.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_crescimento_real.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_escala_de_empate.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_fundeb.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_municipios.parquet,mudou,2.0,2249.0,1.0,"ganha_pct_sorteios_com_escala, situacao_com_escala"
+processed/fase7/fpm_outros_criterios.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_perdas_por_denominador.parquet,nova,,,,
+processed/fase7/fpm_por_estado.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_por_faixa.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_por_pobreza.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_resumo.parquet,igual,0.0,0.0,,
+processed/fase7/fpm_sorteio_pesos.parquet,mudou,12.0,12.0,0.08106535232517949,"sempre_ganham, sempre_perdem, depende, var_ate5mil_p2_5, var_ate5mil_mediana, var_ate5mil_p97_5, var_ate5mil_max, ganham_max"
+processed/fase7/fusao_emancipacoes.parquet,nova,,,,
+processed/fase7/fusao_incerteza_conjunta.parquet,nova,,,,
+processed/fase7/fusao_limiares.parquet,nova,,,,
+processed/fase7/fusao_metricas.parquet,nova,,,,
+processed/fase7/fusao_municipios.parquet,igual,0.0,0.0,,
+processed/fase7/fusao_pec188_criterio.parquet,igual,0.0,0.0,,
+processed/fase7/fusao_por_funcao.parquet,igual,0.0,0.0,,
+processed/fase7/fusao_referencia_externa.parquet,igual,0.0,0.0,,
+processed/fase7/fusao_resumo.parquet,igual,0.0,0.0,,
+processed/fase7/fusao_servicos_extremos.parquet,nova,,,,
+processed/fase7/fusao_unidades.parquet,nova,,,,
+processed/fase7/fusao_valor_presente.parquet,nova,,,,
+processed/fase7/gradual_ano_a_ano.parquet,igual,0.0,0.0,,
+processed/fase7/gradual_municipios.parquet,igual,0.0,0.0,,
+processed/fase7/gradual_passado.parquet,igual,0.0,0.0,,
+processed/fase7/gradual_tempo_ate_igualar.parquet,igual,0.0,0.0,,
+processed/fase7/gradual_trajetorias.parquet,igual,0.0,0.0,,
+processed/fase7/polos_municipios.parquet,mudou,20.0,90013.0,345.4240034871845,"C1_uso_liquido_recebe, C1_uso_liquido_paga, C1_uso_liquido_saldo, C1_uso_liquido_saldo_pct_receita, C2_uso_bruto_recebe, C2_uso_bruto_paga, C2_uso_bruto_saldo, C2_uso_bruto_saldo_pct_receita"
+processed/fase7/polos_por_faixa.parquet,mudou,5.0,189.0,0.8890788476077018,"saldo_bi, ganham, perdem, saldo_hab, saldo_pct_receita"
+processed/fase7/polos_resumo.parquet,mudou,15.0,68.0,0.044444444444444446,"movimentado_bi, pct_do_fpm, saldo_que_muda_de_maos_bi, ganham, perdem, pop_ganha_mi, polos_que_ganham, parte_dos_polos_no_ganho_pct"
+processed/fase7/polos_sensibilidade.parquet,mudou,5.0,37.0,0.019130434782608695,"saldo_que_muda_de_maos_bi, ganham, perdem, mesmo_sinal_da_conta_principal_pct, saldo_ate5mil_hab"
+processed/painel_municipal_anual.parquet,igual,0.0,0.0,,

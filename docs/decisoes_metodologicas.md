@@ -120,3 +120,16 @@
 9. **Grupos e fusões:** vizinhas na malha do IBGE, mesmo Estado, da menor para a maior. Fusão pela regra pura do FPM antes e depois. Regra da PEC 188/2019 (arquivada) com IPTU, ISS e ITBI de 2025.
 10. **Polos:** contas bruta e líquida da Fase IV. "Cidades parecidas": regressão do gasto próprio em saúde nas cidades que não são polo; a curva da população para em 500 mil.
 11. **Efeitos:** os da Fase VI só para 8.490 a 61.128 habitantes e mudança de até 33% no FPM. Nenhum efeito social simulado.
+
+# Decisões metodológicas — revisão pós-auditoria (29/12/2026)
+
+1. **Internações entre Estados (C06):** ajuste separado para média e alta complexidade, com as margens fechando na origem e no destino. Células de até 0,01 internação saem e o ajuste é refeito. Os pares reais, dos arquivos reduzidos do SIH, servem para validar e não são publicados.
+2. **Sorteio local (C08):** troca trajetórias inteiras entre cidades com os mesmos limites e anos. As outras formas são publicadas ao lado, inclusive a antiga.
+3. **Pessoal (C09):** sem a parte intraorçamentária, no mesmo perímetro da despesa total. Linha intra ausente em declaração entregue vale zero.
+4. **Despesa (C11):** nenhum modelo é tratado como definitivo. A família inteira é publicada, com o caráter exploratório marcado.
+5. **Controles por receita, FPM ou população (C13):** mostrados só para explicar por que não decompõem a diferença de gasto.
+6. **Fusões (C04, C14):** seis contas separadas, valor presente a 3%, 5% e 8% e dois tipos de limiar. Nenhuma é chamada de previsão.
+7. **Limites do FPM (C16):** a Fase II usa os 15 primeiros limites e o ponto entre o último habitante da faixa e o seguinte, como a Fase VI.
+8. **Pesos sorteados (C16):** cada critério volta a somar 1 depois do custo de escala, como nos cenários fixos.
+9. **Coeficientes (C18):** o deduzido do pagamento continua na conta principal. O oficial do TCU entra como conferência e como variante.
+10. **Classes de evidência:** fato descritivo; associação; causal, sob hipóteses; causal provisório; simulação condicional; hipótese exploratória; não identificado.

@@ -1,0 +1,36 @@
+# Matriz de resolução das 22 correções
+
+C01 a C22 seguem a ordem do plano do contraditório. A01 a A14 são os achados do parecer; N1 a N11, os do contraditório.
+
+- **Implementada e validada:** 17
+- **Implementada parcialmente:** 3
+- **Bloqueada por ausência de dados:** 2
+- **Não implementada por limitação metodológica:** 0
+- **Desnecessária:** 0
+
+"Implementada" quer dizer que o texto, o cálculo e o teste mudaram. **Não quer dizer que o problema científico foi resolvido:** C11 e C13 mostram melhor uma limitação que continua existindo.
+
+| Correção | Achados | Tipo | O que era | Situação | Resultado e evidência | Onde no código | Teste |
+|:---|:---|:---|:---|:---|:---|:---|:---|
+| C01 | A01 | Comunicação | Corrigir a frase dos 88% | Implementada e validada | 73,1% vêm direto da União e do Estado; 88,4% somam todas as transferências. Corrigido no executivo e na Fase II | `fase2_analises.uniao_e_estado`; `executivo_relatorio.py` | test_C01 |
+| C02 | A09 | Comunicação | Trocar 'não melhora' por 'não detectada', com intervalo | Implementada e validada | Executivo, README, painel e Fases VI e VII. Quadro com o menor efeito visível e a margem de equivalência | `fase6_pos_auditoria.equivalencia` | test_linguagem |
+| C03 | A06 | Comunicação | Retirar 'menos eficientes' | Implementada e validada | Os 85% ficam como associação. A Fase III passa a dizer que a eficiência não está identificada | `fase3_relatorio.py` | test_linguagem |
+| C04 | A11 | Contábil e conceitual | Retirar o valor único das fusões | Implementada e validada | Seis contas separadas no executivo, na Fase VII e no painel | `fase7_pos_auditoria.metricas` | test_C04 |
+| C05 | N2 | Bibliográfico | Citar Lima e Leite por inteiro | Implementada e validada | Todas as áreas publicadas, com as duas sem efeito detectado. Retirada a frase que usava o estudo como apoio | `fase7_pos_auditoria.emancipacoes` | test_C05 |
+| C06 | A03, N10 | Computacional | Matriz interestadual por complexidade | Implementada e validada | Totais fecham em todas as cidades, na origem e no destino. **Validada nos totais; os pares continuam estimativa** e só 63% caem no lugar certo | `fase4_sih.interestadual` e `margens` | test_C06 (2) |
+| C07 | A03 | Computacional | Refazer as simulações de polos | Implementada e validada | Saldos mudam até 1,8% no total de cada regra; os 412 polos são os mesmos | `fase7_polos.py` (sem mudança de código) | test_fase7 |
+| C08 | A02, N7 | Inferência | Refazer o sorteio local | Implementada e validada | Trajetórias inteiras dentro de limite e ano. O p da despesa vai de 0,24 a 0,12. As quatro formas são publicadas | `fase6_analises.aleatorizacao` | test_C08 (2) |
+| C09 | A04 | Contábil e conceitual | Pessoal no mesmo perímetro da despesa | Implementada e validada | Efeito na fatia de −0,43 a −0,40 p.p. | `fase6_dados.base_fiscal` | test_C09 |
+| C10 | A14 | Computacional | Refazer o manifesto | Implementada e validada | Gerado por programa depois da última edição, com opção de conferência | `code/gerar_manifesto.py` | `--conferir` |
+| C11 | A05, N1 | Identificação | Publicar a família de modelos da despesa | Implementada e validada | 28 especificações, dentro e entre períodos, defasagens, limites de inferência. **O problema de identificação continua aberto** | `fase6_pos_auditoria.familia` | test_C11 |
+| C12 | A05, N1 | Identificação | Investigar a emenda de 2018 e 2019 | Implementada parcialmente | Testados: despesa por natureza, só plano antigo ou novo, cortes vizinhos, sem protegidas pela LC 165. Nada separa resposta lenta, troca contábil e proteção | `fase6_pos_auditoria.entre_periodos` | test_C11 |
+| C13 | A06, N3 | Identificação | Não usar receita ou FPM como decomposição | Implementada e validada | Seção 3.1 da Fase III: suporte, identidade, mundos simulados e quatro histórias causais | `fase3_pos_auditoria.py` | test_linguagem |
+| C14 | A11, N5, N6 | Metodológica | Valor presente, reestimação conjunta, Câmara após o mandato | Implementada e validada | Dois limiares: 2,9% no 10º ano; 2,2% a 2,7% em valor presente | `fase7_pos_auditoria.py` | test_C04 |
+| C15 | A07, A09 | Inferência | Declarar famílias de testes e margens antes | Implementada parcialmente | Famílias e protocolo prontos. As margens de equivalência dependem de uma escolha de quem mantém o projeto | `protocolo_prospectivo.md` | não se aplica |
+| C16 | A08, A13 | Metodológica | Uniformizar pesos, denominadores e janela | Implementada e validada | Menor queda de 41,77% a 41,89%; três denominadores publicados; Fases II e VI com a mesma janela | `fase7_fpm.sorteio_pesos`; `fase2_analises.py` | test_C16 |
+| C17 | A12 | Metodológica | Uma linha por unidade fundida | Implementada e validada | Tabela `fusao_unidades`, com chave única | `fase7_pos_auditoria.unidades` | test_C17 |
+| C18 | A10 | Novos dados | Anexos do TCU de 2014 a 2022 | Implementada e validada | Estava bloqueada; as planilhas oficiais foram obtidas. 99,6% a 99,9% iguais de 2014 a 2022, e o resultado não muda com o coeficiente oficial | `tcu.py`; `raw/tcu/` | test_C18 |
+| C19 | A11 | Novos dados | Rais e custos de deslocamento | Bloqueada por ausência de dados | Não coletados. Sem eles, transição e padronização salarial continuam suposições | nenhum | não se aplica |
+| C20 | A09 | Novos dados | Ideb por ano | Bloqueada por ausência de dados | O servidor do Inep não respondeu | nenhum | não se aplica |
+| C21 | A05, A07 | Teste adicional | Reservar dados futuros para confirmar | Implementada parcialmente | Protocolo registrado antes das contas de 2026. A confirmação só virá com três exercícios válidos | `protocolo_prospectivo.md` | não se aplica |
+| C22 | A03 | Teste adicional | Testar as somas na matriz real | Implementada e validada | Confere as 27 UFs, duas complexidades e os dois lados, com os dados reais | `test_pos_auditoria.py` | test_C06 (2) |

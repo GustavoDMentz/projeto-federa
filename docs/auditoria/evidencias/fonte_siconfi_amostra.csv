@@ -32,7 +32,7 @@ Todos os Estados,1303106,2021,rec_transf_correntes,108980867.97,108980867.97,igu
 Todos os Estados,1303106,2021,rec_tributaria_propria,1845721.06,1845721.06,igual
 Todos os Estados,1303106,2021,rec_transf_uniao,67048852.76,67048852.76,igual
 Todos os Estados,1303106,2021,rec_transf_estados,18514237.64,18514237.64,igual
-Todos os Estados,1303106,2021,fpm_bruto,29496217.08,27245193.36,diferente
+Todos os Estados,1303106,2021,fpm_bruto,29496217.08,29496217.08,igual
 Todos os Estados,1303106,2021,desp_pessoal_liq,54200667.72,54200667.72,igual
 Todos os Estados,1303106,2021,desp_pessoal_intra_liq,,,ausente nos dois
 Todos os Estados,1303106,2021,desp_investimentos_liq,10192112.24,10192112.24,igual
@@ -46,7 +46,7 @@ Todos os Estados,1600055,2018,rec_transf_correntes,17219299.64,17219299.64,igual
 Todos os Estados,1600055,2018,rec_tributaria_propria,290230.11,290230.11,igual
 Todos os Estados,1600055,2018,rec_transf_uniao,7349211.78,7349211.78,igual
 Todos os Estados,1600055,2018,rec_transf_estados,5178188.78,5178188.78,igual
-Todos os Estados,1600055,2018,fpm_bruto,4447810.4399999995,4065055.55,diferente
+Todos os Estados,1600055,2018,fpm_bruto,4447810.4399999995,4447810.4399999995,igual
 Todos os Estados,1600055,2018,desp_pessoal_liq,9491539.48,9491539.48,igual
 Todos os Estados,1600055,2018,desp_pessoal_intra_liq,,,ausente nos dois
 Todos os Estados,1600055,2018,desp_investimentos_liq,774680.92,774680.92,igual
@@ -88,7 +88,7 @@ Todos os Estados,3204500,2020,rec_transf_correntes,44353992.46,44353992.46,igual
 Todos os Estados,3204500,2020,rec_tributaria_propria,2056325.75,2056325.75,igual
 Todos os Estados,3204500,2020,rec_transf_uniao,21643111.3,21643111.3,igual
 Todos os Estados,3204500,2020,rec_transf_estados,17385332.85,17385332.85,igual
-Todos os Estados,3204500,2020,fpm_bruto,11606733.54,10647435.0,diferente
+Todos os Estados,3204500,2020,fpm_bruto,11606733.54,11606733.54,igual
 Todos os Estados,3204500,2020,desp_pessoal_liq,22600269.22,22600269.22,igual
 Todos os Estados,3204500,2020,desp_pessoal_intra_liq,1358760.62,1358760.62,igual
 Todos os Estados,3204500,2020,desp_investimentos_liq,3299329.4,3299329.4,igual
@@ -116,7 +116,7 @@ Todos os Estados,2102325,2021,rec_transf_correntes,202415644.58,202415644.58,igu
 Todos os Estados,2102325,2021,rec_tributaria_propria,12984387.17,12984387.17,igual
 Todos os Estados,2102325,2021,rec_transf_uniao,142168449.16,142168449.16,igual
 Todos os Estados,2102325,2021,rec_transf_estados,14805193.2,14805193.2,igual
-Todos os Estados,2102325,2021,fpm_bruto,44580871.839999996,41114467.55,diferente
+Todos os Estados,2102325,2021,fpm_bruto,44580871.839999996,44580871.839999996,igual
 Todos os Estados,2102325,2021,desp_pessoal_liq,108608035.04,108608035.04,igual
 Todos os Estados,2102325,2021,desp_pessoal_intra_liq,8554955.65,8554955.65,igual
 Todos os Estados,2102325,2021,desp_investimentos_liq,17272874.18,17272874.18,igual
@@ -144,7 +144,7 @@ Todos os Estados,5000203,2021,rec_transf_correntes,92678597.07,92678597.07,igual
 Todos os Estados,5000203,2021,rec_tributaria_propria,12846838.17,12846838.17,igual
 Todos os Estados,5000203,2021,rec_transf_uniao,35155149.98,35155149.98,igual
 Todos os Estados,5000203,2021,rec_transf_estados,39519456.65,39519456.65,igual
-Todos os Estados,5000203,2021,fpm_bruto,20259096.54,18714246.32,diferente
+Todos os Estados,5000203,2021,fpm_bruto,20259096.54,20259096.54,igual
 Todos os Estados,5000203,2021,desp_pessoal_liq,57174687.84,57174687.84,igual
 Todos os Estados,5000203,2021,desp_pessoal_intra_liq,4967711.35,4967711.35,igual
 Todos os Estados,5000203,2021,desp_investimentos_liq,3510503.11,3510503.11,igual
@@ -158,7 +158,7 @@ Todos os Estados,5101258,2017,rec_transf_correntes,37870080.6,37870080.6,igual
 Todos os Estados,5101258,2017,rec_tributaria_propria,3479270.45,3479270.45,igual
 Todos os Estados,5101258,2017,rec_transf_uniao,18220807.93,18220807.93,igual
 Todos os Estados,5101258,2017,rec_transf_estados,14200726.22,14200726.22,igual
-Todos os Estados,5101258,2017,fpm_bruto,11026272.71,10113065.64,diferente
+Todos os Estados,5101258,2017,fpm_bruto,11026272.71,11026272.71,igual
 Todos os Estados,5101258,2017,desp_pessoal_liq,21893671.14,21893671.14,igual
 Todos os Estados,5101258,2017,desp_pessoal_intra_liq,,,ausente nos dois
 Todos os Estados,5101258,2017,desp_investimentos_liq,1410913.24,1410913.24,igual
@@ -214,7 +214,7 @@ Todos os Estados,2209955,2017,rec_transf_correntes,13160739.39,13160739.39,igual
 Todos os Estados,2209955,2017,rec_tributaria_propria,235781.77,235781.77,igual
 Todos os Estados,2209955,2017,rec_transf_uniao,9225025.64,9225025.64,igual
 Todos os Estados,2209955,2017,rec_transf_estados,404298.18,404298.18,igual
-Todos os Estados,2209955,2017,fpm_bruto,6786785.359999999,6224567.01,diferente
+Todos os Estados,2209955,2017,fpm_bruto,6786785.359999999,6786785.359999999,igual
 Todos os Estados,2209955,2017,desp_pessoal_liq,5455792.3,5455792.3,igual
 Todos os Estados,2209955,2017,desp_pessoal_intra_liq,,,ausente nos dois
 Todos os Estados,2209955,2017,desp_investimentos_liq,218557.55,218557.55,igual
@@ -228,7 +228,7 @@ Todos os Estados,4116950,2018,rec_transf_correntes,20693451.95,20693451.95,igual
 Todos os Estados,4116950,2018,rec_tributaria_propria,1642943.13,1642943.13,igual
 Todos os Estados,4116950,2018,rec_transf_uniao,11831529.0,11831529.0,igual
 Todos os Estados,4116950,2018,rec_transf_estados,6915875.75,6915875.75,igual
-Todos os Estados,4116950,2018,fpm_bruto,9252321.53,8505954.52,diferente
+Todos os Estados,4116950,2018,fpm_bruto,9252321.53,9252321.53,igual
 Todos os Estados,4116950,2018,desp_pessoal_liq,9842462.61,9842462.61,igual
 Todos os Estados,4116950,2018,desp_pessoal_intra_liq,,,ausente nos dois
 Todos os Estados,4116950,2018,desp_investimentos_liq,4205504.6,4205504.6,igual
@@ -283,7 +283,7 @@ Todos os Estados,1400159,2017,rec_transf_correntes,27064707.11,27064707.11,igual
 Todos os Estados,1400159,2017,rec_tributaria_propria,4280269.1,4280269.1,igual
 Todos os Estados,1400159,2017,rec_transf_uniao,9745076.27,9745076.27,igual
 Todos os Estados,1400159,2017,rec_transf_estados,4002577.87,4002577.87,igual
-Todos os Estados,1400159,2017,fpm_bruto,4660312.68,4274251.66,diferente
+Todos os Estados,1400159,2017,fpm_bruto,4660312.68,4660312.68,igual
 Todos os Estados,1400159,2017,desp_pessoal_liq,16988810.47,16988810.47,igual
 Todos os Estados,1400159,2017,desp_pessoal_intra_liq,,,ausente nos dois
 Todos os Estados,1400159,2017,desp_investimentos_liq,5392514.56,5392514.56,igual
@@ -310,7 +310,7 @@ Todos os Estados,4214508,2017,rec_transf_correntes,17445701.48,17445701.48,igual
 Todos os Estados,4214508,2017,rec_tributaria_propria,1800109.16,1800109.16,igual
 Todos os Estados,4214508,2017,rec_transf_uniao,8848777.5,8848777.5,igual
 Todos os Estados,4214508,2017,rec_transf_estados,5860456.63,5860456.63,igual
-Todos os Estados,4214508,2017,fpm_bruto,6959936.9799999995,6383374.71,diferente
+Todos os Estados,4214508,2017,fpm_bruto,6959936.9799999995,6959936.9799999995,igual
 Todos os Estados,4214508,2017,desp_pessoal_liq,13019068.94,13019068.94,igual
 Todos os Estados,4214508,2017,desp_pessoal_intra_liq,1872916.41,1872916.41,igual
 Todos os Estados,4214508,2017,desp_investimentos_liq,1085548.6,1085548.6,igual
@@ -352,7 +352,7 @@ Todos os Estados,1718204,2019,rec_transf_correntes,118485456.31,118485456.31,igu
 Todos os Estados,1718204,2019,rec_tributaria_propria,37955488.78,37955488.78,igual
 Todos os Estados,1718204,2019,rec_transf_uniao,47938089.26,47938089.26,igual
 Todos os Estados,1718204,2019,rec_transf_estados,37652024.02,37652024.02,igual
-Todos os Estados,1718204,2019,fpm_bruto,22174515.13,20007835.77,diferente
+Todos os Estados,1718204,2019,fpm_bruto,22174515.13,22174515.13,igual
 Todos os Estados,1718204,2019,desp_pessoal_liq,99121323.44,99121323.44,igual
 Todos os Estados,1718204,2019,desp_pessoal_intra_liq,7268588.95,7268588.95,igual
 Todos os Estados,1718204,2019,desp_investimentos_liq,10771989.26,10771989.26,igual
@@ -366,7 +366,7 @@ Transição contábil,2208809,2017,rec_transf_correntes,34049044.05,34049044.05,
 Transição contábil,2208809,2017,rec_tributaria_propria,1060010.33,1060010.33,igual
 Transição contábil,2208809,2017,rec_transf_uniao,20199340.18,20199340.18,igual
 Transição contábil,2208809,2017,rec_transf_estados,3851422.67,3851422.67,igual
-Transição contábil,2208809,2017,fpm_bruto,13573570.670000002,12449133.96,diferente
+Transição contábil,2208809,2017,fpm_bruto,13573570.670000002,13573570.670000002,igual
 Transição contábil,2208809,2017,desp_pessoal_liq,23472758.18,23472758.18,igual
 Transição contábil,2208809,2017,desp_pessoal_intra_liq,936292.29,936292.29,igual
 Transição contábil,2208809,2017,desp_investimentos_liq,2212380.36,2212380.36,igual
@@ -380,7 +380,7 @@ Transição contábil,2208809,2018,rec_transf_correntes,37210221.22,37210221.22,
 Transição contábil,2208809,2018,rec_tributaria_propria,1122872.51,1122872.51,igual
 Transição contábil,2208809,2018,rec_transf_uniao,22261354.3,22261354.3,igual
 Transição contábil,2208809,2018,rec_transf_estados,4352727.73,4352727.73,igual
-Transição contábil,2208809,2018,fpm_bruto,14504578.82,13334522.28,diferente
+Transição contábil,2208809,2018,fpm_bruto,14504578.82,14504578.82,igual
 Transição contábil,2208809,2018,desp_pessoal_liq,26186253.93,26186253.93,igual
 Transição contábil,2208809,2018,desp_pessoal_intra_liq,660907.55,660907.55,igual
 Transição contábil,2208809,2018,desp_investimentos_liq,796825.29,796825.29,igual
@@ -394,7 +394,7 @@ Transição contábil,2208809,2019,rec_transf_correntes,40743959.39,40743959.39,
 Transição contábil,2208809,2019,rec_tributaria_propria,1412441.47,1412441.47,igual
 Transição contábil,2208809,2019,rec_transf_uniao,27783611.6,27783611.6,igual
 Transição contábil,2208809,2019,rec_transf_estados,4217669.21,4217669.21,igual
-Transição contábil,2208809,2019,fpm_bruto,15764946.79,14508066.11,diferente
+Transição contábil,2208809,2019,fpm_bruto,15764946.79,15764946.79,igual
 Transição contábil,2208809,2019,desp_pessoal_liq,23983186.52,23983186.52,igual
 Transição contábil,2208809,2019,desp_pessoal_intra_liq,338833.57,338833.57,igual
 Transição contábil,2208809,2019,desp_investimentos_liq,1019900.6,1019900.6,igual
@@ -408,7 +408,7 @@ Transição contábil,1301654,2017,rec_transf_correntes,33431728.43,33431728.43,
 Transição contábil,1301654,2017,rec_tributaria_propria,591415.57,591415.57,igual
 Transição contábil,1301654,2017,rec_transf_uniao,15959779.17,15959779.17,igual
 Transição contábil,1301654,2017,rec_transf_estados,7952625.17,7952625.17,igual
-Transição contábil,1301654,2017,fpm_bruto,11459438.870000001,10510554.16,diferente
+Transição contábil,1301654,2017,fpm_bruto,11459438.870000001,11459438.870000001,igual
 Transição contábil,1301654,2017,desp_pessoal_liq,15723607.94,15723607.94,igual
 Transição contábil,1301654,2017,desp_pessoal_intra_liq,,,ausente nos dois
 Transição contábil,1301654,2017,desp_investimentos_liq,501245.92,501245.92,igual
@@ -421,7 +421,7 @@ Transição contábil,1301654,2018,rec_transf_correntes,35317206.43,35317206.43,
 Transição contábil,1301654,2018,rec_tributaria_propria,1104625.09,1104625.09,igual
 Transição contábil,1301654,2018,rec_transf_uniao,17883898.87,17883898.87,igual
 Transição contábil,1301654,2018,rec_transf_estados,8850922.26,8850922.26,igual
-Transição contábil,1301654,2018,fpm_bruto,12073924.81,11099612.58,diferente
+Transição contábil,1301654,2018,fpm_bruto,12073924.81,12073924.81,igual
 Transição contábil,1301654,2018,desp_pessoal_liq,17594219.71,17594219.71,igual
 Transição contábil,1301654,2018,desp_pessoal_intra_liq,,,ausente nos dois
 Transição contábil,1301654,2018,desp_investimentos_liq,841736.0,841736.0,igual
@@ -434,7 +434,7 @@ Transição contábil,1301654,2019,rec_transf_correntes,43857711.15,43857711.15,
 Transição contábil,1301654,2019,rec_tributaria_propria,437801.95,437801.95,igual
 Transição contábil,1301654,2019,rec_transf_uniao,21419656.61,21419656.61,igual
 Transição contábil,1301654,2019,rec_transf_estados,10983388.79,10983388.79,igual
-Transição contábil,1301654,2019,fpm_bruto,13116828.63,12071258.88,diferente
+Transição contábil,1301654,2019,fpm_bruto,13116828.63,13116828.63,igual
 Transição contábil,1301654,2019,desp_pessoal_liq,17300963.12,17300963.12,igual
 Transição contábil,1301654,2019,desp_pessoal_intra_liq,,,ausente nos dois
 Transição contábil,1301654,2019,desp_investimentos_liq,2616165.39,2616165.39,igual
@@ -447,7 +447,7 @@ Transição contábil,4322707,2017,rec_transf_correntes,49848940.08,49848940.08,
 Transição contábil,4322707,2017,rec_tributaria_propria,7937288.78,7937288.78,igual
 Transição contábil,4322707,2017,rec_transf_uniao,23039056.83,23039056.83,igual
 Transição contábil,4322707,2017,rec_transf_estados,14269958.16,14269958.16,igual
-Transição contábil,4322707,2017,fpm_bruto,17602514.28,16144319.25,diferente
+Transição contábil,4322707,2017,fpm_bruto,17602514.28,17602514.28,igual
 Transição contábil,4322707,2017,desp_pessoal_liq,41106112.72,41106112.72,igual
 Transição contábil,4322707,2017,desp_pessoal_intra_liq,4854578.83,4854578.83,igual
 Transição contábil,4322707,2017,desp_investimentos_liq,2250347.09,2250347.09,igual
@@ -461,7 +461,7 @@ Transição contábil,4322707,2018,rec_transf_correntes,54022836.91,54022836.91,
 Transição contábil,4322707,2018,rec_tributaria_propria,9839870.9,9839870.9,igual
 Transição contábil,4322707,2018,rec_transf_uniao,24778994.67,24778994.67,igual
 Transição contábil,4322707,2018,rec_transf_estados,16411585.71,16411585.71,igual
-Transição contábil,4322707,2018,fpm_bruto,18815659.42,17297836.3,diferente
+Transição contábil,4322707,2018,fpm_bruto,18815659.42,18815659.42,igual
 Transição contábil,4322707,2018,desp_pessoal_liq,43917337.44,43917337.44,igual
 Transição contábil,4322707,2018,desp_pessoal_intra_liq,5214493.39,5214493.39,igual
 Transição contábil,4322707,2018,desp_investimentos_liq,3195917.3,3195917.3,igual
@@ -475,7 +475,7 @@ Transição contábil,4322707,2019,rec_transf_correntes,57192488.61,57192488.61,
 Transição contábil,4322707,2019,rec_tributaria_propria,10122366.8,10122366.8,igual
 Transição contábil,4322707,2019,rec_transf_uniao,27205118.27,27205118.27,igual
 Transição contábil,4322707,2019,rec_transf_estados,16529186.94,16529186.94,igual
-Transição contábil,4322707,2019,fpm_bruto,20377969.029999997,18753309.22,diferente
+Transição contábil,4322707,2019,fpm_bruto,20377969.029999997,20377969.029999997,igual
 Transição contábil,4322707,2019,desp_pessoal_liq,46953256.55,46953256.55,igual
 Transição contábil,4322707,2019,desp_pessoal_intra_liq,5463567.33,5463567.33,igual
 Transição contábil,4322707,2019,desp_investimentos_liq,3106110.56,3106110.56,igual
@@ -489,7 +489,7 @@ Transição contábil,4322400,2017,rec_transf_correntes,200296176.81,200296176.8
 Transição contábil,4322400,2017,rec_tributaria_propria,42522779.37,42522779.37,igual
 Transição contábil,4322400,2017,rec_transf_uniao,75338584.45,75338584.45,igual
 Transição contábil,4322400,2017,rec_transf_estados,69539672.19,69539672.19,igual
-Transição contábil,4322400,2017,fpm_bruto,45263608.21,41513963.83,diferente
+Transição contábil,4322400,2017,fpm_bruto,45263608.21,45263608.21,igual
 Transição contábil,4322400,2017,desp_pessoal_liq,151719021.77,151719021.77,igual
 Transição contábil,4322400,2017,desp_pessoal_intra_liq,,,ausente nos dois
 Transição contábil,4322400,2017,desp_investimentos_liq,2723874.46,2723874.46,igual
@@ -503,7 +503,7 @@ Transição contábil,4322400,2018,rec_transf_correntes,225837802.6,225837802.6,
 Transição contábil,4322400,2018,rec_tributaria_propria,52586896.23,52586896.23,igual
 Transição contábil,4322400,2018,rec_transf_uniao,82862293.46,82862293.46,igual
 Transição contábil,4322400,2018,rec_transf_estados,82357981.74,82357981.74,igual
-Transição contábil,4322400,2018,fpm_bruto,48383124.22,44480150.49,diferente
+Transição contábil,4322400,2018,fpm_bruto,48383124.22,48383124.22,igual
 Transição contábil,4322400,2018,desp_pessoal_liq,153975621.06,153975621.06,igual
 Transição contábil,4322400,2018,desp_pessoal_intra_liq,6609287.01,6609287.01,igual
 Transição contábil,4322400,2018,desp_investimentos_liq,3753731.74,3753731.74,igual
@@ -517,7 +517,7 @@ Transição contábil,4322400,2019,rec_transf_correntes,237227399.15,237227399.1
 Transição contábil,4322400,2019,rec_tributaria_propria,58905216.79,58905216.79,igual
 Transição contábil,4322400,2019,rec_transf_uniao,89816227.37,89816227.37,igual
 Transição contábil,4322400,2019,rec_transf_estados,82109108.52,82109108.52,igual
-Transição contábil,4322400,2019,fpm_bruto,52400491.78,48222795.12,diferente
+Transição contábil,4322400,2019,fpm_bruto,52400491.78,52400491.78,igual
 Transição contábil,4322400,2019,desp_pessoal_liq,167155775.52,167155775.52,igual
 Transição contábil,4322400,2019,desp_pessoal_intra_liq,10412242.24,10412242.24,igual
 Transição contábil,4322400,2019,desp_investimentos_liq,3571659.54,3571659.54,igual
@@ -557,7 +557,7 @@ Transição contábil,2111508,2019,rec_transf_correntes,86884264.52,86884264.52,
 Transição contábil,2111508,2019,rec_tributaria_propria,5786460.23,5786460.23,igual
 Transição contábil,2111508,2019,rec_transf_uniao,62715262.44,62715262.44,igual
 Transição contábil,2111508,2019,rec_transf_estados,4522889.25,4522889.25,igual
-Transição contábil,2111508,2019,fpm_bruto,24617786.279999997,23617974.74,diferente
+Transição contábil,2111508,2019,fpm_bruto,24617786.279999997,24617786.279999997,igual
 Transição contábil,2111508,2019,desp_pessoal_liq,46732636.26,46732636.26,igual
 Transição contábil,2111508,2019,desp_pessoal_intra_liq,,,ausente nos dois
 Transição contábil,2111508,2019,desp_investimentos_liq,2181426.9,2181426.9,igual
@@ -610,7 +610,7 @@ Transição contábil,4308052,2017,rec_transf_correntes,13121891.82,13121891.82,
 Transição contábil,4308052,2017,rec_tributaria_propria,407709.08,407709.08,igual
 Transição contábil,4308052,2017,rec_transf_uniao,8926584.1,8926584.1,igual
 Transição contábil,4308052,2017,rec_transf_estados,3246443.84,3246443.84,igual
-Transição contábil,4308052,2017,fpm_bruto,7555813.0200000005,7543934.69,diferente
+Transição contábil,4308052,2017,fpm_bruto,7555813.0200000005,7555813.0200000005,igual
 Transição contábil,4308052,2017,desp_pessoal_liq,6144613.71,6144613.71,igual
 Transição contábil,4308052,2017,desp_pessoal_intra_liq,406630.0,406630.0,igual
 Transição contábil,4308052,2017,desp_investimentos_liq,1050780.29,1050780.29,igual
@@ -638,7 +638,7 @@ Transição contábil,4308052,2019,rec_transf_correntes,15795835.85,15795835.85,
 Transição contábil,4308052,2019,rec_tributaria_propria,544336.14,544336.14,igual
 Transição contábil,4308052,2019,rec_transf_uniao,10842861.19,10842861.19,igual
 Transição contábil,4308052,2019,rec_transf_estados,4012848.33,4012848.33,igual
-Transição contábil,4308052,2019,fpm_bruto,8733415.32,8037132.55,diferente
+Transição contábil,4308052,2019,fpm_bruto,8733415.32,8733415.32,igual
 Transição contábil,4308052,2019,desp_pessoal_liq,6876733.52,6876733.52,igual
 Transição contábil,4308052,2019,desp_pessoal_intra_liq,,,ausente nos dois
 Transição contábil,4308052,2019,desp_investimentos_liq,1069094.94,1069094.94,igual
@@ -652,7 +652,7 @@ Transição contábil,5104104,2017,rec_transf_correntes,64188301.78,64188301.78,
 Transição contábil,5104104,2017,rec_tributaria_propria,8017490.66,8017490.66,igual
 Transição contábil,5104104,2017,rec_transf_uniao,28333160.97,28333160.97,igual
 Transição contábil,5104104,2017,rec_transf_estados,19752401.52,19752401.52,igual
-Transição contábil,5104104,2017,fpm_bruto,17641726.76,16180595.46,diferente
+Transição contábil,5104104,2017,fpm_bruto,17641726.76,17641726.76,igual
 Transição contábil,5104104,2017,desp_pessoal_liq,44001494.55,44001494.55,igual
 Transição contábil,5104104,2017,desp_pessoal_intra_liq,4240974.82,4240974.82,igual
 Transição contábil,5104104,2017,desp_investimentos_liq,6282786.95,6282786.95,igual
@@ -666,7 +666,7 @@ Transição contábil,5104104,2018,rec_transf_correntes,67580394.92,67580394.92,
 Transição contábil,5104104,2018,rec_tributaria_propria,13034058.9,13034058.9,igual
 Transição contábil,5104104,2018,rec_transf_uniao,27273249.55,27273249.55,igual
 Transição contábil,5104104,2018,rec_transf_estados,22014669.56,22014669.56,igual
-Transição contábil,5104104,2018,fpm_bruto,15382048.26,13862046.42,diferente
+Transição contábil,5104104,2018,fpm_bruto,15382048.26,15382048.26,igual
 Transição contábil,5104104,2018,desp_pessoal_liq,47104116.23,47104116.23,igual
 Transição contábil,5104104,2018,desp_pessoal_intra_liq,5287428.56,5287428.56,igual
 Transição contábil,5104104,2018,desp_investimentos_liq,10397424.24,10397424.24,igual
@@ -680,7 +680,7 @@ Transição contábil,5104104,2019,rec_transf_correntes,79297224.82,79297224.82,
 Transição contábil,5104104,2019,rec_tributaria_propria,13957618.21,13957618.21,igual
 Transição contábil,5104104,2019,rec_transf_uniao,34390004.68,34390004.68,igual
 Transição contábil,5104104,2019,rec_transf_estados,25073795.23,25073795.23,igual
-Transição contábil,5104104,2019,fpm_bruto,20298649.99,18680426.5,diferente
+Transição contábil,5104104,2019,fpm_bruto,20298649.99,20298649.99,igual
 Transição contábil,5104104,2019,desp_pessoal_liq,52642116.31,52642116.31,igual
 Transição contábil,5104104,2019,desp_pessoal_intra_liq,6099210.64,6099210.64,igual
 Transição contábil,5104104,2019,desp_investimentos_liq,5040902.79,5040902.79,igual
@@ -692,7 +692,7 @@ Perto dos limites,3147402,2015,rec_transf_correntes,39052787.99,39052787.99,igua
 Perto dos limites,3147402,2015,rec_tributaria_propria,3629856.63,3629856.63,igual
 Perto dos limites,3147402,2015,rec_transf_uniao,20815058.69,20815058.69,igual
 Perto dos limites,3147402,2015,rec_transf_estados,9736854.6,9736854.6,igual
-Perto dos limites,3147402,2015,fpm_bruto,17183336.020000003,16990690.67,diferente
+Perto dos limites,3147402,2015,fpm_bruto,17183336.020000003,17183336.020000003,igual
 Perto dos limites,3147402,2015,desp_pessoal_liq,27600715.22,27600715.22,igual
 Perto dos limites,3147402,2015,desp_pessoal_intra_liq,2317629.22,2317629.22,igual
 Perto dos limites,3147402,2015,desp_investimentos_liq,1938094.88,1938094.88,igual
@@ -706,7 +706,7 @@ Perto dos limites,2900405,2021,rec_transf_correntes,54669760.34,54669760.34,igua
 Perto dos limites,2900405,2021,rec_tributaria_propria,2510864.39,2510864.39,igual
 Perto dos limites,2900405,2021,rec_transf_uniao,36951980.95,36951980.95,igual
 Perto dos limites,2900405,2021,rec_transf_estados,5613816.32,5613816.32,igual
-Perto dos limites,2900405,2021,fpm_bruto,25537351.88,23590010.16,diferente
+Perto dos limites,2900405,2021,fpm_bruto,25537351.88,25537351.88,igual
 Perto dos limites,2900405,2021,desp_pessoal_liq,29879512.99,29879512.99,igual
 Perto dos limites,2900405,2021,desp_pessoal_intra_liq,,,ausente nos dois
 Perto dos limites,2900405,2021,desp_investimentos_liq,901161.2,901161.2,igual
@@ -720,7 +720,7 @@ Perto dos limites,4308102,2019,rec_transf_correntes,39355532.07,39355532.07,igua
 Perto dos limites,4308102,2019,rec_tributaria_propria,10838728.45,10838728.45,igual
 Perto dos limites,4308102,2019,rec_transf_uniao,16393578.0,16393578.0,igual
 Perto dos limites,4308102,2019,rec_transf_estados,14767346.1,14767346.1,igual
-Perto dos limites,4308102,2019,fpm_bruto,11644553.7,10716176.66,diferente
+Perto dos limites,4308102,2019,fpm_bruto,11644553.7,11644553.7,igual
 Perto dos limites,4308102,2019,desp_pessoal_liq,24722895.62,24722895.62,igual
 Perto dos limites,4308102,2019,desp_pessoal_intra_liq,3145914.9,3145914.9,igual
 Perto dos limites,4308102,2019,desp_investimentos_liq,6504252.87,6504252.87,igual
@@ -748,7 +748,7 @@ Perto dos limites,3531407,2015,rec_transf_correntes,49438684.26,49438684.26,igua
 Perto dos limites,3531407,2015,rec_tributaria_propria,5458430.21,5458430.21,igual
 Perto dos limites,3531407,2015,rec_transf_uniao,18663567.88,18663567.88,igual
 Perto dos limites,3531407,2015,rec_transf_estados,19988825.63,19988825.63,igual
-Perto dos limites,3531407,2015,fpm_bruto,13991942.71,13410767.38,diferente
+Perto dos limites,3531407,2015,fpm_bruto,13991942.71,13991942.71,igual
 Perto dos limites,3531407,2015,desp_pessoal_liq,28689758.79,28689758.79,igual
 Perto dos limites,3531407,2015,desp_pessoal_intra_liq,,,ausente nos dois
 Perto dos limites,3531407,2015,desp_investimentos_liq,1558664.51,1558664.51,igual
@@ -776,7 +776,7 @@ Perto dos limites,4217006,2021,rec_transf_correntes,53704511.25,53704511.25,igua
 Perto dos limites,4217006,2021,rec_tributaria_propria,8211104.8,8211104.8,igual
 Perto dos limites,4217006,2021,rec_transf_uniao,21821013.38,21821013.38,igual
 Perto dos limites,4217006,2021,rec_transf_estados,22992960.89,22992960.89,igual
-Perto dos limites,4217006,2021,fpm_bruto,17075688.31,15773587.75,diferente
+Perto dos limites,4217006,2021,fpm_bruto,17075688.31,17075688.31,igual
 Perto dos limites,4217006,2021,desp_pessoal_liq,26445533.89,26445533.89,igual
 Perto dos limites,4217006,2021,desp_pessoal_intra_liq,,,ausente nos dois
 Perto dos limites,4217006,2021,desp_investimentos_liq,3737788.26,3737788.26,igual
@@ -804,7 +804,7 @@ Perto dos limites,2300754,2021,rec_transf_correntes,116555290.37,116555290.37,ig
 Perto dos limites,2300754,2021,rec_tributaria_propria,6001202.49,6001202.49,igual
 Perto dos limites,2300754,2021,rec_transf_uniao,71002404.45,71002404.45,igual
 Perto dos limites,2300754,2021,rec_transf_estados,13463427.93,13463427.93,igual
-Perto dos limites,2300754,2021,fpm_bruto,37821615.129999995,36468896.37,diferente
+Perto dos limites,2300754,2021,fpm_bruto,37821615.129999995,37821615.129999995,igual
 Perto dos limites,2300754,2021,desp_pessoal_liq,92928312.08,92928312.08,igual
 Perto dos limites,2300754,2021,desp_pessoal_intra_liq,7331961.45,7331961.45,igual
 Perto dos limites,2300754,2021,desp_investimentos_liq,13785861.03,13785861.03,igual
@@ -818,7 +818,7 @@ Perto dos limites,2500809,2016,rec_transf_correntes,33854125.61,33854125.61,igua
 Perto dos limites,2500809,2016,rec_tributaria_propria,834903.96,834903.96,igual
 Perto dos limites,2500809,2016,rec_transf_uniao,22361555.51,22361555.51,igual
 Perto dos limites,2500809,2016,rec_transf_estados,2037385.93,2037385.93,igual
-Perto dos limites,2500809,2016,fpm_bruto,16920780.669999998,15798519.52,diferente
+Perto dos limites,2500809,2016,fpm_bruto,16920780.669999998,16920780.669999998,igual
 Perto dos limites,2500809,2016,desp_pessoal_liq,19989343.87,19989343.87,igual
 Perto dos limites,2500809,2016,desp_pessoal_intra_liq,,,ausente nos dois
 Perto dos limites,2500809,2016,desp_investimentos_liq,675653.34,675653.34,igual
@@ -998,7 +998,7 @@ Valores atípicos,1600600,2021,rec_transf_correntes,112797321.22,112797321.22,ig
 Valores atípicos,1600600,2021,rec_tributaria_propria,10807249.81,10807249.81,igual
 Valores atípicos,1600600,2021,rec_transf_uniao,59265774.47,59265774.47,igual
 Valores atípicos,1600600,2021,rec_transf_estados,23682718.88,23682718.88,igual
-Valores atípicos,1600600,2021,fpm_bruto,14558065.629999999,13189139.69,diferente
+Valores atípicos,1600600,2021,fpm_bruto,14558065.629999999,14558065.629999999,igual
 Valores atípicos,1600600,2021,desp_pessoal_liq,77702298.03,77702298.03,igual
 Valores atípicos,1600600,2021,desp_pessoal_intra_liq,,,ausente nos dois
 Valores atípicos,1600600,2021,desp_investimentos_liq,2524646.61,2524646.61,igual
@@ -1012,7 +1012,7 @@ Valores atípicos,5211800,2020,rec_transf_correntes,92795422.03,92795422.03,igua
 Valores atípicos,5211800,2020,rec_tributaria_propria,11173859.95,11173859.95,igual
 Valores atípicos,5211800,2020,rec_transf_uniao,55146462.67,55146462.67,igual
 Valores atípicos,5211800,2020,rec_transf_estados,18705104.7,18705104.7,igual
-Valores atípicos,5211800,2020,fpm_bruto,27842101.119999997,25540946.56,diferente
+Valores atípicos,5211800,2020,fpm_bruto,27842101.119999997,27842101.119999997,igual
 Valores atípicos,5211800,2020,desp_pessoal_liq,23228184.24,23228184.24,igual
 Valores atípicos,5211800,2020,desp_pessoal_intra_liq,3772309.97,3772309.97,igual
 Valores atípicos,5211800,2020,desp_investimentos_liq,1557538.08,1557538.08,igual
@@ -1025,7 +1025,7 @@ Valores atípicos,1600279,2015,rec_transf_correntes,50967660.57,50967660.57,igua
 Valores atípicos,1600279,2015,rec_tributaria_propria,3767925.05,3767925.05,igual
 Valores atípicos,1600279,2015,rec_transf_uniao,22080481.81,22080481.81,igual
 Valores atípicos,1600279,2015,rec_transf_estados,5214387.62,5214387.62,igual
-Valores atípicos,1600279,2015,fpm_bruto,13016239.51,12886077.12,diferente
+Valores atípicos,1600279,2015,fpm_bruto,13016239.51,13016239.51,igual
 Valores atípicos,1600279,2015,desp_pessoal_liq,25013593.69,25013593.69,igual
 Valores atípicos,1600279,2015,desp_pessoal_intra_liq,,,ausente nos dois
 Valores atípicos,1600279,2015,desp_investimentos_liq,173335.19,173335.19,igual

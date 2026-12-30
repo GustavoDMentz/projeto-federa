@@ -100,3 +100,11 @@
 - **Achado novo, já corrigido na Fase VI:** as estimativas de 2024 e 2025 não estão limpas. A sobra do Censo 2022 aparece de 2% a 6% acima dos seis primeiros limites: 590 e 554 cidades, contra 342 a 426 nas estimativas de 2014 a 2021. Das 590, 474 estavam até 4% acima no Censo. O teste da Fase VI olha só a vizinhança do limite e não vê isso. O mesmo vale para 2008 e 2009, depois da Contagem de 2007, que lá aparecem como "sim" para o teste. Os resultados principais da fase usam populações de 2013 a 2021 e não mudam; as checagens ano a ano com exercícios de 2009 e 2010 (seção 4 daquele relatório) pedem ressalva ou nova conta. O relatório foi corrigido em seguida (abaixo).
 - **Fora do painel:** os 57 indicadores do IPS um a um (ficam para as fichas municipais) e a infraestrutura pública, sem definição.
 - **Correção na Fase VI (29/12/2026):** o relatório dizia que as estimativas de 2024 e 2025 pareciam limpas. O acúmulo está nelas, de 2% a 6% acima dos limites. Depois da Contagem de 2007 o sinal é fraco (2008) ou ausente (2009). As análises principais usam populações de 2013 a 2021 e não mudam; a checagem ano a ano foi refeita sem 2009 e 2010 (`serra_anual_sem_2009_2010`).
+
+# Revisão pós-auditoria (29/12/2026)
+
+- **Resolvido: coeficientes do TCU.** `portal.tcu.gov.br` abriu. As planilhas oficiais de 2014 a 2025 estão em `raw/tcu/` e coincidem com o coeficiente deduzido em 99,2% a 99,9% das cidades.
+- **Resolvido: microdados do SIH.** `ftp.datasus.gov.br` abriu. Os 324 arquivos reduzidos de 2024 foram somados e descartados. Servem só para validar a matriz entre Estados.
+- **Continua bloqueado aqui:** `download.inep.gov.br` (Ideb por ano) não respondeu.
+- **Não coletado:** Rais, para servidores por área, idade e salário. Sem ela não se mede transição nem padronização salarial.
+- **O que segue sem resposta:** ver `docs/auditoria/limitacoes_remanescentes.md`.

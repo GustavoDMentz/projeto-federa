@@ -133,3 +133,12 @@ Abrir: `relatorios/painel/painel_federa.html`, um arquivo só, que funciona no n
 - Nenhum resultado é recalculado: os números vêm das tabelas em `processed/`, e os textos de hipóteses e cuidados, do relatório executivo.
 - Testes: `python3 -I code/tests/test_painel.py` compara os dados com as tabelas em CSV e com os relatórios; `code/tests/test_painel_tela.js` usa cada controle e confere o que a tela escreve (precisa de Node e jsdom).
 - `manifest/painel_saidas.jsonl` tem o hash de cada saída.
+
+# Revisão pós-auditoria (29/12/2026)
+
+- `processed/fase2/`: `p4_uniao_e_estado` (parte da receita que vem direto da União e do Estado).
+- `processed/fase3/`: `diferencial_modelos`, `_suporte`, `_receita_e_gasto`, `_mundos_simulados`, `_base_populacional` (por que os 85% não se decompõem).
+- `processed/fase4/`: `sih_margens` (a matriz fecha por Estado e complexidade), `sih_validacao_totais`, `sih_validacao_matrizes` (estimado contra pares reais), `sih_mudancas_municipios` e `sih_mudancas_estados` (antes, depois e com pares reais).
+- `processed/fase6/`: `coeficientes_tcu` e `_resumo`, `despesa_familia`, `despesa_entre_periodos`, `despesa_defasagens`, `despesa_antecipacao`, `despesa_mundos_simulados`, `equivalencia`, `familias_de_testes`. Em `aleatorizacao_local`, `p_permutacao` é o teste novo e `p_versao_anterior`, o antigo.
+- `processed/fase7/`: `fusao_metricas`, `fusao_valor_presente`, `fusao_limiares`, `fusao_servicos_extremos`, `fusao_incerteza_conjunta`, `fusao_emancipacoes`, `fusao_unidades` (uma linha por unidade: use esta para somar) e `fpm_perdas_por_denominador`.
+- Etapas novas: `run_phase3.py --etapas diferencial`, `run_phase6.py --etapas pos_auditoria`, `run_phase7.py --etapas pos_auditoria`. Validação das fontes: `code/validacao/`.
