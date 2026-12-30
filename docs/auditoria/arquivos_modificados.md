@@ -1,6 +1,6 @@
 # Arquivos modificados desde `941fca1`
 
-180 alterados, 191 novos. Nenhum dado bruto antigo foi alterado.
+191 novos, 184 alterados. Nenhum dado bruto antigo foi alterado.
 
 | Arquivo | Situação | Correção | Motivo |
 |:---|:---|:---|:---|
@@ -375,3 +375,7 @@
 | `relatorios/painel/publicacao/textos.json` | alterado | Comunicação | Refeito a partir das tabelas |
 | `requirements-lock.txt` | novo | Pacote | Ambiente exato |
 | `docs/auditoria/arquivos_modificados.md` | novo | Registro | Memória da auditoria |
+| `code/federa/fase3_figuras.py` | alterado | C02 a C04, C11 | Título do gráfico |
+| `code/federa/fase6_figuras.py` | alterado | C02 a C04, C11 | Título do gráfico |
+| `code/federa/fase7_figuras.py` | alterado | C02 a C04, C11 | Título do gráfico |
+| `manifest/repositorio_sha256.txt` | alterado | C02 a C04, C11 | Título do gráfico |

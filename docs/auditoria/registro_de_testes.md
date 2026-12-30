@@ -4,7 +4,7 @@
 
 | Situação | Testes |
 |:---|---:|
-| Aprovados | 99 |
+| Aprovados | 100 |
 | Reprovados | 0 |
 | Ignorados | 0 |
 | Não executados | 0 |
@@ -19,7 +19,7 @@
 | `test_fase6.py` | 12 | 12 |
 | `test_fase7.py` | 14 | 14 |
 | `test_painel.py` | 8 | 8 |
-| `test_pos_auditoria.py` | 18 | 18 |
+| `test_pos_auditoria.py` | 19 | 19 |
 | `test_transform.py` | 4 | 4 |
 | `test_painel_tela.js` | 8 | 8 |
 
@@ -40,6 +40,7 @@ A lista completa está em `registro_de_testes.csv`.
 | `test_linguagem_proporcional_a_evidencia` | Restava "a fatia não muda" na Fase VI | Texto corrigido |
 | `test_unidades_monetarias` (novo) | O teste tratava falta de contas como erro de unidade | Teste corrigido: a ausência tem de coincidir com a falta de contas |
 | `test_C18` (novo) | Antes de rodar, exigia de 2024 mais de 99% de população igual à do TCU; são 96,9% | O limite passou a valer de 2014 a 2022, anos da análise causal, e ficou mais rígido (99,5%) |
+| Nenhum: revisão manual do pull request | Quatro gráficos ainda traziam no título conclusões já corrigidas no texto | Títulos corrigidos e teste novo, `test_titulos_dos_graficos` |
 
 Nenhum critério de teste antigo foi afrouxado.
 

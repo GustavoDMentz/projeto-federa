@@ -54,6 +54,7 @@ Ficam registrados porque os testes ou a conferência os pegaram antes do fim:
 
 - O leitor de conferência do SICONFI ignorava as parcelas de 1% do FPM.
 - O novo ajuste das internações falhava quando não havia saída em uma complexidade. Um teste antigo acusou.
+- Quatro gráficos ainda traziam no título conclusões já corrigidas no texto. A revisão do pull request achou.
 - As barras de intervalo do painel saíram largas demais. Foi visto ao abrir a página.
 - Dois testes novos tinham condições erradas: um tratava ausência de contas como erro de unidade, e o outro exigia de 2024 uma igualdade de população com o TCU que não vale nesse ano, fora da análise causal. Foram corrigidos com o motivo no código.
 - Três referências de testes antigos mudaram: duas posições do ranking 5, por causa de C06, e o quadro de efeitos do painel, que passou de três números para seis.
