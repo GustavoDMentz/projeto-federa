@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Fichas municipais do Projeto Federa</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f3);--mut:light-dark(#56606a,#a3adb6);--rule:light-dark(#dfe3e6,#2b333a);--soft:light-dark(#f3f5f6,#1a2026);--topo:light-dark(#ffd84a,#e8c23a);--elo:light-dark(#174f92,#9cc4f2)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",Roboto,sans-serif}
+header{background:var(--topo);color:#101418;padding:26px max(4vw,16px) 22px}h1{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.15}header p{margin:6px 0 16px;max-width:62ch}
+.f{display:flex;flex-wrap:wrap;gap:12px}.f label{font-weight:650;font-size:14px;flex:1 1 280px;max-width:460px}.f label+label{flex:0 1 220px}
+input,select{display:block;width:100%;height:46px;margin-top:4px;padding:0 12px;font:inherit;background:#fff;color:#101418;border:2px solid #101418;border-radius:8px;color-scheme:light}
+main{padding:18px max(4vw,16px) 50px}#n{color:var(--mut);font-size:14px;margin:0 0 10px}
+ul{list-style:none;margin:0;padding:0;columns:260px;column-gap:32px}li{break-inside:avoid;border-bottom:1px solid var(--rule)}a{display:flex;justify-content:space-between;gap:12px;padding:9px 4px;color:var(--elo);text-decoration:none}a:hover{background:var(--soft)}a span{color:var(--mut)}:focus-visible{outline:3px solid var(--elo);outline-offset:2px}
+</style>
+</head>
+<body>
+<header><h1>Fichas municipais do Projeto Federa</h1><p>Uma ficha em PDF, de duas páginas, para cada um dos 5.571 municípios. Funciona sem internet: mantenha este arquivo junto da pasta <b>fichas</b>.</p>
+<div class="f"><label>Cidade<input id="q" type="search" autocomplete="off" autofocus></label><label>Estado<select id="u"><option value="">Todos</option></select></label></div></header>
+<main><p id="n" aria-live="polite"></p><ul id="l"></ul></main>
+<script>
+const D=/*DADOS*/[],E=/*ESTADOS*/{},MAX=300;
+const $=i=>document.getElementById(i),s=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const B=D.map(([n,u,a])=>[n,u,a,s(n)]);for(const u in E)$("u").add(new Option(E[u],u));
+function ver(){const q=s($("q").value),u=$("u").value,r=B.filter(c=>(!u||c[1]===u)&&(c[3].startsWith(q)||c[3].includes(q))).sort((a,b)=>(b[3]===q)-(a[3]===q)||b[3].startsWith(q)-a[3].startsWith(q)),v=u?r:r.slice(0,MAX);
+$("n").textContent=r.length===0?"Nenhuma cidade com esse nome.":r.length>v.length?`${r.length.toLocaleString("pt-BR")} cidades. Digite o nome ou escolha o Estado para ver as que faltam nesta lista.`:`${r.length.toLocaleString("pt-BR")} ${r.length>1?"cidades":"cidade"}.`;
+$("l").replaceChildren(...v.map(([n,u,a])=>{const li=document.createElement("li"),e=document.createElement("a"),t=document.createElement("span");e.href=`fichas/${u}/${a}.pdf`;e.textContent=n;t.textContent=u;e.append(t);li.append(e);return li}))}
+$("q").oninput=$("u").onchange=ver;ver();
+</script>
+</body>
+</html>

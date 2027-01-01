@@ -149,3 +149,15 @@ Abrir: `relatorios/painel/painel_federa.html`, um arquivo só, que funciona no n
 
 - `processed/infraestrutura/`: `infraestrutura_municipal` (uma linha por cidade, 92 colunas), `dicionario`, `lacunas`, `conferencia_totais`, `saude_por_tipo_e_dono`, `situacao_das_cidades`, `hospitais_empresa_publica` e os resumos por faixa, região e Estado. Refazer: `python3 -B code/infraestrutura/infraestrutura.py montar`.
 - `relatorios/tecnico/`: relatório técnico único. Refazer: `python3 -I -B code/relatorio_tecnico/relatorio_unico.py --raiz . --destino relatorios/tecnico`.
+
+# Fichas municipais (1º/01/2027)
+
+Abrir: `relatorios/fichas/README.md`, que leva à lista de cada Estado, ou `relatorios/fichas/indice.html`, que busca pelo nome no computador, sem internet.
+
+- Um PDF de duas páginas por município em `relatorios/fichas/fichas/<UF>/`. O caderno em PDF por Estado repete as mesmas fichas e fica fora do repositório.
+- `code/run_fichas.py` refaz tudo em cerca de um minuto, sem alterar as fases anteriores: `python3 -m pip install pandas pyarrow reportlab` e `python3 -I code/run_fichas.py`. Uma cidade só: `--cidades 4314902`. O código está em `code/federa/fichas_dados.py` (dados), `fichas_pdf.py` (desenho) e `fichas_indice.html`.
+- Nenhum resultado é recalculado. As únicas contas novas são o município mediano de cada porte e do país, valores por habitante e mudanças de unidade.
+- **Dado ausente** aparece como "sem dado" ou traço, e a seção "O que falta nesta ficha" diz o motivo. O gerador para se encontrar um valor ausente sem motivo conhecido.
+- **Boa Esperança do Norte/MT:** a Fase VII repete o FPM atual nos cenários por necessidades, por falta do dado de pobreza. A ficha mostra "sem cálculo", e não "mudança de 0%".
+- **Fora das fichas:** os 57 indicadores do IPS (direitos reservados), a economia de fusões por cidade (o estudo não a considera previsível) e a distância aos limites do FPM.
+- `python3 -I code/tests/test_fichas.py` lê o texto de todos os PDFs e compara com as tabelas em CSV (precisa do poppler).

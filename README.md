@@ -15,6 +15,7 @@ A União reparte uma parte dos impostos federais entre as prefeituras. Esse repa
 |:---|:---|
 | Entender em 5 minutos | [As respostas curtas](#as-respostas-curtas), logo abaixo |
 | Ver a minha cidade | [Painel interativo](relatorios/painel/painel_federa.html): baixe o arquivo e abra no navegador. Funciona sem internet |
+| Ler a ficha de uma cidade | [Fichas dos municípios](relatorios/fichas/README.md): um PDF de duas páginas para cada um dos 5.571, por Estado |
 | Ler o resumo completo | [Relatório executivo](relatorios/executivo/relatorio_executivo.md), também em [Word](relatorios/executivo/relatorio_executivo.docx) |
 | Ler o estudo inteiro, com métodos | [Relatório técnico](relatorios/tecnico/relatorio_tecnico_federa.md), também em [PDF](relatorios/tecnico/relatorio_tecnico_federa.pdf) e [Word](relatorios/tecnico/relatorio_tecnico_federa.docx) |
 | Conferir os métodos | [Relatórios por fase](#relatórios-por-fase) e [auditoria](#auditoria-e-correções) |
@@ -263,7 +264,7 @@ Parte das referências dos relatórios técnicos foi lida em resumo, não no tex
 
 | Pasta | Conteúdo |
 |:---|:---|
-| `relatorios/` | Relatório executivo, relatório técnico único, relatórios das Fases II a VII, painel e gráficos desta página |
+| `relatorios/` | Relatório executivo, relatório técnico único, relatórios das Fases II a VII, [fichas dos municípios](relatorios/fichas/README.md), painel e gráficos desta página |
 | `processed/` | Tabelas finais, em Parquet e CSV. A principal é `base_municipal_consolidada`, com uma linha por município |
 | `code/` | Código em Python, um `run_phaseN.py` por fase, e testes em `code/tests/` |
 | `docs/` | Fontes, decisões, limitações, [guia das tabelas](docs/guia_das_tabelas.md) e auditoria |
@@ -303,6 +304,7 @@ python3 -I code/run_phase7.py           # cerca de 2 minutos
 python3 -I code/run_executivo.py
 python3 -I code/run_painel.py
 python3 -I code/run_readme.py           # gráficos desta página
+python3 -I code/run_fichas.py           # cerca de um minuto, 5.571 PDFs
 ```
 
 O registro dos testes e das execuções está em [`docs/auditoria/registro_de_testes.md`](docs/auditoria/registro_de_testes.md). Conferir a integridade dos arquivos: `python3 -I code/gerar_manifesto.py --conferir`.
@@ -349,7 +351,6 @@ A ODbL pede que bases derivadas dela, quando publicadas, mantenham a mesma licen
 
 ## O que ainda falta
 
-- Fichas individuais dos municípios (o painel já traz uma versão resumida)
 - Usar a infraestrutura pública nas análises: hospitais, postos e escolas já estão contados por dono em cada cidade ([tabela](processed/infraestrutura/infraestrutura_municipal.csv)), mas não entraram em nenhum modelo
 - População de 2023: o IBGE não publicou estimativa para esse ano
 

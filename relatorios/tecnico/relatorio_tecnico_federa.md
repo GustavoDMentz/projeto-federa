@@ -1047,7 +1047,7 @@ O repositório é `GustavoDMentz/projeto-federa`, no GitHub. Cada fase tem um pr
 | Relatório técnico com referências | Este documento, mais os de cada fase | `relatorio_tecnico_federa` |
 | Relatório executivo | Pronto | `relatorios/executivo/` |
 | Painel com mapas e rankings | Pronto no repositório, na versão corrigida; sem teste em navegador real | `relatorios/painel/` |
-| Fichas dos municípios | Prontas: um PDF por cidade, entregues à parte | `fichas/`, fora do repositório por enquanto |
+| Fichas dos municípios | Prontas: um PDF de duas páginas por cidade | `relatorios/fichas/` |
 | Análise de sensibilidade | Reunida neste documento | Seção 10 e CSV |
 | Limitações e hipóteses rejeitadas | Reunidas neste documento | Seções 11 e 12 e CSV |
 

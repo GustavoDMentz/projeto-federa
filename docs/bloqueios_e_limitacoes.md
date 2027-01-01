@@ -99,7 +99,7 @@
 - **Três contas de FPM por morador:** o painel mostra o município mediano em 2025 (até 5 mil habitantes no Censo 2022: R$ 4.586). O relatório executivo usa o total da faixa dividido pelos moradores (R$ 4.636), e a Fase II, a mediana na média de 2019 a 2025 (R$ 3.719). Definições diferentes, sem erro.
 - **População e limites do FPM (página acrescentada em 29/12/2026).** Conta as cidades até exatos 2% do limite; a Fase VI mede a partir de meio habitante além dele. A diferença é de até três cidades por ano (535 e 537 acima, no Censo 2022).
 - **Achado novo, já corrigido na Fase VI:** as estimativas de 2024 e 2025 não estão limpas. A sobra do Censo 2022 aparece de 2% a 6% acima dos seis primeiros limites: 590 e 554 cidades, contra 342 a 426 nas estimativas de 2014 a 2021. Das 590, 474 estavam até 4% acima no Censo. O teste da Fase VI olha só a vizinhança do limite e não vê isso. O mesmo vale para 2008 e 2009, depois da Contagem de 2007, que lá aparecem como "sim" para o teste. Os resultados principais da fase usam populações de 2013 a 2021 e não mudam; as checagens ano a ano com exercícios de 2009 e 2010 (seção 4 daquele relatório) pedem ressalva ou nova conta. O relatório foi corrigido em seguida (abaixo).
-- **Fora do painel:** os 57 indicadores do IPS um a um (ficam para as fichas municipais) e a infraestrutura pública, definida só em 1º/01/2027.
+- **Fora do painel:** os 57 indicadores do IPS um a um (fora também das fichas municipais, por direitos reservados) e a infraestrutura pública, definida só em 1º/01/2027.
 - **Correção na Fase VI (29/12/2026):** o relatório dizia que as estimativas de 2024 e 2025 pareciam limpas. O acúmulo está nelas, de 2% a 6% acima dos limites. Depois da Contagem de 2007 o sinal é fraco (2008) ou ausente (2009). As análises principais usam populações de 2013 a 2021 e não mudam; a checagem ano a ano foi refeita sem 2009 e 2010 (`serra_anual_sem_2009_2010`).
 
 # Revisão pós-auditoria (29/12/2026)
@@ -108,3 +108,8 @@
 - **Resolvido: microdados do SIH.** `ftp.datasus.gov.br` abriu. Os 324 arquivos reduzidos de 2024 foram somados e descartados. Servem só para validar a matriz entre Estados.
 - **Resolvido em 30/12/2026: Ideb e Rais.** `download.inep.gov.br` respondeu, e a Rais veio de `ftp.mtps.gov.br`. A Rais cobre bem os servidores permanentes e mal os temporários. Ver `docs/auditoria/novos_dados/relatorio.md`.
 - **O que segue sem resposta:** ver `docs/auditoria/limitacoes_remanescentes.md`.
+
+# Fichas municipais (1º/01/2027)
+
+- **Boa Esperança do Norte/MT:** nos cenários por necessidades, a Fase VII repete o FPM atual por falta do dado de pobreza, e o painel lê esse valor como mudança zero. As fichas mostram "sem cálculo". As tabelas não foram alteradas.
+- **Lacunas de cada cidade** estão na seção "O que falta nesta ficha".

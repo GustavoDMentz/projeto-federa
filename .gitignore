@@ -2,6 +2,8 @@ __pycache__/
 .venv/
 node_modules/
 *.part
+# Repetem as fichas de relatorios/fichas/fichas/; refazer com code/run_fichas.py
+relatorios/fichas/cadernos/
 # Fora do repositório de propósito: ver manifest/fora_do_repositorio.csv
 raw/ips/ips_brasil_2026_export.csv
 raw/siconfi/dca/
