@@ -111,5 +111,5 @@
 
 # Fichas municipais (1º/01/2027)
 
-- **Boa Esperança do Norte/MT:** nos cenários por necessidades, a Fase VII repete o FPM atual por falta do dado de pobreza, e o painel lê esse valor como mudança zero. As fichas mostram "sem cálculo". As tabelas não foram alteradas.
+- **Boa Esperança do Norte/MT:** nos cenários por necessidades, a Fase VII repete o FPM atual por falta do dado de pobreza. Esse valor não é um resultado: o painel mostra "sem dado" e as fichas, "sem cálculo". Quem usar a tabela `fase7/fpm_municipios` direto deve ignorá-lo.
 - **Lacunas de cada cidade** estão na seção "O que falta nesta ficha".
