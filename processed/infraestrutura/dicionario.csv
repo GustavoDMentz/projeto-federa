@@ -1,0 +1,93 @@
+coluna,o_que_e,unidade,fonte,municipios_com_dado
+cod_ibge,Código do IBGE com 7 dígitos,código,IBGE,5571
+municipio,Nome,texto,IBGE,5571
+uf,Estado,sigla,IBGE,5571
+regiao,Região,texto,IBGE,5571
+pop2024,População estimada em 1º de julho de 2024,pessoas,"IBGE, SIDRA 6579",5570
+faixa,"Faixa de habitantes usada nos relatórios, pela população de 2025",faixa,"Projeto Federa, Fase II",5571
+ubs__municipal,"Postos e unidades básicas de saúde, do município. Tipos do CNES: Posto de saude; centro de saude/unidade basica",unidades,"CNES, dez/2024",5570
+ubs__estadual,"Postos e unidades básicas de saúde, do Estado ou do Distrito Federal. Tipos do CNES: Posto de saude; centro de saude/unidade basica",unidades,"CNES, dez/2024",5570
+ubs__federal,"Postos e unidades básicas de saúde, da União (administração direta, autarquias e fundações). Tipos do CNES: Posto de saude; centro de saude/unidade basica",unidades,"CNES, dez/2024",5570
+ubs__empresa_publica,"Postos e unidades básicas de saúde, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Posto de saude; centro de saude/unidade basica",unidades,"CNES, dez/2024",5570
+ubs__consorcio,"Postos e unidades básicas de saúde, de consórcio público e outros. Tipos do CNES: Posto de saude; centro de saude/unidade basica",unidades,"CNES, dez/2024",5570
+saude_indigena__municipal,"Unidades de saúde indígena, do município. Tipos do CNES: Unidade de atencao a saude indigena",unidades,"CNES, dez/2024",5570
+saude_indigena__estadual,"Unidades de saúde indígena, do Estado ou do Distrito Federal. Tipos do CNES: Unidade de atencao a saude indigena",unidades,"CNES, dez/2024",5570
+saude_indigena__federal,"Unidades de saúde indígena, da União (administração direta, autarquias e fundações). Tipos do CNES: Unidade de atencao a saude indigena",unidades,"CNES, dez/2024",5570
+saude_indigena__empresa_publica,"Unidades de saúde indígena, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Unidade de atencao a saude indigena",unidades,"CNES, dez/2024",5570
+saude_indigena__consorcio,"Unidades de saúde indígena, de consórcio público e outros. Tipos do CNES: Unidade de atencao a saude indigena",unidades,"CNES, dez/2024",5570
+hospital__municipal,"Hospitais gerais e especializados, do município. Tipos do CNES: Hospital geral; hospital especializado",unidades,"CNES, dez/2024",5570
+hospital__estadual,"Hospitais gerais e especializados, do Estado ou do Distrito Federal. Tipos do CNES: Hospital geral; hospital especializado",unidades,"CNES, dez/2024",5570
+hospital__federal,"Hospitais gerais e especializados, da União (administração direta, autarquias e fundações). Tipos do CNES: Hospital geral; hospital especializado",unidades,"CNES, dez/2024",5570
+hospital__empresa_publica,"Hospitais gerais e especializados, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Hospital geral; hospital especializado",unidades,"CNES, dez/2024",5570
+hospital__consorcio,"Hospitais gerais e especializados, de consórcio público e outros. Tipos do CNES: Hospital geral; hospital especializado",unidades,"CNES, dez/2024",5570
+hospital_pequeno__municipal,"Unidades mistas, hospitais-dia e centros de parto, do município. Tipos do CNES: Unidade mista; hospital/dia - isolado; centro de parto normal - isolado",unidades,"CNES, dez/2024",5570
+hospital_pequeno__estadual,"Unidades mistas, hospitais-dia e centros de parto, do Estado ou do Distrito Federal. Tipos do CNES: Unidade mista; hospital/dia - isolado; centro de parto normal - isolado",unidades,"CNES, dez/2024",5570
+hospital_pequeno__federal,"Unidades mistas, hospitais-dia e centros de parto, da União (administração direta, autarquias e fundações). Tipos do CNES: Unidade mista; hospital/dia - isolado; centro de parto normal - isolado",unidades,"CNES, dez/2024",5570
+hospital_pequeno__empresa_publica,"Unidades mistas, hospitais-dia e centros de parto, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Unidade mista; hospital/dia - isolado; centro de parto normal - isolado",unidades,"CNES, dez/2024",5570
+hospital_pequeno__consorcio,"Unidades mistas, hospitais-dia e centros de parto, de consórcio público e outros. Tipos do CNES: Unidade mista; hospital/dia - isolado; centro de parto normal - isolado",unidades,"CNES, dez/2024",5570
+urgencia__municipal,"Prontos atendimentos e prontos-socorros, do município. Tipos do CNES: Pronto atendimento; pronto socorro geral; pronto socorro especializado",unidades,"CNES, dez/2024",5570
+urgencia__estadual,"Prontos atendimentos e prontos-socorros, do Estado ou do Distrito Federal. Tipos do CNES: Pronto atendimento; pronto socorro geral; pronto socorro especializado",unidades,"CNES, dez/2024",5570
+urgencia__federal,"Prontos atendimentos e prontos-socorros, da União (administração direta, autarquias e fundações). Tipos do CNES: Pronto atendimento; pronto socorro geral; pronto socorro especializado",unidades,"CNES, dez/2024",5570
+urgencia__empresa_publica,"Prontos atendimentos e prontos-socorros, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Pronto atendimento; pronto socorro geral; pronto socorro especializado",unidades,"CNES, dez/2024",5570
+urgencia__consorcio,"Prontos atendimentos e prontos-socorros, de consórcio público e outros. Tipos do CNES: Pronto atendimento; pronto socorro geral; pronto socorro especializado",unidades,"CNES, dez/2024",5570
+caps__municipal,"Centros de atenção psicossocial, do município. Tipos do CNES: Centro de atencao psicossocial",unidades,"CNES, dez/2024",5570
+caps__estadual,"Centros de atenção psicossocial, do Estado ou do Distrito Federal. Tipos do CNES: Centro de atencao psicossocial",unidades,"CNES, dez/2024",5570
+caps__federal,"Centros de atenção psicossocial, da União (administração direta, autarquias e fundações). Tipos do CNES: Centro de atencao psicossocial",unidades,"CNES, dez/2024",5570
+caps__empresa_publica,"Centros de atenção psicossocial, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Centro de atencao psicossocial",unidades,"CNES, dez/2024",5570
+caps__consorcio,"Centros de atenção psicossocial, de consórcio público e outros. Tipos do CNES: Centro de atencao psicossocial",unidades,"CNES, dez/2024",5570
+especialidades__municipal,"Policlínicas, clínicas de especialidade e consultórios, do município. Tipos do CNES: Policlinica; clinica/centro de especialidade; consultorio isolado",unidades,"CNES, dez/2024",5570
+especialidades__estadual,"Policlínicas, clínicas de especialidade e consultórios, do Estado ou do Distrito Federal. Tipos do CNES: Policlinica; clinica/centro de especialidade; consultorio isolado",unidades,"CNES, dez/2024",5570
+especialidades__federal,"Policlínicas, clínicas de especialidade e consultórios, da União (administração direta, autarquias e fundações). Tipos do CNES: Policlinica; clinica/centro de especialidade; consultorio isolado",unidades,"CNES, dez/2024",5570
+especialidades__empresa_publica,"Policlínicas, clínicas de especialidade e consultórios, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Policlinica; clinica/centro de especialidade; consultorio isolado",unidades,"CNES, dez/2024",5570
+especialidades__consorcio,"Policlínicas, clínicas de especialidade e consultórios, de consórcio público e outros. Tipos do CNES: Policlinica; clinica/centro de especialidade; consultorio isolado",unidades,"CNES, dez/2024",5570
+exames__municipal,"Exames, laboratórios e bancos de sangue, do município. Tipos do CNES: Unidade de apoio diagnose e terapia (sadt isolado); laboratorio de saude publica; laboratorio central de saude publica lacen; centro de atencao hemoterapia e ou hematologica",unidades,"CNES, dez/2024",5570
+exames__estadual,"Exames, laboratórios e bancos de sangue, do Estado ou do Distrito Federal. Tipos do CNES: Unidade de apoio diagnose e terapia (sadt isolado); laboratorio de saude publica; laboratorio central de saude publica lacen; centro de atencao hemoterapia e ou hematologica",unidades,"CNES, dez/2024",5570
+exames__federal,"Exames, laboratórios e bancos de sangue, da União (administração direta, autarquias e fundações). Tipos do CNES: Unidade de apoio diagnose e terapia (sadt isolado); laboratorio de saude publica; laboratorio central de saude publica lacen; centro de atencao hemoterapia e ou hematologica",unidades,"CNES, dez/2024",5570
+exames__empresa_publica,"Exames, laboratórios e bancos de sangue, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Unidade de apoio diagnose e terapia (sadt isolado); laboratorio de saude publica; laboratorio central de saude publica lacen; centro de atencao hemoterapia e ou hematologica",unidades,"CNES, dez/2024",5570
+exames__consorcio,"Exames, laboratórios e bancos de sangue, de consórcio público e outros. Tipos do CNES: Unidade de apoio diagnose e terapia (sadt isolado); laboratorio de saude publica; laboratorio central de saude publica lacen; centro de atencao hemoterapia e ou hematologica",unidades,"CNES, dez/2024",5570
+outros_atendimento__municipal,"Farmácias, vacinação, academias da saúde e outros, do município. Tipos do CNES: Farmacia; centro de imunizacao; polo academia da saude; polo de prevencao de doencas e agravos e promocao da saude; oficina ortopedica; unidade de atencao em regime residencial",unidades,"CNES, dez/2024",5570
+outros_atendimento__estadual,"Farmácias, vacinação, academias da saúde e outros, do Estado ou do Distrito Federal. Tipos do CNES: Farmacia; centro de imunizacao; polo academia da saude; polo de prevencao de doencas e agravos e promocao da saude; oficina ortopedica; unidade de atencao em regime residencial",unidades,"CNES, dez/2024",5570
+outros_atendimento__federal,"Farmácias, vacinação, academias da saúde e outros, da União (administração direta, autarquias e fundações). Tipos do CNES: Farmacia; centro de imunizacao; polo academia da saude; polo de prevencao de doencas e agravos e promocao da saude; oficina ortopedica; unidade de atencao em regime residencial",unidades,"CNES, dez/2024",5570
+outros_atendimento__empresa_publica,"Farmácias, vacinação, academias da saúde e outros, de empresa pública ou de economia mista (a fonte não diz de qual governo). Tipos do CNES: Farmacia; centro de imunizacao; polo academia da saude; polo de prevencao de doencas e agravos e promocao da saude; oficina ortopedica; unidade de atencao em regime residencial",unidades,"CNES, dez/2024",5570
+outros_atendimento__consorcio,"Farmácias, vacinação, academias da saúde e outros, de consórcio público e outros. Tipos do CNES: Farmacia; centro de imunizacao; polo academia da saude; polo de prevencao de doencas e agravos e promocao da saude; oficina ortopedica; unidade de atencao em regime residencial",unidades,"CNES, dez/2024",5570
+saude__municipal,"Soma dos nove grupos de unidades de saúde, do município",unidades,"CNES, dez/2024",5570
+saude__estadual,"Soma dos nove grupos de unidades de saúde, do Estado ou do Distrito Federal",unidades,"CNES, dez/2024",5570
+saude__federal,"Soma dos nove grupos de unidades de saúde, da União (administração direta, autarquias e fundações)",unidades,"CNES, dez/2024",5570
+saude__empresa_publica,"Soma dos nove grupos de unidades de saúde, de empresa pública ou de economia mista (a fonte não diz de qual governo)",unidades,"CNES, dez/2024",5570
+saude__consorcio,"Soma dos nove grupos de unidades de saúde, de consórcio público e outros",unidades,"CNES, dez/2024",5570
+hospital__sem_fins_lucrativos,"Hospitais gerais e especializados, de entidade sem fins lucrativos (não é pública; só contexto). Tipos do CNES: Hospital geral; hospital especializado",unidades,"CNES, dez/2024",5570
+hospital__empresas,"Hospitais gerais e especializados, de empresa privada (não é pública; só contexto). Tipos do CNES: Hospital geral; hospital especializado",unidades,"CNES, dez/2024",5570
+leitos_sus__municipal,Leitos do SUS em hospitais do município,leitos,"CNES, dez/2024",5570
+leitos_sus__estadual,Leitos do SUS em hospitais do Estado ou do Distrito Federal,leitos,"CNES, dez/2024",5570
+leitos_sus__federal,"Leitos do SUS em hospitais da União (administração direta, autarquias e fundações)",leitos,"CNES, dez/2024",5570
+leitos_sus__empresa_publica,Leitos do SUS em hospitais de empresa pública ou de economia mista (a fonte não diz de qual governo),leitos,"CNES, dez/2024",5570
+leitos_sus__consorcio,Leitos do SUS em hospitais de consórcio público e outros,leitos,"CNES, dez/2024",5570
+leitos_sus__sem_fins_lucrativos,Leitos do SUS em hospitais de entidade sem fins lucrativos (não é pública; só contexto),leitos,"CNES, dez/2024",5570
+leitos_sus__empresas,Leitos do SUS em hospitais de empresa privada (não é pública; só contexto),leitos,"CNES, dez/2024",5570
+escolas_creche__municipal,"Escolas com creche, do município. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_creche__estadual,"Escolas com creche, do Estado ou do Distrito Federal. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_creche__federal,"Escolas com creche, da União (administração direta, autarquias e fundações). Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_creche__privada,"Escolas com creche, privadas (só contexto). Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_pre_escola__municipal,"Escolas com pré-escola, do município. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_pre_escola__estadual,"Escolas com pré-escola, do Estado ou do Distrito Federal. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_pre_escola__federal,"Escolas com pré-escola, da União (administração direta, autarquias e fundações). Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_pre_escola__privada,"Escolas com pré-escola, privadas (só contexto). Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_iniciais__municipal,"Escolas com os anos iniciais do fundamental, do município. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_iniciais__estadual,"Escolas com os anos iniciais do fundamental, do Estado ou do Distrito Federal. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_iniciais__federal,"Escolas com os anos iniciais do fundamental, da União (administração direta, autarquias e fundações). Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_iniciais__privada,"Escolas com os anos iniciais do fundamental, privadas (só contexto). Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_finais__municipal,"Escolas com os anos finais do fundamental, do município. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_finais__estadual,"Escolas com os anos finais do fundamental, do Estado ou do Distrito Federal. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_finais__federal,"Escolas com os anos finais do fundamental, da União (administração direta, autarquias e fundações). Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_finais__privada,"Escolas com os anos finais do fundamental, privadas (só contexto). Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_creche__total,"Escolas com creche, de todos os donos, inclusive privados. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_pre_escola__total,"Escolas com pré-escola, de todos os donos, inclusive privados. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_fundamental__total,"Escolas com ensino fundamental, de todos os donos, inclusive privados. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_iniciais__total,"Escolas com os anos iniciais do fundamental, de todos os donos, inclusive privados. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_anos_finais__total,"Escolas com os anos finais do fundamental, de todos os donos, inclusive privados. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+escolas_medio__total,"Escolas com ensino médio, de todos os donos, inclusive privados. Uma escola com mais de uma etapa aparece em cada uma",escolas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+matriculas_medio__municipal,Matrículas no ensino médio em escolas do município,matrículas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+matriculas_medio__estadual,Matrículas no ensino médio em escolas do Estado ou do Distrito Federal,matrículas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+matriculas_medio__federal,"Matrículas no ensino médio em escolas da União (administração direta, autarquias e fundações)",matrículas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+matriculas_medio__privada,Matrículas no ensino médio em escolas privadas (só contexto),matrículas,"Inep, Censo Escolar 2024, pelo IBGE",5570
+matriculas_medio__total,"Matrículas no ensino médio em escolas de todos os donos, inclusive privados",matrículas,"Inep, Censo Escolar 2024, pelo IBGE",5570

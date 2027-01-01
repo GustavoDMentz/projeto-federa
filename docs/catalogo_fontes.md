@@ -18,7 +18,9 @@ Hashes SHA-256, datas de acesso e URLs exatas de cada arquivo: `manifest/manifes
 | FPM e transferências constitucionais | Tesouro Transparente (CKAN) | transferencias-constitucionais-para-municipios | 75 arquivos mensais 2019-2025; 9 meses ausentes no portal | ok, com lacunas |
 | Receitas, despesas, FPM bruto/líquido | Tesouro, SICONFI (DCA Anexos I-C, I-D, I-E) | apidatalake.tesouro.gov.br/ords/siconfi/tt/dca | 2019-2025, 21 pacotes (116.991 consultas, 0 falhas); 5.520 a 5.565 municípios com DCA por ano | ok |
 | FINBRA em lote | Tesouro, SICONFI | siconfi.tesouro.gov.br | — | exige hCaptcha; não usado |
-| Infraestrutura pública | a definir | — | — | aguardando definição |
+| Infraestrutura pública: unidades de saúde por dono | Ministério da Saúde, CNES pelo TabNet | cnes/cnv/estabbr.def, dez/2024 | 5.570 | ok |
+| Infraestrutura pública: escolas por dono | Inep, Sinopse da Educação Básica 2024, republicada pelo IBGE | servicodados.ibge.gov.br/api/v1/pesquisas/13 | 5.570 | ok; sem o total de escolas sem repetir etapa |
+| Infraestrutura pública: hospitais de empresa pública | Ministério da Saúde, dados abertos | CNES/cnes_estabelecimentos_csv.zip, 26/12/2026 | 43 hospitais | ok; só o recorte é guardado |
 
 ## Variáveis da base
 - Censo 2022: `pop_censo2022`, `area_km2`, `densidade_hab_km2`, `pop_urbana_2022`, `pop_rural_2022`,

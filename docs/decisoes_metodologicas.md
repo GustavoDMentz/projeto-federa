@@ -133,3 +133,7 @@
 8. **Pesos sorteados (C16):** cada critério volta a somar 1 depois do custo de escala, como nos cenários fixos.
 9. **Coeficientes (C18):** o deduzido do pagamento continua na conta principal. O oficial do TCU entra como conferência e como variante.
 10. **Classes de evidência:** fato descritivo; associação; causal, sob hipóteses; causal provisório; simulação condicional; hipótese exploratória; não identificado.
+
+# Infraestrutura pública (1º/01/2027)
+
+11. **Definição:** equipamentos por dono, escolhida por quem conduz o projeto. O dono é o da natureza jurídica no cadastro. Empresa pública fica em coluna própria, e vazio não vira zero. Regras completas em `docs/infraestrutura.md`.

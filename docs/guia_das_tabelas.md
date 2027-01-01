@@ -144,3 +144,8 @@ Abrir: `relatorios/painel/painel_federa.html`, um arquivo só, que funciona no n
 - Etapas novas: `run_phase3.py --etapas diferencial`, `run_phase6.py --etapas pos_auditoria`, `run_phase7.py --etapas pos_auditoria`. Validação das fontes: `code/validacao/`.
 - `processed/novos_dados/`: `ideb_longo` (Ideb por cidade, rede e ano), `ideb_fpm` (todas as especificações da C20), `rais_validade*`, `rais_diagnostico_*`, `rais_saidas`, `rais_salarios` e `transicao_com_taxa_medida` (C19), `deslocamento_*`. Regras e leitura em `docs/auditoria/novos_dados/`.
 - `processed/fechamento/`: `c12_pares` e `c12_blocos` (efeito por par de anos e entre blocos) e `c21_populacao` (cidades perto dos limites, população de 2013 a 2026).
+
+# Relatório técnico e infraestrutura (1º/01/2027)
+
+- `processed/infraestrutura/`: `infraestrutura_municipal` (uma linha por cidade, 92 colunas), `dicionario`, `lacunas`, `conferencia_totais`, `saude_por_tipo_e_dono`, `situacao_das_cidades`, `hospitais_empresa_publica` e os resumos por faixa, região e Estado. Refazer: `python3 -B code/infraestrutura/infraestrutura.py montar`.
+- `relatorios/tecnico/`: relatório técnico único. Refazer: `python3 -I -B code/relatorio_tecnico/relatorio_unico.py --raiz . --destino relatorios/tecnico`.

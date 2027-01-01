@@ -153,7 +153,7 @@ A PEC 188/2019, que previa incorporar às vizinhas parte das cidades de até 5 m
 - **Se o dinheiro das minicidades é bem ou mal gasto.** Sabemos que elas recebem e gastam mais por morador, não o que aconteceria se recebessem menos.
 - **Quanto do gasto extra é inevitável.** Escala e dinheiro disponível não se separam nestes dados.
 - **O efeito social de outra regra.** Nenhuma simulação prevê isso. Não achar ganho com dinheiro a mais não garante que cortes sejam inofensivos.
-- **O papel da infraestrutura pública.** Ela estava no plano, mas ainda não foi definida e não está na base.
+- **O papel da infraestrutura pública.** Hospitais, postos e escolas já estão contados por dono em cada cidade, mas ainda não entraram nas análises.
 - **O gasto do Estado e da União em cada cidade.** Hospitais estaduais, polícia e ensino médio influenciam o IPS e não aparecem nas contas das prefeituras.
 
 **E há perguntas que dado nenhum decide.** Cada cidade deve ter um mínimo garantido, ou cada morador deve valer o mesmo? Quanto deve pesar a pobreza? Quem arca com a transição? O estudo mostra o que cada escolha custa e quem ela atinge, não qual é a certa.

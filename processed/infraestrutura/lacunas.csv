@@ -1,0 +1,5 @@
+cod_ibge,municipio,uf,bloco,motivo
+5101837,Boa Esperança do Norte,MT,unidades de saúde,sem nenhum estabelecimento no CNES de dez/2024 com este código
+1400605,São Luiz do Anauá,RR,unidades de saúde,"o cadastro de dez/2024 não traz nenhum posto ou unidade básica; o zero foi mantido, mas pode ser falha de registro"
+5210307,Israelândia,GO,unidades de saúde,"o cadastro de dez/2024 não traz nenhum posto ou unidade básica; o zero foi mantido, mas pode ser falha de registro"
+5101837,Boa Esperança do Norte,MT,escolas,município fora da tabela de 2024 da fonte

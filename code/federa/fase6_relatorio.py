@@ -368,7 +368,7 @@ Juntando os três métodos, nenhum resultado do salto, a única comparação pre
 - **Contas declaradas pelas prefeituras.** Linhas ausentes de administração, Legislativo, saúde e educação não viram zero. Em assistência, previdência e urbanismo, ausência em declaração entregue conta como zero.
 - **O IPS mistura anos de 2010 a 2025.** O indicador de expectativa de vida, de 2010, não pode responder ao FPM recente; a versão sem indicadores sobrepostos o retira.
 {_escolas()}
-- **Infraestrutura pública** segue sem definição e não entrou.
+- **Infraestrutura pública** não entrou nesta fase. Foi definida depois, em 1º/01/2027 (relatório técnico único, seção 2.5).
 
 # 10. Próximo passo
 

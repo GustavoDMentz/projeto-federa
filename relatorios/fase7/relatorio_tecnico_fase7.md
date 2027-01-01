@@ -91,17 +91,15 @@ Foram sorteados 4.000 conjuntos de pesos entre os seis critérios, sem preferên
 - **País:** 3.630 cidades quase sempre perdem, 339 quase sempre ganham e, para 1.600, a resposta depende dos pesos.
 - **Quinto mais pobre:** a variação vai de −25% a +32%. O FPM atual já dá mais por habitante às áreas pobres, porque muitas são cidades pequenas ou médias do Norte e do Nordeste.
 
-| Área | Efeito de virar município (%) | Erro-padrão | Distingue-se de zero? | Inverso aritmético (R$ bi) |
-|:---|---:|---:|:---|---:|
-| Despesa total | +5,0 | 2,3 | sim | 4,5 |
-| Administração e planejamento | +7,4 | 3,1 | sim | 0,9 |
-| Legislativo | +11,1 | 3,2 | sim | 0,3 |
-| Transporte | +18,5 | 1,5 | sim |  |
-| Saúde e saneamento | +7,6 | 3,5 | sim |  |
-| Habitação e urbanismo | +8,5 | 1,0 | sim |  |
-| Educação | +1,1 | 2,6 | não |  |
-| Assistência e previdência | +3,7 | 4,1 | não |  |
-| FPM por habitante | +12,0 | 2,0 | sim |  |
+| Critério | Até 5 mil, sem custo de escala | Até 5 mil, com todo o custo | Vezes o custo medido para empatar | Quinto mais pobre, sem custo de escala |
+|:--------------------------|-----------:|-----------:|-----------:|-----------:|
+| Pesos centrais | −77% | −60% | 2,6 | −4% |
+| Só população | −80% | −64% | 2,8 | −37% |
+| Só pobreza (até meio salário mínimo por pessoa) | −80% | −65% | 2,9 | +17% |
+| Só crianças de 0 a 14 anos | −81% | −66% | 2,9 | −25% |
+| Só pessoas de 65 anos ou mais | −74% | −53% | 2,3 | −44% |
+| Só falta de água, esgoto e coleta de lixo | −61% | −33% | 1,7 | +41% |
+| Só analfabetismo, 15 anos ou mais | −68% | −45% | 2,1 | +58% |
 
 A coluna "vezes o custo" responde a uma pergunta direta: quanto o custo extra das pequenas teria de ser maior que o medido para que elas recebessem, por aquele critério, o que já recebem. Se o custo medido bastasse, o número seria 1. **Em nenhum critério ele basta.**
 
@@ -384,10 +382,12 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 - **Igualar salários entre as cidades fundidas** poderia custar mais. Não há dado para medir. A seção 6.3 mostra quanto bastaria para a economia sumir.
 - **Vizinhança** pela malha simplificada do IBGE, e distância em linha reta entre os centros dos territórios, não entre as sedes.
 - **Compensação aos polos:** só internações do SUS de 2024. Ambulatório e escolas não entram; pares de cidades entre Estados (1,3%) são estimados.
-- **Infraestrutura pública** segue sem definição e não entrou.
+- **Infraestrutura pública** não entrou nesta fase. Foi definida depois, em 1º/01/2027 (relatório técnico único, seção 2.5).
 - **O que melhoraria os resultados:** a regra salarial que valeria depois da fusão e dados melhores de servidores temporários, que a Rais registra pela metade; e contas de cidades que de fato se fundiram, que não existem no Brasil recente.
 
 # 12. O que falta dos entregáveis do projeto
+
+Situação de 29/12/2026. A lista atual está no relatório técnico único, anexo A.
 
 | Entregável | Situação |
 |:------------------------------|:--------------------------------------------------------------|

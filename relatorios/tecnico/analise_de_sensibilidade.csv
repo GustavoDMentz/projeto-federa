@@ -1,0 +1,29 @@
+﻿fase,conclusao_testada,o_que_foi_variado,o_que_aconteceu,resiste
+II,"FPM por habitante é muito desigual (Gini de 0,434 em 2025)","Cada ano isolado, de 2019 a 2025","Gini de 0,429 a 0,435",Resiste
+II,Valor igual por habitante faz 5.084 cidades perderem,População do Censo; manter os 10% das capitais,Perdem 5.083 e 4.849,O sentido resiste; o tamanho muda
+II,Parte fixa por cidade cobre de 23% a 30% do que as de até 5 mil recebem a mais,Cidade típica ou os 10% mais enxutos,23% e 30%,Resiste
+III,"10% mais gasto, IPS +0,13 ponto",Tirar os indicadores que já contêm gasto ou renda,"+0,01 ponto, sem se distinguir de zero",Não resiste
+III,Cidades de até 5 mil gastam 85% a mais por habitante,Sem resultados sociais; só Estado; sem previdência; com tributos próprios; Censo em todos os anos; só 2024 e 2025,de 79% a 92%,Resiste como associação; a causa não é identificada
+III,"O mesmo, com receita, FPM ou população no modelo",Controles que repetem o gasto ou o tamanho,de 2% a 11%,Não é parcela explicada (seção 4.3)
+III,Retorno decrescente nos serviços municipais,Quatro grupos de porte; outros índices,"Mesmo sinal nos quatro portes, nenhum com p abaixo de 0,05; sem sinal no IPS",Evidência moderada
+III,Ordem das cidades no DEA,"Nove variantes de insumo, resultado, extremos e método","Correlação com a principal de 0,91 a 1,00",Resiste dentro do DEA
+III,Ordem das cidades entre métodos,DEA de resultado contra SFA de resultado,"Correlação de 0,41",Não resiste
+IV,"Descontar pacientes de fora leva os 85% a 88,7%","Conta bruta e líquida, peso das internações, todos os hospitais, sem fluxos entre Estados, pares reais","de 86,7% a 89,3%",Resiste
+IV,Há 412 polos de internação,"Pares estimados, seis versões, e pares reais",412 em todas,Resiste
+IV,Saldo hospitalar de cada cidade,Pares estimados contra pares reais,20 cidades com sinal trocado na conta bruta,Não usar para uma cidade isolada
+IV,Polos gastam mais com hospital,Polos das internações ou da pesquisa do IBGE,+62 (não se distingue de zero) ou +162 reais por morador,Não resiste
+V,Intervalo típico no IPS cobre 27% da lista,"Pesos variando 10%, 25% ou 50%","17%, 26%, 43%",A largura é em parte escolha do estudo
+V,As 20 primeiras do IPS,"18 mudanças de peso, de indicadores e de componentes",de 5 a 17 continuam entre as 20,"O grupo do alto resiste; a lista, não"
+V,Desempenho ajustado pelo dinheiro,Somar condições sociais ao ajuste,"Correlação entre as versões cai para 0,52",Não resiste: é outra pergunta
+VI,"10% mais FPM, receita +2,9%","28 modelos de tempo, curva, amostra e erro-padrão","de +1,9% a +3,1%, todos com p abaixo de 0,05",Resiste
+VI,"10% mais FPM, despesa +2,1%",Os mesmos modelos,"de +0,8% a +2,3%; só em 2019 a 2022 não se distingue de zero","O sinal resiste; o tamanho, não"
+VI,"Investimento sobe +6,1%",Só dentro dos períodos; com atrasos e reta própria,"+2,3% e +0,2%, sem se distinguir de zero",Não resiste
+VI,Ganho no IPS não detectado,Três limites a menos; curva da população; janelas; sorteio local,"Um caso com p abaixo de 0,05 (+0,35 ponto, sem três limites), sem correção para vários testes","Resiste, com um indício isolado"
+VI,Ganho no Ideb não detectado,16 recortes secundários,"5 com p abaixo de 0,05, todos positivos, sem correção",Resiste no teste principal; fica a hipótese
+VII,"Até 5 mil perdem FPM com pesos de população, pobreza e necessidades","8 mil sorteios de pesos, com e sem custo de escala",queda de 42% a 80%,Resiste
+VII,"O mesmo, com território ou população rural",Até 30% do fundo em cada critério,queda de 50 a 73%,Resiste
+VII,Quinto mais pobre da população ganha com necessidades,"Pesos sorteados, com custo de escala",Ganha em 56% dos sorteios,Depende do peso da pobreza
+VII,"Cidades que perdem mais de 20% da receita, no cenário 2",Três medidas de receita,1.355 / 1.502 / 1.786,A ordem de grandeza resiste
+VII,"Fusão até 5 mil rende 2,3 bilhões no 10º ano, com serviços parados",Serviços 1% a 5% mais caros; Câmara depois de 4 anos; juros de 3% a 8%,"Valor presente de 20 anos de −30,6 a 31,4 bilhões, a 3%",Não resiste: o sinal muda
+VII,Ritmo de saída de servidores (suposição de 2% a 5% ao ano),"Taxa medida na Rais 2024 (3,9%)","Cenário vai de 2,30 para 2,32 bilhões",Resiste
+VII,Compensação aos polos pesa sobre as menores,Oito outras formas de medir o uso,Mesmo sinal do saldo em 95% ou mais das cidades,Resiste

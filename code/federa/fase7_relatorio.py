@@ -46,7 +46,7 @@ def gerar():
     fxa = lambda x: b1(x.central) + ("" if pd.isna(x.faixa90_inf) else f" ({b1(x.faixa90_inf)} a {b1(x.faixa90_sup)})"); t_mt = "| Conta | O que supõe | R$ bilhões | % do gasto das envolvidas |\n|:---|:---|---:|---:|\n" + "".join(f"| {x.medida} | {x.suposicao} | {fxa(x)}, {x.periodicidade} | {b1(x.pct_do_gasto_das_envolvidas)} |\n" for x in mt.itertuples())
     t_vp = "| Câmara | Serviços das fundidas | Saldo no 10º ano | Valor presente a 3% | a 5% | a 8% |\n|:---|:---|---:|---:|---:|---:|\n" + "".join(f"| {x.camara.replace('Câmara ', '')} | {x.servicos} | {b1(x.saldo_no_10o_ano_bi)} | {b1(x.valor_presente_3pct_bi)} | {b1(x.valor_presente_5pct_bi)} | {b1(x.valor_presente_8pct_bi)} |\n" for x in vp.itertuples())
     t_li = "| Pergunta | Taxa | Economia da Câmara | Aumento dos serviços que zera a conta (%) |\n|:---|---:|:---|---:|\n" + "".join(f"| {x.metrica} | {'' if pd.isna(x.taxa) else b0(100 * x.taxa) + '%'} | {x.camara} | {b2(x.limiar_pct)} |\n" for x in li_.itertuples())
-    t_em = "| Área | Efeito de virar município (%) | Erro-padrão | Distingue-se de zero? | Inverso aritmético (R$ bi) |\n|:---|---:|---:|:---|---:|\n" + "".join(f"| {x.area} | {sg(x.efeito_da_emancipacao_pct, 1)} | {b1(x.erro_padrao_pct)} | {'sim' if x.significativo_a_5pct else 'não'} | {'' if pd.isna(x.inverso_aritmetico_bi) else b1(x.inverso_aritmetico_bi)} |\n" for x in em_.itertuples())
+    t_ld = "| Área | Efeito de virar município (%) | Erro-padrão | Distingue-se de zero? | Inverso aritmético (R$ bi) |\n|:---|---:|---:|:---|---:|\n" + "".join(f"| {x.area} | {sg(x.efeito_da_emancipacao_pct, 1)} | {b1(x.erro_padrao_pct)} | {'sim' if x.significativo_a_5pct else 'não'} | {'' if pd.isna(x.inverso_aritmetico_bi) else b1(x.inverso_aritmetico_bi)} |\n" for x in em_.itertuples())
     t_ij = "| Conta | Mediana | Faixa de 90% |\n|:---|---:|---:|\n" + "".join(f"| {x.medida.strip()} | {b1(x.mediana)} | {b1(x.faixa90_inf)} a {b1(x.faixa90_sup)} |\n" for x in ij.itertuples())
     txt = f"""---
 title: "Projeto Federa, Fase VII: contrafactuais"
@@ -212,7 +212,7 @@ A primeira linha olha um ano só, já com tudo implantado. As outras somam 20 an
 
 Lima e Leite [6] compararam áreas que viraram município nos anos 1990 com áreas que tentaram e não conseguiram. **Todos os resultados de gasto publicados, e o do FPM:**
 
-{t_em}
+{t_ld}
 - **A versão anterior deste relatório citava só administração e Legislativo.** Com essas duas áreas, o inverso aritmético dá R$ {b1(ext)} bilhão. Com a despesa total, R$ {b1(e_.inverso_aritmetico_bi['Despesa total'])} bilhões. A frase que usava o primeiro número para apoiar a nossa conta foi retirada.
 - **Nenhum dos dois mede a economia de uma fusão.** O FPM por habitante das cidades novas subiu {b0(e_.efeito_da_emancipacao_pct['FPM por habitante'])}%, então parte do gasto maior segue o dinheiro. Parte pode ser serviço que antes faltava. E desfazer uma cidade décadas depois não é o contrário de criá-la: servidores, prédios e contratos ficam.
 
@@ -279,10 +279,12 @@ A Fase VI mediu, em cidades de 8,5 a 61 mil habitantes, que 10% a mais de FPM el
 - **Igualar salários entre as cidades fundidas** poderia custar mais. Não há dado para medir. A seção 6.3 mostra quanto bastaria para a economia sumir.
 - **Vizinhança** pela malha simplificada do IBGE, e distância em linha reta entre os centros dos territórios, não entre as sedes.
 - **Compensação aos polos:** só internações do SUS de 2024. Ambulatório e escolas não entram; pares de cidades entre Estados (1,3%) são estimados.
-- **Infraestrutura pública** segue sem definição e não entrou.
+- **Infraestrutura pública** não entrou nesta fase. Foi definida depois, em 1º/01/2027 (relatório técnico único, seção 2.5).
 - **O que melhoraria os resultados:** a regra salarial que valeria depois da fusão e dados melhores de servidores temporários, que a Rais registra pela metade; e contas de cidades que de fato se fundiram, que não existem no Brasil recente.
 
 # 12. O que falta dos entregáveis do projeto
+
+Situação de 29/12/2026. A lista atual está no relatório técnico único, anexo A.
 
 | Entregável | Situação |
 |:------------------------------|:--------------------------------------------------------------|

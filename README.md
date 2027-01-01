@@ -16,6 +16,7 @@ A União reparte uma parte dos impostos federais entre as prefeituras. Esse repa
 | Entender em 5 minutos | [As respostas curtas](#as-respostas-curtas), logo abaixo |
 | Ver a minha cidade | [Painel interativo](relatorios/painel/painel_federa.html): baixe o arquivo e abra no navegador. Funciona sem internet |
 | Ler o resumo completo | [Relatório executivo](relatorios/executivo/relatorio_executivo.md), também em [Word](relatorios/executivo/relatorio_executivo.docx) |
+| Ler o estudo inteiro, com métodos | [Relatório técnico](relatorios/tecnico/relatorio_tecnico_federa.md), também em [PDF](relatorios/tecnico/relatorio_tecnico_federa.pdf) e [Word](relatorios/tecnico/relatorio_tecnico_federa.docx) |
 | Conferir os métodos | [Relatórios por fase](#relatórios-por-fase) e [auditoria](#auditoria-e-correções) |
 | Usar os dados ou o código | [Como reproduzir](#como-reproduzir) e [guia das tabelas](docs/guia_das_tabelas.md) |
 
@@ -262,7 +263,7 @@ Parte das referências dos relatórios técnicos foi lida em resumo, não no tex
 
 | Pasta | Conteúdo |
 |:---|:---|
-| `relatorios/` | Relatório executivo, relatórios das Fases II a VII, painel e gráficos desta página |
+| `relatorios/` | Relatório executivo, relatório técnico único, relatórios das Fases II a VII, painel e gráficos desta página |
 | `processed/` | Tabelas finais, em Parquet e CSV. A principal é `base_municipal_consolidada`, com uma linha por município |
 | `code/` | Código em Python, um `run_phaseN.py` por fase, e testes em `code/tests/` |
 | `docs/` | Fontes, decisões, limitações, [guia das tabelas](docs/guia_das_tabelas.md) e auditoria |
@@ -339,7 +340,7 @@ Ficaram na base a nota geral do IPS, as três dimensões e os 12 componentes, co
 | IBGE | Censos 2010 e 2022, estimativas de população, PIB dos Municípios, REGIC 2018, MUNIC, malha municipal | Dados do Poder Executivo federal, de uso livre com a fonte citada (Decreto 8.777/2016) |
 | Tribunal de Contas da União | Coeficientes do FPM por município, 2014 a 2025 | Publicação oficial, de uso livre com a fonte citada |
 | Ministério da Saúde | SIH, SIA, CNES, SIM e Sinasc, em tabelas somadas do TabNet | Idem |
-| Inep | Ideb por município, 2005 a 2025 | Idem |
+| Inep | Ideb por município, 2005 a 2025; escolas por dono em 2024, lidas pelo IBGE | Idem |
 | Ministério do Trabalho | Rais 2024, vínculos públicos sem identificação, só em somas | Idem |
 | Banco Central | IPCA (série 433 do SGS) | Idem |
 | Instituto IPS Brasil | IPS Brasil 2026 | Relatórios em CC BY 4.0; exportação do site com direitos reservados, por isso fora daqui |
@@ -349,8 +350,7 @@ A ODbL pede que bases derivadas dela, quando publicadas, mantenham a mesma licen
 ## O que ainda falta
 
 - Fichas individuais dos municípios (o painel já traz uma versão resumida)
-- Relatório técnico único, reunindo as fases
-- Infraestrutura pública: estava no plano, mas ainda não foi definida e não está na base
+- Usar a infraestrutura pública nas análises: hospitais, postos e escolas já estão contados por dono em cada cidade ([tabela](processed/infraestrutura/infraestrutura_municipal.csv)), mas não entraram em nenhum modelo
 - População de 2023: o IBGE não publicou estimativa para esse ano
 
 ## Como citar

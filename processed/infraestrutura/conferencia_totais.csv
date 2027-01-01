@@ -1,0 +1,82 @@
+coluna,soma_dos_municipios,total_da_fonte,fonte_do_total,diferenca
+ubs__municipal,48631,48631,"TabNet, tabela Brasil",0
+ubs__estadual,857,857,"TabNet, tabela Brasil",0
+ubs__federal,74,74,"TabNet, tabela Brasil",0
+ubs__empresa_publica,6,6,"TabNet, tabela Brasil",0
+ubs__consorcio,0,0,"TabNet, tabela Brasil",0
+saude_indigena__municipal,80,80,"TabNet, tabela Brasil",0
+saude_indigena__estadual,0,0,"TabNet, tabela Brasil",0
+saude_indigena__federal,1097,1097,"TabNet, tabela Brasil",0
+saude_indigena__empresa_publica,0,0,"TabNet, tabela Brasil",0
+saude_indigena__consorcio,0,0,"TabNet, tabela Brasil",0
+hospital__municipal,1966,1966,"TabNet, tabela Brasil",0
+hospital__estadual,653,653,"TabNet, tabela Brasil",0
+hospital__federal,79,79,"TabNet, tabela Brasil",0
+hospital__empresa_publica,34,34,"TabNet, tabela Brasil",0
+hospital__consorcio,3,3,"TabNet, tabela Brasil",0
+hospital__sem_fins_lucrativos,1811,1811,"TabNet, tabela Brasil",0
+hospital__empresas,1959,1959,"TabNet, tabela Brasil",0
+hospital_pequeno__municipal,528,528,"TabNet, tabela Brasil",0
+hospital_pequeno__estadual,53,53,"TabNet, tabela Brasil",0
+hospital_pequeno__federal,2,2,"TabNet, tabela Brasil",0
+hospital_pequeno__empresa_publica,2,2,"TabNet, tabela Brasil",0
+hospital_pequeno__consorcio,2,2,"TabNet, tabela Brasil",0
+urgencia__municipal,1586,1586,"TabNet, tabela Brasil",0
+urgencia__estadual,122,122,"TabNet, tabela Brasil",0
+urgencia__federal,1,1,"TabNet, tabela Brasil",0
+urgencia__empresa_publica,1,1,"TabNet, tabela Brasil",0
+urgencia__consorcio,1,1,"TabNet, tabela Brasil",0
+caps__municipal,3417,3417,"TabNet, tabela Brasil",0
+caps__estadual,53,53,"TabNet, tabela Brasil",0
+caps__federal,4,4,"TabNet, tabela Brasil",0
+caps__empresa_publica,0,0,"TabNet, tabela Brasil",0
+caps__consorcio,6,6,"TabNet, tabela Brasil",0
+especialidades__municipal,8615,8615,"TabNet, tabela Brasil",0
+especialidades__estadual,614,614,"TabNet, tabela Brasil",0
+especialidades__federal,135,135,"TabNet, tabela Brasil",0
+especialidades__empresa_publica,36,36,"TabNet, tabela Brasil",0
+especialidades__consorcio,178,178,"TabNet, tabela Brasil",0
+exames__municipal,1925,1925,"TabNet, tabela Brasil",0
+exames__estadual,392,392,"TabNet, tabela Brasil",0
+exames__federal,121,121,"TabNet, tabela Brasil",0
+exames__empresa_publica,5,5,"TabNet, tabela Brasil",0
+exames__consorcio,19,19,"TabNet, tabela Brasil",0
+outros_atendimento__municipal,6927,6927,"TabNet, tabela Brasil",0
+outros_atendimento__estadual,166,166,"TabNet, tabela Brasil",0
+outros_atendimento__federal,8,8,"TabNet, tabela Brasil",0
+outros_atendimento__empresa_publica,0,0,"TabNet, tabela Brasil",0
+outros_atendimento__consorcio,1,1,"TabNet, tabela Brasil",0
+leitos_sus__municipal,95351,95351,"TabNet, soma da fonte",0
+leitos_sus__estadual,74222,74222,"TabNet, soma da fonte",0
+leitos_sus__federal,5127,5127,"TabNet, soma da fonte",0
+leitos_sus__empresa_publica,6849,6849,"TabNet, soma da fonte",0
+leitos_sus__consorcio,288,288,"TabNet, soma da fonte",0
+leitos_sus__sem_fins_lucrativos,116757,116757,"TabNet, soma da fonte",0
+leitos_sus__empresas,15302,15302,"TabNet, soma da fonte",0
+escolas_creche__municipal,47898,47898,"IBGE, linha Brasil",0
+escolas_creche__estadual,160,160,"IBGE, linha Brasil",0
+escolas_creche__federal,19,19,"IBGE, linha Brasil",0
+escolas_creche__privada,29993,29993,"IBGE, linha Brasil",0
+escolas_pre_escola__municipal,70343,70343,"IBGE, linha Brasil",0
+escolas_pre_escola__estadual,817,817,"IBGE, linha Brasil",0
+escolas_pre_escola__federal,23,23,"IBGE, linha Brasil",0
+escolas_pre_escola__privada,28952,28952,"IBGE, linha Brasil",0
+escolas_anos_iniciais__municipal,70306,70306,"IBGE, linha Brasil",0
+escolas_anos_iniciais__estadual,8600,8600,"IBGE, linha Brasil",0
+escolas_anos_iniciais__federal,26,26,"IBGE, linha Brasil",0
+escolas_anos_iniciais__privada,24182,24182,"IBGE, linha Brasil",0
+escolas_anos_finais__municipal,28940,28940,"IBGE, linha Brasil",0
+escolas_anos_finais__estadual,17966,17966,"IBGE, linha Brasil",0
+escolas_anos_finais__federal,41,41,"IBGE, linha Brasil",0
+escolas_anos_finais__privada,14771,14771,"IBGE, linha Brasil",0
+escolas_creche__total,78070,78070,"IBGE, linha Brasil",0
+escolas_pre_escola__total,100135,100135,"IBGE, linha Brasil",0
+escolas_fundamental__total,120935,120935,"IBGE, linha Brasil",0
+escolas_anos_iniciais__total,103114,103114,"IBGE, linha Brasil",0
+escolas_anos_finais__total,61718,61718,"IBGE, linha Brasil",0
+escolas_medio__total,29993,29993,"IBGE, linha Brasil",0
+matriculas_medio__municipal,41041,41041,"IBGE, linha Brasil",0
+matriculas_medio__estadual,6475182,6475182,"IBGE, linha Brasil",0
+matriculas_medio__federal,243625,243625,"IBGE, linha Brasil",0
+matriculas_medio__privada,1030548,1030548,"IBGE, linha Brasil",0
+matriculas_medio__total,7790396,7790396,"IBGE, linha Brasil",0

@@ -1,0 +1,47 @@
+﻿fase,hipotese,situacao,o_que_os_dados_mostram,classe_de_evidencia
+II,Cidades muito pequenas são muito beneficiadas pelo FPM,Sustentada,"5,0 vezes a fatia delas na população",Fato descritivo
+II,O FPM maior das pequenas acompanha a pobreza,Rejeitada,"A faixa mais pobre é a de 17 a 30,6 mil habitantes",Fato descritivo
+II,O custo fixo da máquina explica o FPM extra das pequenas,Rejeitada,Cobre de 23% a 30% do que recebem acima da média por morador,Associação
+II,Os degraus são a principal causa da diferença entre portes,Rejeitada,"Tirá-los move 1,1% do fundo",Simulação condicional
+II,Valor igual por habitante favorece os mais pobres,Rejeitada,O quinto mais pobre perderia 37%,Simulação condicional
+II,Pequenas arrecadam pouco só por serem pequenas,Rejeitada,"Até 10.188 habitantes, associação com o tamanho não detectada; com a base econômica, sim",Associação
+III,Municípios pequenos são menos eficientes,Não identificada,"Gastam mais por morador; com o mesmo gasto não se detecta resultado menor, e o DEA de segunda etapa aponta o contrário",Associação
+III,Municípios grandes são mais eficientes,Sem apoio,"O gasto por morador quase para de cair perto de 50 mil; com o mesmo gasto, o resultado não é maior",Associação
+III,Mais gasto por habitante traz IPS melhor,Sem apoio,"No IPS publicado, a associação vem de dois indicadores de emprego",Associação
+III,Os retornos do gasto diminuem,Sustentada em parte,"Só nos serviços municipais, com evidência moderada",Associação
+III,O IPS publicado serve direto para medir eficiência,Rejeitada,Dez indicadores se sobrepõem ao gasto ou aos controles,Associação
+III,DEA e SFA apontam os mesmos municípios,Rejeitada,"Correlação de 0,41",Associação
+III,Cidades vizinhas são independentes,Rejeitada,Há dependência espacial nos resíduos,Associação
+IV,O gasto maior das pequenas vem de atenderem gente de fora,Rejeitada,Elas quase não atendem: têm 1 dos 412 polos,Fato descritivo
+IV,Descontar o uso regional reduz a diferença de gasto por porte,Rejeitada,Fica entre 87% e 89%,Associação
+IV,Os polos gastam mais com hospitais,Incerta,Depende de quem é chamado de polo,Associação
+IV,Os polos pagam pelos vizinhos com dinheiro próprio,Não confirmada,"Na média, gastam menos recurso próprio em saúde; a comparação tem limites",Associação
+IV,Só capitais e cidades grandes são polos,Rejeitada,110 dos 412 polos têm até 50 mil habitantes,Fato descritivo
+IV,Cidades pequenas dependem das vizinhas em tudo,Rejeitada,"No ensino básico, mais recebem do que enviam alunos",Fato descritivo
+IV,A dependência diminui com o porte,Sustentada em parte,"Em saúde e ensino superior; no trabalho, não",Fato descritivo
+IV,A pesquisa do IBGE basta para estimar quem se interna fora,Sustentada em parte,"Acerta o destino comum em 67% das cidades, não a quantidade",Fato descritivo
+V,O ranking do IPS mostra a ordem real das cidades,Rejeitada,Mostra faixas; 36% das cidades não têm nem o lado da lista definido,Associação
+V,As primeiras do IPS só estão lá porque têm mais dinheiro,Rejeitada,13 de 18 continuam entre as 20 com a capacidade descontada,Associação
+V,As primeiras do IPS vivem condições sociais melhores,Compatível com os dados,Só 2 de 18 continuam entre as 20 quando elas são descontadas,Associação
+V,Descontar o atendimento regional muda a ordem,Rejeitada,Troca típica de 31 posições; 50 nas que prestam serviços,Associação
+V,Cidades grandes têm desempenho melhor,Sustentada em parte,Só na nota bruta; com condições parecidas a vantagem some,Associação
+V,Cidades pequenas são mal colocadas,Rejeitada,"23% das de até 5 mil estão no quinto superior, com posição instável",Associação
+V,A definição de capacidade fiscal não importa,Rejeitada,"Sem as transferências, a correlação cai para 0,34",Fato descritivo
+V,É possível apontar as cidades mais eficientes,Rejeitada,96% ficam sem posição definida,Associação
+VI,Os limites do FPM permitem um teste causal,Sustentada em parte,Só com as estimativas de população de 2013 a 2021,"Causal, sob hipóteses"
+VI,O acúmulo de cidades no Censo 2022 é um caso isolado,Rejeitada,Aparece em 2007 e em 2010,Fato descritivo
+VI,Cidades dos dois lados do limite já eram diferentes,Rejeitada,"Nas estimativas, nenhuma diferença resiste à correção; no Censo 2022 há sinais","Causal, sob hipóteses"
+VI,O FPM extra é compensado por menos imposto próprio,Sem apoio,"Queda não detectada, dentro da precisão dos dados","Causal, sob hipóteses"
+VI,O FPM extra vai principalmente para administração e Legislativo,Sem apoio,"A fatia varia +0,04 (−0,17 a +0,25) ponto",Causal provisório
+VI,O FPM extra melhora os indicadores sociais,Não detectada,"IPS +0,12 (−0,09 a +0,33) ponto; não prova que o efeito seja zero",Causal provisório
+VI,O FPM extra melhora o Ideb da rede municipal,Não detectada,"Anos iniciais +0,026 (−0,001 a +0,053) ponto",Hipótese exploratória
+VI,"O gasto maior das minicidades vem do FPM extra, e não da falta de escala",Não identificada,Não há degrau abaixo de 10.188 habitantes,Não identificado
+VII,"Pobreza, necessidades e custo de escala explicam o que as minicidades recebem",Rejeitada,"Em nenhum dos 8 mil sorteios de pesos, nem com território e população rural",Simulação condicional
+VII,O custo fixo de administração e Câmara explica o que elas recebem,Rejeitada,Seria preciso uma parte igual por cidade de 3 a 5 vezes o custo fixo medido,Simulação condicional
+VII,Distribuir por necessidade ajuda os mais pobres,Depende,Acontece em 56% dos sorteios,Simulação condicional
+VII,Só dá para corrigir tirando dinheiro de alguém,Rejeitada,Se o fundo crescer acima da inflação; leva anos ou décadas,Simulação condicional
+VII,Mudar a regra do FPM gera economia,Rejeitada,Só muda quem recebe,Simulação condicional
+VII,Fundir cidades pequenas economiza o que a curva de custo indica,Sem apoio,"Com a receita somada, sobram perto de 8% da conta teórica; o valor real não está identificado",Simulação condicional
+VII,O FPM que as cidades fundidas perdem é economia,Rejeitada,Vai para outras cidades do mesmo Estado,Simulação condicional
+VII,Compartilhar estruturas rende tanto quanto fundir,Incerta,"Valores próximos por real de administração, com suposições diferentes",Simulação condicional
+VII,Os polos precisam de compensação geral,Sem apoio,Na média não bancam os vizinhos; 84 casos merecem exame,Simulação condicional

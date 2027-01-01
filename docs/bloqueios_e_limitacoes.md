@@ -5,7 +5,8 @@
 2. **Planilha completa do IPS 2026** está em `ips-brasil.fly.storage.tigris.dev`, domínio não liberado.
    A exportação CSV oficial do mesmo site já traz os 57 indicadores, 12 componentes e 3 dimensões;
    a planilha só seria necessária se tiver campos extras (ex.: anos de referência dos indicadores).
-3. **Infraestrutura pública** (estadual, federal e municipal): fonte ainda não definida.
+3. ~~Infraestrutura pública~~ definida e medida em 1º/01/2027 como equipamentos por dono: `processed/infraestrutura/` e `docs/infraestrutura.md`.
+   O arquivo original do Censo Escolar, no site do Inep, não abriu no ambiente usado.
 
 ## Lacunas conhecidas
 - DCA: municípios que não entregaram a declaração ficam ausentes naquele ano (de 6 a 51 por ano; 2025 é o
@@ -98,7 +99,7 @@
 - **Três contas de FPM por morador:** o painel mostra o município mediano em 2025 (até 5 mil habitantes no Censo 2022: R$ 4.586). O relatório executivo usa o total da faixa dividido pelos moradores (R$ 4.636), e a Fase II, a mediana na média de 2019 a 2025 (R$ 3.719). Definições diferentes, sem erro.
 - **População e limites do FPM (página acrescentada em 29/12/2026).** Conta as cidades até exatos 2% do limite; a Fase VI mede a partir de meio habitante além dele. A diferença é de até três cidades por ano (535 e 537 acima, no Censo 2022).
 - **Achado novo, já corrigido na Fase VI:** as estimativas de 2024 e 2025 não estão limpas. A sobra do Censo 2022 aparece de 2% a 6% acima dos seis primeiros limites: 590 e 554 cidades, contra 342 a 426 nas estimativas de 2014 a 2021. Das 590, 474 estavam até 4% acima no Censo. O teste da Fase VI olha só a vizinhança do limite e não vê isso. O mesmo vale para 2008 e 2009, depois da Contagem de 2007, que lá aparecem como "sim" para o teste. Os resultados principais da fase usam populações de 2013 a 2021 e não mudam; as checagens ano a ano com exercícios de 2009 e 2010 (seção 4 daquele relatório) pedem ressalva ou nova conta. O relatório foi corrigido em seguida (abaixo).
-- **Fora do painel:** os 57 indicadores do IPS um a um (ficam para as fichas municipais) e a infraestrutura pública, sem definição.
+- **Fora do painel:** os 57 indicadores do IPS um a um (ficam para as fichas municipais) e a infraestrutura pública, definida só em 1º/01/2027.
 - **Correção na Fase VI (29/12/2026):** o relatório dizia que as estimativas de 2024 e 2025 pareciam limpas. O acúmulo está nelas, de 2% a 6% acima dos limites. Depois da Contagem de 2007 o sinal é fraco (2008) ou ausente (2009). As análises principais usam populações de 2013 a 2021 e não mudam; a checagem ano a ano foi refeita sem 2009 e 2010 (`serra_anual_sem_2009_2010`).
 
 # Revisão pós-auditoria (29/12/2026)
